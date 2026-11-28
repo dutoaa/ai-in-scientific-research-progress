@@ -1,18 +1,18 @@
 {
-  "key_insight": "TASK memory reduces hallucinations even when the correct memory is already retrieved by controlling whether an LLM uses external memory or its own knowledge.",
-  "engineering_relevance": "Memory-enabled agents may need query-specific control over memory use, not just better retrieval, to avoid stale answers and applying facts to unrelated entities.",
+  "key_insight": "TASK memory reduces hallucinations about retrieved facts by combining text memory, activation steering, and removable knowledge edits rather than relying on text retrieval alone.",
+  "engineering_relevance": "Memory-augmented agents may need query-specific control over whether to apply retrieved facts, not just better retrieval.",
   "method": [
     "Store factual content in a text note.",
     "Use a removable knowledge edit to provide a shared in-model address and support multi-hop composition.",
-    "Apply paired, content-free steering vectors to control memory adoption for each query."
+    "Apply two content-free steering vectors to control whether the model adopts the memory or retains its own answer."
   ],
-  "evidence_signal": "Under a pre-registered, test-once protocol across five open models, TASK reduced memory-ignoring to ≤1.5% in all 10 model–dataset cells and improved a 300-memory library by 16.4 percentage points over BM25 RAG.",
-  "watch_item": "Deployment requires access to model activations and editable weights; the abstract does not establish latency or maintenance costs for larger memory libraries.",
+  "evidence_signal": "Under a pre-registered, test-once protocol across five open models, TASK reduced memory-ignoring errors to at most 1.5% in all ten model–dataset cells; 21 of 23 cross-model comparisons were significant.",
+  "watch_item": "Deployment requires model-internal access for steering and knowledge edits; applicability beyond the tested 8B–27B open models remains unestablished.",
   "hashtags": [
     "#LLMMemory",
+    "#HallucinationMitigation",
     "#ActivationSteering",
     "#KnowledgeEditing",
-    "#HallucinationMitigation",
     "#RetrievalAugmentedGeneration"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination",
   "paper_date": "2026-11-25",
   "paper_category": "Literature and Knowledge Mining",
-  "generated_at": "2026-11-27T22:33:57",
+  "generated_at": "2026-11-28T21:37:45",
   "generator": "openai"
 }

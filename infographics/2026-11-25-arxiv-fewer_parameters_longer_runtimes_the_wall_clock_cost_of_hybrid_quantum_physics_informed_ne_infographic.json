@@ -1,19 +1,19 @@
 {
-  "key_insight": "Hybrid quantum-classical PINNs had 38–44% fewer parameters but took at least 10× longer than the classical PINN at every measured stage.",
-  "engineering_relevance": "Benchmark end-to-end derivative and training costs rather than using parameter count as a proxy for computational efficiency.",
+  "key_insight": "Hybrid quantum-classical PINNs used 38–44% fewer parameters but ran substantially slower than a classical PINN on a CPU-simulated diffusion benchmark.",
+  "engineering_relevance": "Benchmark wall-clock time across forward evaluation and PDE differentiation rather than treating parameter count as a proxy for computational cost.",
   "method": [
-    "Tested a classical PINN, four hybrid configurations, and size-matched classical controls on 1D seawater temperature diffusion.",
-    "Timed four cumulative stages: forward pass, first and second input derivatives, and PDE-loss parameter gradients.",
-    "Varied qubit count, circuit depth, and batch size using CPU-simulated quantum circuits."
+    "Evaluate a one-dimensional seawater temperature diffusion problem.",
+    "Time four cumulative stages spanning the forward pass, input derivatives, and PDE-loss parameter gradient.",
+    "Compare four hybrid configurations with a classical PINN and size-matched classical controls."
   ],
-  "evidence_signal": "Hybrids were 14–56× slower for forward passes and 10–97× slower for PDE-loss parameter gradients than the classical PINN, with approximately exponential runtime growth in qubit count over the tested range.",
-  "watch_item": "These results concern CPU simulation on one benchmark; they do not establish runtime performance on physical quantum hardware.",
+  "evidence_signal": "Hybrids were 14–56× slower for forward passes and 10–97× slower for PDE-loss parameter gradients than the classical PINN, with runtime increasing approximately exponentially with qubit count over the tested ranges.",
+  "watch_item": "Results concern CPU-simulated circuits on one benchmark; costs may differ with simulator backend, hardware, and implementation.",
   "hashtags": [
     "#ScientificMachineLearning",
     "#PhysicsInformedNeuralNetworks",
     "#QuantumMachineLearning",
-    "#ComputationalEfficiency",
-    "#Benchmarking"
+    "#ComputationalCost",
+    "#PerformanceBenchmarking"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Fewer Parameters, Longer Runtimes: The Wall-Clock Cost of Hybrid Quantum Physics-Informed Neural Networks",
   "paper_date": "2026-11-25",
   "paper_category": "Scientific Machine Learning",
-  "generated_at": "2026-11-27T22:33:37",
+  "generated_at": "2026-11-28T21:37:24",
   "generator": "openai"
 }
