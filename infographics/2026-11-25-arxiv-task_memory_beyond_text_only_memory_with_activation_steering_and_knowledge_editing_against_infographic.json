@@ -1,18 +1,18 @@
 {
-  "key_insight": "TASK memory reduces hallucinations about retrieved facts by combining text memory, activation steering, and removable knowledge edits rather than relying on text retrieval alone.",
-  "engineering_relevance": "Memory-augmented agents may need query-specific control over whether to apply retrieved facts, not just better retrieval.",
+  "key_insight": "TASK memory reduces hallucinations about retrieved facts by combining text notes, activation steering, and removable knowledge edits to control when memories are used.",
+  "engineering_relevance": "For memory-augmented LLM agents, correct retrieval alone is insufficient; controlling memory adoption can improve factual consistency and reduce misuse on unrelated queries.",
   "method": [
-    "Store factual content in a text note.",
-    "Use a removable knowledge edit to provide a shared in-model address and support multi-hop composition.",
-    "Apply two content-free steering vectors to control whether the model adopts the memory or retains its own answer."
+    "Store factual content in a text note linked to a shared in-model address.",
+    "Use a removable knowledge edit to supply the address through its subject key and support multi-hop composition.",
+    "Apply paired, content-free steering vectors to control whether each query uses the memory or the model’s own answer."
   ],
-  "evidence_signal": "Under a pre-registered, test-once protocol across five open models, TASK reduced memory-ignoring errors to at most 1.5% in all ten model–dataset cells; 21 of 23 cross-model comparisons were significant.",
-  "watch_item": "Deployment requires model-internal access for steering and knowledge edits; applicability beyond the tested 8B–27B open models remains unestablished.",
+  "evidence_signal": "Under a pre-registered, test-once evaluation across five open models, TASK reduced memory-ignoring hallucinations to at most 1.5% in all 10 model–dataset cells and improved a 300-memory library over BM25 RAG by 16.4 percentage points.",
+  "watch_item": "Deployment requires access to model activations and editable weights; the abstract does not establish production latency or reliability beyond libraries of 3,000 memories.",
   "hashtags": [
     "#LLMMemory",
-    "#HallucinationMitigation",
     "#ActivationSteering",
     "#KnowledgeEditing",
+    "#HallucinationMitigation",
     "#RetrievalAugmentedGeneration"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination",
   "paper_date": "2026-11-25",
   "paper_category": "Literature and Knowledge Mining",
-  "generated_at": "2026-11-28T21:37:45",
+  "generated_at": "2026-11-29T21:38:01",
   "generator": "openai"
 }

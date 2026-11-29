@@ -1,19 +1,19 @@
 {
-  "key_insight": "LLift prepares one pretrained checkpoint for SVD compression at multiple ratios, avoiding separate fine-tuning for each compressed model.",
-  "engineering_relevance": "A single preparation step and reusable SVD decompositions can simplify deploying compressed LLM variants across different resource budgets.",
+  "key_insight": "LLift prepares one pretrained LLM checkpoint for SVD compression at multiple ratios, avoiding separate fine-tuning for each compressed model.",
+  "engineering_relevance": "A single preparation step and reusable SVD decompositions can simplify deployment across different model-size budgets.",
   "method": [
     "Fine-tune a low-rank approximation at one compression ratio using the original model as a teacher.",
     "Merge learned updates into the original weights while preserving components excluded from the training forward pass.",
-    "Decompose the prepared target matrices once and reuse their SVDs at different truncation ranks."
+    "Decompose the prepared target matrices once and truncate at different ranks."
   ],
-  "evidence_signal": "The abstract reports accuracy gains on LLaMA-7B at three compression ratios from one prepared model, with gains extending across model families, sizes, and SVD operators.",
-  "watch_item": "Preparation still requires fine-tuning, and the abstract provides no quantitative gains or guarantees for arbitrary truncation ranks.",
+  "evidence_signal": "On LLaMA-7B, one prepared checkpoint improved accuracy across three compression ratios, with gains also reported across model families, sizes, and SVD compression operators.",
+  "watch_item": "The abstract gives no quantitative gains or preparation costs, and its gradient analysis provides only local evidence of transfer across compression ratios.",
   "hashtags": [
     "#LLMCompression",
     "#SVD",
-    "#LowRankApproximation",
     "#KnowledgeDistillation",
-    "#EfficientAI"
+    "#EfficientAI",
+    "#ModelDeployment"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Learning to Be Truncated: Preparing LLM Checkpoints for SVD Compression",
   "paper_date": "2026-11-25",
   "paper_category": "AI scientific research",
-  "generated_at": "2026-11-28T21:37:18",
+  "generated_at": "2026-11-29T21:37:32",
   "generator": "openai"
 }
