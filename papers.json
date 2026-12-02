@@ -26,18 +26,18 @@
     ],
     "score": 85,
     "infographic": {
-      "key_insight": "Preference-Aware Optimistic Selection (PAOS) closes the multi-objective bilevel learning loop by using Pareto feedback to guide lower-level response formation.",
-      "engineering_relevance": "PAOS offers a way to steer model training toward preferred trade-offs when competing objectives and path-dependent optimization shape the available solutions.",
+      "key_insight": "Preference-Aware Optimistic Selection (PAOS) feeds Pareto information back into lower-level training to favor responses compatible with upper-level preferences.",
+      "engineering_relevance": "PAOS offers a way to steer model training when competing hyper-training objectives and path-dependent optimization make the learned response consequential.",
       "method": [
-        "Condition lower-level response selection on the Pareto geometry induced by the current response.",
-        "Accumulate preference-weighted signals from successive Pareto subproblems in a stateful selector.",
-        "Use accumulated signals to construct the lower-level objective for the next training response."
+        "Solve successive Pareto subproblems using the current lower-level response.",
+        "Accumulate preference-weighted feedback in a stateful selector.",
+        "Use the selector to construct the lower-level objective for the next training response."
       ],
-      "evidence_signal": "The abstract reports preference-compatible branch selection on a double-well problem and the strongest performance among evaluated MOBL methods across data hyper-cleaning, few-shot bilevel learning, physics-informed neural networks, and medical image segmentation.",
-      "watch_item": "The abstract does not quantify computational overhead or sensitivity to preference settings and selector state.",
+      "evidence_signal": "The abstract reports preference-compatible branch selection on an analytic double-well problem and the strongest performance among evaluated MOBL methods across four application settings.",
+      "watch_item": "The abstract does not quantify gains or computational overhead, leaving practical cost–benefit and scalability unclear.",
       "hashtags": [
-        "#BilevelOptimization",
-        "#MultiObjectiveLearning",
+        "#MultiObjectiveOptimization",
+        "#BilevelLearning",
         "#ParetoOptimization",
         "#ScientificMachineLearning",
         "#PreferenceAwareLearning"
@@ -48,7 +48,7 @@
       "paper_title": "Closing the Pareto-Response Loop: Preference-Aware Optimistic Selection for Multi-Objective Bilevel Learning",
       "paper_date": "2026-11-29",
       "paper_category": "Scientific Machine Learning",
-      "generated_at": "2026-12-01T04:32:28",
+      "generated_at": "2026-12-02T12:19:08",
       "generator": "openai"
     }
   },
@@ -79,21 +79,21 @@
     ],
     "score": 82,
     "infographic": {
-      "key_insight": "BRAPO improves sample efficiency in LLM-guided program search by testing beliefs about program performance before using them to select candidates.",
-      "engineering_relevance": "For expensive program evaluations, inexpensive pilot experiments can help direct a limited evaluation budget toward more promising candidates.",
+      "key_insight": "BRAPO improves sample-efficient LLM-guided program search by testing beliefs about why programs work before using them to select candidates for formal evaluation.",
+      "engineering_relevance": "When formal evaluations are expensive, inexpensive pilot experiments can improve candidate selection under a limited evaluation budget.",
       "method": [
         "LLM agents propose competing hypotheses and forecast experimental outcomes.",
-        "Pilot experiments test those forecasts and guide hypothesis revision.",
-        "Refined beliefs select a candidate for formal evaluation, alternating belief refinement with program optimization."
+        "Pilot experiments test these forecasts and guide belief revision.",
+        "Refined beliefs select a program for formal evaluation, alternating belief refinement with program optimization."
       ],
-      "evidence_signal": "Across two combinatorial optimization and two model-training tasks, BRAPO achieved higher scores within 10 formal evaluations than ShinkaEvolve, AdaEvolve, and its no-refinement ablation; forecast accuracy improved by an average of 0.65 bits in logarithmic score after pilots.",
-      "watch_item": "Pilot experiments add overhead, so practical efficiency depends on their cost and how well their outcomes predict formal evaluations.",
+      "evidence_signal": "Across two combinatorial optimization and two model-training tasks, BRAPO achieved higher scores within 10 formal evaluations than ShinkaEvolve, AdaEvolve, and BRAPO without belief refinement; forecast logarithmic scores improved by 0.65 bits per forecast on average after pilots.",
+      "watch_item": "The abstract does not quantify total pilot costs, leaving end-to-end computational savings uncertain.",
       "hashtags": [
         "#LLMAgents",
         "#ProgramSearch",
         "#SampleEfficiency",
-        "#HypothesisTesting",
-        "#ComputationalOptimization"
+        "#BeliefRefinement",
+        "#ExperimentalDesign"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -101,7 +101,7 @@
       "paper_title": "BRAPO: Alternating Belief Refinement and Program Optimization for Sample-Efficient LLM-Guided Program Search",
       "paper_date": "2026-11-29",
       "paper_category": "Literature and Knowledge Mining",
-      "generated_at": "2026-12-01T04:32:31",
+      "generated_at": "2026-12-02T12:19:10",
       "generator": "openai"
     }
   },
@@ -133,15 +133,15 @@
     ],
     "score": 80,
     "infographic": {
-      "key_insight": "PhysCARD embeds reaction–diffusion physics into a graph network to deliver accurate, stable long-horizon cardiac electrophysiology simulations.",
-      "engineering_relevance": "The surrogate could accelerate repeated patient-specific cardiac digital-twin simulations, with reported speedups of up to 168× over openCARP.",
+      "key_insight": "PhysCARD embeds reaction–diffusion physics into a graph network to enable accurate, stable long-horizon cardiac electrophysiology simulation.",
+      "engineering_relevance": "With up to 168× acceleration over openCARP, PhysCARD could make repeated patient-specific simulations more practical for cardiac digital twins.",
       "method": [
         "Splits cellular reaction dynamics from spatial electrical diffusion.",
         "Uses rest-anchored reaction and physics-encoded diffusion modules to preserve resting equilibrium, balanced fluxes, and scar insulation.",
-        "Applies staged learning to improve coupled reaction–diffusion accuracy and stability."
+        "Applies staged learning to improve coupled-dynamics accuracy and stability."
       ],
-      "evidence_signal": "On MRI-derived post-infarction biventricular meshes, PhysCARD achieved 4.52 mV rollout RMSE versus 16.1 mV for a physics-regularized graph network, with activation/repolarization errors of 1.23/3.71 ms and generalization to an unseen mesh resolution exceeding one million nodes.",
-      "watch_item": "Broader generalization beyond the reported post-infarction cases remains to be established, and code release is planned upon manuscript acceptance.",
+      "evidence_signal": "On MRI-derived post-infarction biventricular meshes, PhysCARD achieved 4.52 mV rollout RMSE versus 16.1 mV for a physics-regularized graph network, with 1.23 ms activation-time and 3.71 ms repolarization-time errors; it also generalized to an unseen mesh resolution exceeding one million nodes.",
+      "watch_item": "The abstract does not establish generalization beyond the evaluated post-infarction setting, and code release is contingent on publication acceptance.",
       "hashtags": [
         "#ScientificMachineLearning",
         "#CardiacDigitalTwins",
@@ -155,7 +155,7 @@
       "paper_title": "PhysCARD: Physics-Grounded Reaction-Diffusion Learning for Long-Horizon Electrophysiology Simulation in Cardiac Digital Twins",
       "paper_date": "2026-11-29",
       "paper_category": "Scientific Machine Learning",
-      "generated_at": "2026-12-01T04:32:34",
+      "generated_at": "2026-12-02T12:19:16",
       "generator": "openai"
     }
   },
@@ -187,21 +187,21 @@
     ],
     "score": 72,
     "infographic": {
-      "key_insight": "FACT attributes delayed artifact feedback to individual actions by comparing alternative actions from the same restored workspace.",
-      "engineering_relevance": "This approach can improve policy learning for agents that modify persistent artifacts through long, interdependent tool sequences.",
+      "key_insight": "FACT attributes delayed artifact-quality feedback to individual actions by comparing alternative actions from the same restored workspace.",
+      "engineering_relevance": "This approach can improve training for agents that make interdependent tool calls in persistent environments, such as video-editing workspaces.",
       "method": [
-        "Execute alternative actions from a shared workspace state and continue each branch under the same policy.",
-        "Use matched comparisons to train an action-conditioned transition critic for PPO updates.",
-        "Calibrate updates with held-out interventions."
+        "Execute alternative actions from a shared workspace state, then continue each branch under the same policy.",
+        "Use matched terminal-preference comparisons to train an action-conditioned transition critic for PPO.",
+        "Calibrate policy updates with held-out interventions."
       ],
-      "evidence_signal": "The abstract reports improved completion-adjusted artifact quality and contextual revision on LongEditBench, more faithful attribution in controlled evaluations, and gains on transfer benchmarks, without numerical results.",
-      "watch_item": "Restoring workspaces and running alternative long-horizon branches may add substantial execution cost and require reliable environment snapshots.",
+      "evidence_signal": "The abstract reports improved completion-adjusted artifact quality and contextual revision on the introduced LongEditBench, more faithful attribution in controlled evaluations, and gains on transfer benchmarks, without numerical results.",
+      "watch_item": "Restoring workspaces and executing long-horizon alternative branches may add substantial compute and infrastructure costs.",
       "hashtags": [
-        "#AgentLearning",
+        "#AIAgents",
         "#CreditAssignment",
         "#ReinforcementLearning",
         "#ArtifactAgents",
-        "#LongHorizonPlanning"
+        "#LongEditBench"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -209,7 +209,7 @@
       "paper_title": "FACT: Feedback Attribution with Controlled Trajectories for Long-Horizon Artifact Agents",
       "paper_date": "2026-11-29",
       "paper_category": "AI scientific research",
-      "generated_at": "2026-12-01T04:32:37",
+      "generated_at": "2026-12-02T12:19:19",
       "generator": "openai"
     }
   },
@@ -240,21 +240,21 @@
     ],
     "score": 70,
     "infographic": {
-      "key_insight": "Self-evolving memory systems lose gains when noisy evaluations misguide edits, shared-component changes cause regressions, and repairs fail to persist across rounds.",
-      "engineering_relevance": "Repeated evaluation and question-level repair and regression tracking can make LLM-driven memory updates more reliable.",
+      "key_insight": "Self-evolving memory systems lose gains through unstable evaluation, edits that cause collateral regressions, and repairs that fail to persist across rounds.",
+      "engineering_relevance": "Repeated evaluation and question-level tracking of repairs and regressions can make automated memory optimization more reliable.",
       "method": [
-        "Analyze question-level outcomes independently of the agent across several methods and three conversational memory benchmarks.",
-        "Test evaluation stability, edit-induced regressions, and repair persistence across evolution rounds.",
+        "Use agent-independent, question-level evidence to audit several self-evolution methods.",
+        "Test evaluation stability, edit side effects, and repair persistence across rounds.",
         "Extend MemPro with verified feedback, repair rounds, and paired acceptance."
       ],
-      "evidence_signal": "At least half of accepted single-step gains fall within evaluation noise; the MemPro extensions improve held-out accuracy by about 3–5 points with much lower run-to-run variation.",
-      "watch_item": "Repeated verification increases evaluation cost, and results on three conversational memory benchmarks may not generalize to other tasks.",
+      "evidence_signal": "Across three conversational memory benchmarks, at least half of accepted single-step gains fall within evaluation noise; the MemPro extensions improve held-out accuracy by about 3–5 points with much lower run-to-run variation.",
+      "watch_item": "Repeated evaluation adds overhead, and results on three conversational memory benchmarks may not generalize to other agent tasks.",
       "hashtags": [
         "#LLMAgents",
         "#MemorySystems",
         "#SelfEvolution",
         "#EvaluationReliability",
-        "#RegressionTesting"
+        "#AIEngineering"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -262,7 +262,7 @@
       "paper_title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
       "paper_date": "2026-11-29",
       "paper_category": "AI scientific research",
-      "generated_at": "2026-12-01T04:32:40",
+      "generated_at": "2026-12-02T12:19:21",
       "generator": "openai"
     }
   },
@@ -294,20 +294,20 @@
     ],
     "score": 68,
     "infographic": {
-      "key_insight": "EntroVAMP links information entropy to configurational thermodynamic entropy by learning long-lived atomic states from molecular dynamics trajectories.",
-      "engineering_relevance": "The approach supports finite-temperature phase-stability prediction and enhanced sampling of transformations in solid electrolytes.",
+      "key_insight": "EntroVAMP links information entropy to configurational thermodynamics by learning metastable atomic states from slow motions in molecular dynamics.",
+      "engineering_relevance": "The approach supports finite-temperature phase-stability prediction and enhanced sampling of structural transformations in solid electrolytes.",
       "method": [
-        "Encode local atomic environments with a graph neural network without predefined lattice sites.",
-        "Train using the variational approach for Markov processes to identify states separated by slow transitions.",
-        "Compute state information entropy conditioned on neighboring atoms; combine with thermodynamic integration or use as a sampling collective variable."
+        "Encode atomic environments with a graph neural network without predefined lattice sites.",
+        "Train using the variational approach for Markov processes to identify persistent, metastable states.",
+        "Compute configurational entropy from learned state probabilities conditioned on neighboring atomic states."
       ],
-      "evidence_signal": "The abstract reports agreement with AgI calorimetric transition entropy, recovery of Li3PS4 polymorph stability and transition regimes, and enhanced sampling of multiple AgI crystal forms.",
-      "watch_item": "Thermodynamic interpretation depends on resolving genuinely metastable states, requiring trajectories that adequately sample slow atomic transitions.",
+      "evidence_signal": "EntroVAMP reproduces AgI’s calorimetric transition entropy, recovers Li3PS4 polymorph stability and transition regimes when combined with thermodynamic integration, and drives sampling of multiple AgI structures.",
+      "watch_item": "Reliable entropy estimates require trajectories that adequately sample slow transitions and learned states that reflect genuine metastability.",
       "hashtags": [
         "#AIForScience",
-        "#AtomisticSimulation",
         "#GraphNeuralNetworks",
-        "#ConfigurationalEntropy",
+        "#MolecularDynamics",
+        "#ComputationalThermodynamics",
         "#SolidElectrolytes"
       ],
       "model": "gpt-6.1-sol",
@@ -316,7 +316,7 @@
       "paper_title": "Linking information entropy to atomistic thermodynamics by dynamically coarse-graining graph latent representations",
       "paper_date": "2026-11-29",
       "paper_category": "Modeling and Simulation",
-      "generated_at": "2026-12-01T04:32:43",
+      "generated_at": "2026-12-02T12:19:24",
       "generator": "openai"
     }
   },
@@ -347,19 +347,19 @@
     ],
     "score": 66,
     "infographic": {
-      "key_insight": "OPUS shows source-specific reuse in continual learning: removing a related prior operator sharply worsens few-example adaptation, while removing an unrelated source has little effect.",
-      "engineering_relevance": "Reusable operator libraries can reduce labeled-data needs for related simulation tasks, but frozen reuse does not consistently outperform training from scratch.",
+      "key_insight": "OPUS selectively reuses prior operator knowledge for few-example adaptation, with source-removal tests showing that gains depend on related prior tasks.",
+      "engineering_relevance": "A modular operator library can reduce labeled simulation needs for related tasks, but frozen reuse should be benchmarked against scratch training for each deployment.",
       "method": [
-        "Sequentially train a modular, unrolled operator library on heterogeneous field pairs.",
+        "Sequentially train a modular unrolled operator library on heterogeneous field pairs.",
         "Disable one prior source at a time and refit on identical support fields without target physics labels.",
-        "Test separate higher-resolution architectures on simulations, reanalysis, ocean anomalies and unstructured airfoil meshes."
+        "Evaluate separate higher-resolution architectures on simulations, reanalysis, ocean anomalies and unstructured airfoil meshes."
       ],
       "evidence_signal": "Across 64 paired Wave-Gauss draws, removing Wave-Layer raised mean relative L2 error from 16.80% to 45.27%, while removing Darcy left it nearly unchanged at 16.74%.",
-      "watch_item": "Exact stored-route replay does not guarantee stable route re-identification from fresh support, and frozen reuse can trail scratch models.",
+      "watch_item": "Reuse is not universally superior: full-data scratch models were competitive, fresh-support route re-identification can drift, and frozen reuse underperformed scratch GINO on airfoil velocity.",
       "hashtags": [
         "#ScientificMachineLearning",
         "#ContinualLearning",
-        "#NeuralOperators",
+        "#OperatorLearning",
         "#FewShotLearning",
         "#ComputationalEngineering"
       ],
@@ -369,7 +369,7 @@
       "paper_title": "OPUS: Selective reuse in continual learning of scientific field operators",
       "paper_date": "2026-11-29",
       "paper_category": "Scientific Machine Learning",
-      "generated_at": "2026-12-01T04:32:45",
+      "generated_at": "2026-12-02T12:19:27",
       "generator": "openai"
     }
   },
@@ -401,21 +401,21 @@
     ],
     "score": 66,
     "infographic": {
-      "key_insight": "CSBench exposes a major gap between LLM coding agents’ success on machine learning tasks and their ability to construct broader computer systems from specifications.",
-      "engineering_relevance": "Strong coding performance in one domain does not establish readiness to autonomously build operating systems, compilers, or databases.",
+      "key_insight": "CSBench exposes a major gap between coding agents’ success on machine learning tasks and their ability to construct computer systems from specifications.",
+      "engineering_relevance": "Strong coding performance does not guarantee reliable end-to-end construction of operating systems, compilers, or databases.",
       "method": [
         "Evaluate project-level specification-to-code implementation across core computer science domains.",
         "Use 100 expert-curated university assignment tasks in containerized environments.",
         "Compare 9 state-of-the-art LLMs and analyze construction failures."
       ],
       "evidence_signal": "The strongest evaluated model, GPT-5.2, achieves 94.44% on Machine Learning tasks but only 34.78% on the broad System category.",
-      "watch_item": "University-assignment performance may not generalize to production engineering, and agents can stop early or fail to act effectively on execution feedback.",
+      "watch_item": "Agents may stop before satisfying all requirements or fail to use execution feedback to diagnose and fix underlying problems.",
       "hashtags": [
         "#CSBench",
         "#CodingAgents",
         "#SystemConstruction",
-        "#AIEvaluation",
-        "#AutonomousEngineering"
+        "#LLMEvaluation",
+        "#AutonomousLabs"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -423,7 +423,7 @@
       "paper_title": "CSBench: Evaluating Project-Level System Construction in Computer Science",
       "paper_date": "2026-11-29",
       "paper_category": "Autonomous Labs",
-      "generated_at": "2026-12-01T04:32:48",
+      "generated_at": "2026-12-02T12:19:28",
       "generator": "openai"
     }
   },
@@ -456,21 +456,21 @@
     ],
     "score": 66,
     "infographic": {
-      "key_insight": "Sharp neural shock fronts are not necessarily correctly located; combining integral-potential and strong-form residuals improves front localization.",
-      "engineering_relevance": "The approach supports neural simulation and solution-operator learning for conservation laws where both discontinuity position and time-dependent accuracy matter.",
+      "key_insight": "Sharp neural shock fronts can still be misplaced; combining integral-potential and strong-form residuals improves front localization in the reported experiments.",
+      "engineering_relevance": "More accurate shock positions and time-dependent predictions could improve learned surrogates for conservation-law simulations.",
       "method": [
-        "Represent an integral potential with a neural network and recover the conserved state by spatial differentiation.",
+        "Recover the conserved state by spatially differentiating a learned integral potential.",
         "Train with separately gradient-downweighted potential and strong-form residuals.",
-        "Extend to parameterized initial conditions using a shared network and a small set of labeled terminal profiles."
+        "Learn solution operators using a shared network conditioned on initial data, PDE residuals, and limited terminal-profile labels."
       ],
-      "evidence_signal": "Across Burgers and Euler tests, removing the potential residual increased terminal shock-position error by about 83× and 14× in paired ablations; with 25 labeled initial conditions, operator learning outperformed the authors’ RiemannONet implementation on nearly all tested Euler inputs across three seeds.",
-      "watch_item": "Local negative pressures at higher pressure ratios remain unresolved, limiting physical reliability in those regimes.",
+      "evidence_signal": "Tests cover 1D/2D Burgers and Euler Riemann problems: removing the potential residual increased terminal shock-position error about 83× and 14× in paired ablations; with 25 labeled initial conditions, operator learning beat the authors’ RiemannONet implementation on 100/100 low-pressure-ratio Euler test inputs across three seeds.",
+      "watch_item": "Local negative pressures remain unresolved at higher pressure ratios, limiting physical reliability in that regime.",
       "hashtags": [
         "#ScientificMachineLearning",
         "#PhysicsInformedNeuralNetworks",
         "#ConservationLaws",
-        "#OperatorLearning",
-        "#ShockCapturing"
+        "#ShockCapturing",
+        "#OperatorLearning"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -478,7 +478,7 @@
       "paper_title": "Solving hyperbolic conservation laws and learning solution operators using integral-potential dual residuals and gradient downweighting",
       "paper_date": "2026-11-29",
       "paper_category": "Scientific Machine Learning",
-      "generated_at": "2026-12-01T04:32:51",
+      "generated_at": "2026-12-02T12:19:31",
       "generator": "openai"
     }
   },
@@ -509,19 +509,19 @@
     ],
     "score": 66,
     "infographic": {
-      "key_insight": "Calibrated product diffusion score tracking (CPDST) combines local diffusion models with decentralized predictor–corrector sampling to improve edge optimization under communication constraints.",
-      "engineering_relevance": "Edge nodes can search for high-utility configurations using heterogeneous historical data while keeping raw data and model parameters local.",
+      "key_insight": "Calibrated product diffusion score tracking (CPDST) combines locally calibrated prediction with decentralized correction to seek high-quality edge configurations under limited communication.",
+      "engineering_relevance": "CPDST supports offline optimization across heterogeneous edge nodes while keeping raw data and model parameters local.",
       "method": [
-        "Train local noise-conditioned diffusion models with reward-weighted score matching.",
-        "Calibrate transport between noise levels using local moment estimates.",
-        "Correct residual mismatch with score-tracked Langevin updates and peer-to-peer exchanges."
+        "Train local noise-conditioned diffusion models using reward-weighted score matching.",
+        "Calibrate predictor transport between noise levels using local moment estimates.",
+        "Apply score-tracked Langevin correction through peer-to-peer exchanges."
       ],
-      "evidence_signal": "The abstract reports improved solution quality and common-support satisfaction across multiple applications, plus calibration comparisons across candidate counts and dimensions at equal communication cost, but provides no numerical results.",
-      "watch_item": "Offline-optimality guarantees require a coverage condition, and communication savings from shared calibration depend on the candidate-chain setting.",
+      "evidence_signal": "The abstract reports improved solution quality and common-support satisfaction over baselines across multiple applications under communication constraints, plus equal-cost calibration comparisons across candidate counts and dimensions.",
+      "watch_item": "Offline-optimality guarantees require a coverage condition, so historical data support should be checked before deployment.",
       "hashtags": [
         "#DecentralizedOptimization",
-        "#EdgeComputing",
         "#DiffusionModels",
+        "#EdgeComputing",
         "#OfflineOptimization",
         "#CommunicationEfficiency"
       ],
@@ -531,7 +531,7 @@
       "paper_title": "Decentralized Predictor--Corrector Sampling for Offline Edge Optimization",
       "paper_date": "2026-11-29",
       "paper_category": "Literature and Knowledge Mining",
-      "generated_at": "2026-12-01T04:32:54",
+      "generated_at": "2026-12-02T12:19:33",
       "generator": "openai"
     }
   },
@@ -564,20 +564,20 @@
     ],
     "score": 66,
     "infographic": {
-      "key_insight": "GUIDER 2.0 detects mid-motion changes in operator intent and updates goal beliefs to support earlier, sustained correct predictions in shared-autonomy mobile manipulation.",
-      "engineering_relevance": "Switch-aware intent inference can help shared-control robots adapt when an operator changes navigation targets, objects, or grasp approaches.",
+      "key_insight": "GUIDER 2.0 detects mid-motion changes in operator intent and updates goal beliefs to support earlier, sustained correct predictions.",
+      "engineering_relevance": "Switch-aware intent inference can help shared-autonomy mobile manipulators adapt when operators change navigation regions, target objects, or grasp approaches.",
       "method": [
-        "TCN and GRU encoders process the previous three seconds of motion.",
-        "An event-level MLP combines recent scores and motion summaries to detect intent switches and inform probabilistic belief updates.",
-        "Training uses simulated trajectories with LLM-selected navigation targets and grasp options."
+        "Encode the previous three seconds of motion with a temporal convolutional network and a gated recurrent unit.",
+        "Combine recent scores and motion summaries in an event-level MLP to detect intent switches and inform probabilistic belief updates.",
+        "Train on simulated trajectories with LLM-selected navigation targets and grasp options."
       ],
-      "evidence_signal": "Trained on 100,000 mobile-base and 75,000 manipulator trajectories, the detector identified 96.9% of navigation switches and 99.11% of manipulation switches within 0.5 seconds; across 20 real-robot manipulation episodes, sustained correct grasp predictions improved by 1.73 seconds on average.",
-      "watch_item": "Real-robot evidence is limited to 20 manipulation episodes, leaving broader deployment robustness and simulation-to-real transfer uncertain.",
+      "evidence_signal": "Using 100,000 mobile-base and 75,000 manipulator training trajectories, the detector identified 96.9% of navigation switches and 99.11% of manipulation switches within 0.5 seconds on test data; across 20 real-robot manipulation episodes, sustained correct grasp predictions arrived 1.73 seconds earlier on average than with original GUIDER.",
+      "watch_item": "Real-robot evidence is limited to 20 recorded manipulation episodes, leaving broader generalization from simulation to human-operated deployment uncertain.",
       "hashtags": [
         "#SharedAutonomy",
-        "#HumanRobotInteraction",
         "#IntentInference",
         "#MobileManipulation",
+        "#HumanRobotInteraction",
         "#ScientificMachineLearning"
       ],
       "model": "gpt-6.1-sol",
@@ -586,7 +586,7 @@
       "paper_title": "GUIDER 2.0: Switch-Aware Human Intent Inference for Mobile Manipulation",
       "paper_date": "2026-11-29",
       "paper_category": "Scientific Machine Learning",
-      "generated_at": "2026-12-01T04:32:57",
+      "generated_at": "2026-12-02T12:19:36",
       "generator": "openai"
     }
   },
@@ -618,21 +618,21 @@
     ],
     "score": 64,
     "infographic": {
-      "key_insight": "RAR² improves rubric-based reinforcement learning by filtering out reward signals whose apparent ability to distinguish responses is undermined by unstable judgments.",
-      "engineering_relevance": "For teams training LLMs on open-ended tasks, reliability-aware rewards can reduce the influence of noisy rubric evaluations on policy updates.",
+      "key_insight": "RAR² improves rubric-based reinforcement learning by retaining reward signals that distinguish responses and remain stable across repeated evaluations.",
+      "engineering_relevance": "Reliability-aware rewards can help prevent policy optimization from chasing inconsistent judge verdicts in open-ended, multi-criterion tasks.",
       "method": [
         "Measure judgment stability using within-response variance and discrimination using between-response variance.",
-        "Use a Beta-Binomial random-effects model to assess whether discrimination is supported by stable judgments.",
+        "Use a Beta-Binomial random-effects model to assess whether apparent discrimination is supported by stable judgments.",
         "Gate out rubric signals that lack reliability support."
       ],
-      "evidence_signal": "The abstract reports best performance across tested model sizes and diverse tasks, consistent gains across judge reasoning-effort settings, and improved agreement with expert assessments across judge models.",
-      "watch_item": "Estimating judgment stability requires repeated evaluations, adding cost; the abstract does not quantify this overhead or report effect sizes.",
+      "evidence_signal": "The abstract reports best performance across tested model sizes and diverse tasks, consistent gains across judge reasoning-effort settings, and improved agreement with experts across judge models.",
+      "watch_item": "Repeated evaluations add judging cost, and the abstract does not quantify this overhead or the reported performance gains.",
       "hashtags": [
         "#ReinforcementLearning",
         "#LLMEvaluation",
         "#RewardModeling",
-        "#RubricBasedEvaluation",
-        "#ReliableAI"
+        "#ReliableAI",
+        "#RubricBasedEvaluation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -640,7 +640,7 @@
       "paper_title": "RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning",
       "paper_date": "2026-11-29",
       "paper_category": "AI scientific research",
-      "generated_at": "2026-12-01T04:33:00",
+      "generated_at": "2026-12-02T12:19:38",
       "generator": "openai"
     }
   },
@@ -672,15 +672,15 @@
     ],
     "score": 64,
     "infographic": {
-      "key_insight": "Sleep-Time Training (STT) turns deployment interactions into persistent policy improvements between user sessions, without increasing online inference cost.",
-      "engineering_relevance": "Persistent assistants could internalize user preferences and effective strategies rather than relying solely on external memory or extra inference-time computation.",
+      "key_insight": "Sleep-Time Training (STT) turns deployment interactions into persistent policy improvements between sessions, without increasing online inference cost.",
+      "engineering_relevance": "Persistent assistants could internalize user preferences and effective workflows instead of relying solely on retrieved logs or extra inference-time computation.",
       "method": [
-        "An auxiliary model reconstructs environment-verified demonstrations for supervised fine-tuning.",
-        "Iterative step repair identifies the earliest defective steps and builds original–repaired trajectory pairs.",
-        "Group-relative reinforcement learning uses these pairs to consolidate experience into policy updates."
+        "Reconstruct environment-verified demonstrations from noisy deployment trajectories for supervised fine-tuning.",
+        "Repair the earliest defective intermediate steps to create original–repaired trajectory pairs.",
+        "Use these pairs as dense, off-policy contrast for group-relative reinforcement learning during sleep cycles."
       ],
-      "evidence_signal": "On the four-day STT-Bench with 20 base task families and 20 held-out generalization families, STT reportedly outperforms baselines across three model scales and two architectures, with gains persisting across sleep cycles and transferring to unseen workflows.",
-      "watch_item": "Results come from a controlled stateful testbed; real-world adoption requires reliable environment verification and safeguards against harmful policy updates.",
+      "evidence_signal": "On the four-day STT-Bench with 20 base task families and 20 held-out generalization families, STT outperformed baselines across three model scales and two architectures, with gains persisting across sleep cycles and transferring to unseen workflows.",
+      "watch_item": "The abstract does not quantify training overhead or establish whether controlled-benchmark gains extend to real-world deployments.",
       "hashtags": [
         "#SleepTimeTraining",
         "#ContinualLearning",
@@ -694,7 +694,7 @@
       "paper_title": "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement",
       "paper_date": "2026-11-29",
       "paper_category": "AI scientific research",
-      "generated_at": "2026-12-01T04:33:02",
+      "generated_at": "2026-12-02T12:19:40",
       "generator": "openai"
     }
   },
@@ -726,21 +726,21 @@
     ],
     "score": 64,
     "infographic": {
-      "key_insight": "SpikeEEGNet combines spiking neural networks with masked EEG pretraining to match or surpass ANN baselines while enabling low-latency inference.",
-      "engineering_relevance": "The framework offers a promising route to fast EEG decoding for clinical monitoring, with reported inference latency of 19.9 μs.",
+      "key_insight": "SpikeEEGNet combines spike-driven computation with masked EEG pretraining to achieve competitive decoding accuracy at very low reported inference latency.",
+      "engineering_relevance": "The framework could support low-latency EEG monitoring and personalized clinical models, though deployment efficiency requires hardware-specific validation.",
       "method": [
-        "Use spike-driven computation to model EEG spatiotemporal patterns.",
-        "Pretrain a self-supervised masked autoencoder by reconstructing randomly tube-masked EEG signals.",
-        "Fine-tune learned representations for downstream tasks and personalized clinical adaptation."
+        "Use a spiking neural network to model EEG spatiotemporal patterns.",
+        "Pretrain a spike-driven masked autoencoder to reconstruct randomly tube-masked EEG signals.",
+        "Fine-tune pretrained representations for downstream EEG tasks and personalized clinical adaptation."
       ],
-      "evidence_signal": "Across three motor-imagery datasets and two early seizure-prediction cohorts, reported results include 76.8% OpenBMI accuracy and AUROC 0.734 with 67.8% sensitivity on a private 20-subject clinical cohort.",
-      "watch_item": "Clinical generalization needs broader validation beyond the private 20-subject cohort, and the latency claim requires hardware-matched verification.",
+      "evidence_signal": "Across five datasets covering motor imagery and early seizure prediction, the abstract reports 76.8% OpenBMI accuracy, 19.9 μs inference latency, and AUROC 0.734 with 67.8% sensitivity on a private 20-subject clinical cohort.",
+      "watch_item": "The abstract does not specify latency benchmarking conditions, and the small private clinical cohort limits conclusions about clinical generalizability.",
       "hashtags": [
-        "#EEG",
+        "#SpikeEEGNet",
         "#SpikingNeuralNetworks",
+        "#EEG",
         "#SelfSupervisedLearning",
-        "#EfficientAI",
-        "#SeizurePrediction"
+        "#EfficientAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -748,7 +748,7 @@
       "paper_title": "SpikeEEGNet: Spike-Driven Masked Autoencoder for Efficient EEG Modeling",
       "paper_date": "2026-11-29",
       "paper_category": "Modeling and Simulation",
-      "generated_at": "2026-12-01T04:33:05",
+      "generated_at": "2026-12-02T12:19:42",
       "generator": "openai"
     }
   },
@@ -779,19 +779,19 @@
     ],
     "score": 64,
     "infographic": {
-      "key_insight": "Patterns of responses to cognitive-bias tests can distinguish humans from LLMs impersonating human respondents.",
-      "engineering_relevance": "Survey platforms could use psychologically grounded response patterns as an authenticity signal rather than requiring humans to outperform machines.",
+      "key_insight": "Patterns of responses to cognitive-bias tests can distinguish humans from LLM impersonators by leveraging characteristic human fallibility.",
+      "engineering_relevance": "Psychologically grounded response signals could support human-authenticity screening in online surveys and other digital systems.",
       "method": [
         "Collect responses to established cognitive-bias tasks.",
-        "Treat each respondent’s responses as multivariate classification signals.",
-        "Train a standard machine-learning classifier to distinguish human from artificial respondents."
+        "Treat each respondent’s answers as multivariate classification signals.",
+        "Apply a standard machine-learning classifier to distinguish human from artificial respondents."
       ],
-      "evidence_signal": "The abstract reports a mean out-of-sample AUC of 0.993 and an AUC of 0.983 against an adversarial survey-taking method, with performance remaining high using few cognitive-bias tests.",
-      "watch_item": "Deployment requires validation across respondent populations and evolving LLMs, including assessment of false-positive rates.",
+      "evidence_signal": "The abstract reports a mean out-of-sample AUC of 0.993 and an AUC of 0.983 against an adversarial survey-taking method, with performance remaining high using few tests.",
+      "watch_item": "Generalization across participant populations and newer, adaptively trained LLM impersonators requires further validation.",
       "hashtags": [
-        "#LLMDetection",
-        "#CognitiveBias",
         "#HumanAuthenticity",
+        "#CognitiveBias",
+        "#LLMDetection",
         "#SurveyIntegrity",
         "#MachineLearning"
       ],
@@ -801,7 +801,7 @@
       "paper_title": "Just Be Human: Cognitive Bias Modeling to Detect LLMs Impersonating Humans",
       "paper_date": "2026-11-29",
       "paper_category": "Literature and Knowledge Mining",
-      "generated_at": "2026-12-01T04:33:07",
+      "generated_at": "2026-12-02T12:19:44",
       "generator": "openai"
     }
   },
@@ -833,20 +833,20 @@
     ],
     "score": 63,
     "infographic": {
-      "key_insight": "PACT makes long-horizon paper implementation more auditable by linking research requirements to implementation evidence and checking consistency at each stage.",
-      "engineering_relevance": "Research engineering teams can use traceable artifacts and stage-level reviews to catch deviations before they propagate into code, experiments, and reported claims.",
+      "key_insight": "PACT makes long-horizon paper implementation more traceable by linking research requirements to artifacts and checking consistency before deviations accumulate.",
+      "engineering_relevance": "Research engineering teams can use this approach to detect and route implementation defects before late-stage experiments expose them.",
       "method": [
-        "Use a multi-agent workflow to turn paper specifications into an experimentally grounded code repository.",
-        "Build an Implementation Traceability Graph connecting specifications, stage artifacts, code, runs, and result claims.",
-        "Apply Graph-Guided Review to check each stage against adjacent stages and route detected defects for correction."
+        "Use a multi-agent framework to translate research designs into code repositories.",
+        "Build an Implementation Traceability Graph connecting paper specifications, stage artifacts, code, runs, and result claims.",
+        "Apply Graph-Guided Review to check each stage’s artifacts against adjacent stages."
       ],
       "evidence_signal": "Across open-weight backbones, PACT generally outperforms published multi-agent systems and same-backbone single-agent baselines, though the abstract provides no numerical results.",
-      "watch_item": "Maintaining the traceability graph and conducting stage-level reviews may add overhead; the abstract does not quantify this cost.",
+      "watch_item": "Practical value depends on accurate graph links and effective reviews; traceability alone does not establish scientific correctness.",
       "hashtags": [
-        "#AIResearchAgents",
+        "#AIScientists",
+        "#ResearchAgents",
         "#PaperImplementation",
-        "#ResearchTraceability",
-        "#MultiAgentSystems",
+        "#Traceability",
         "#ScientificSoftware"
       ],
       "model": "gpt-6.1-sol",
@@ -855,7 +855,7 @@
       "paper_title": "PACT: Paper Implementation with Artifact Consistency and Traceability",
       "paper_date": "2026-11-29",
       "paper_category": "AI Scientists and Research Agents",
-      "generated_at": "2026-12-01T04:33:10",
+      "generated_at": "2026-12-02T12:19:46",
       "generator": "openai"
     }
   },
@@ -887,21 +887,21 @@
     ],
     "score": 60,
     "infographic": {
-      "key_insight": "Test-time depth completion improves by explicitly selecting among underdetermined minimizers and replacing a degenerate adapter initialization.",
-      "engineering_relevance": "The approach adapts a frozen monocular metric-depth model to sparse measurements without a completion training set, reducing optimization cost and depth error.",
+      "key_insight": "Test-time depth completion is limited less by finding a minimizer than by selecting one that generalizes beyond sparse measured pixels.",
+      "engineering_relevance": "Explicit residual propagation and a nondegenerate initialization improve depth completion from a frozen monocular model without requiring a completion training set.",
       "method": [
-        "Analytically eliminate scale-and-shift alignment to expose an objective whose minimizers leave at least 95% of parameter dimensions free.",
+        "Analytically eliminate scale-and-shift alignment, revealing at least 95% unconstrained parameter dimensions and degenerate zero initialization.",
         "Use semiparametric residual propagation (SRP) to combine a predicted-depth correction with a harmonic field on a bandwidth-free affinity graph, constrained by measurements.",
-        "Use a spectral warm start (SWS) for the best rank-r descent step with analytically computed amplitude."
+        "Use a spectral warm start (SWS) to initialize adaptation with the best rank-r descent step and a computed amplitude."
       ],
-      "evidence_signal": "Across five benchmarks, 10 adaptation steps match or beat the 40-step baseline on every metric, reducing MAE by 27% on KITTI and 31% on DDAD; SRP alone requires no backward pass, runs 30–40× faster than baseline adaptation, and reduces MAE by 22% and 26%, respectively.",
-      "watch_item": "Graph construction and sensitivity to noisy or differently distributed sparse measurements warrant validation for deployment.",
+      "evidence_signal": "Across five benchmarks, 10 adaptation steps match or beat the 40-step baseline on every metric, reducing MAE by 27% on KITTI and 31% on DDAD; SRP alone runs 30–40× faster than baseline adaptation and reduces MAE by 22% and 26%, respectively.",
+      "watch_item": "Performance under noisy measurements or different sparsity patterns is not specified in the abstract and warrants validation before deployment.",
       "hashtags": [
         "#DepthCompletion",
         "#TestTimeOptimization",
         "#ComputerVision",
         "#LowRankAdaptation",
-        "#ScientificMachineLearning"
+        "#ResidualPropagation"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -909,7 +909,7 @@
       "paper_title": "Selecting the Minimizer: Test-Time Depth Completion Beyond the Measured Pixels",
       "paper_date": "2026-11-29",
       "paper_category": "Literature and Knowledge Mining",
-      "generated_at": "2026-12-01T04:33:13",
+      "generated_at": "2026-12-02T12:19:48",
       "generator": "openai"
     }
   },
@@ -940,21 +940,21 @@
     ],
     "score": 60,
     "infographic": {
-      "key_insight": "An object-centered reference frame can unify recognition and rigid-body motion prediction by adding velocity, forces, and mass distribution to pose.",
-      "engineering_relevance": "Feeding motion evidence back into recognition can help embodied AI distinguish visually identical objects with different hidden mass distributions.",
+      "key_insight": "Object-centered reference frames can unify recognition and physics prediction by treating static recognition as the zero-motion limit of a dynamical representation.",
+      "engineering_relevance": "Sensorimotor AI can use observed motion to distinguish visually and tactually identical objects with different hidden mass distributions.",
       "method": [
-        "Extend Monty's reference-frame representation with rigid-body dynamics.",
-        "Use observed motion to update candidate object identities, poses, and mass distributions.",
-        "Compare integrated inference with a separate dynamics module that reads recognition candidates once."
+        "Extend object reference frames with velocity, forces, and mass distribution under shared rigid-body laws.",
+        "Integrate motion-based evidence into Monty’s candidate identity and pose updates.",
+        "Infer hidden mass differences from repeated observations of objects in flight."
       ],
-      "evidence_signal": "In reported experiments, repeated throws enabled identification of surface-identical objects with different hidden masses, integrated inference outperformed the separate-module baseline, and motion revealed previously unspecified object differences.",
-      "watch_item": "The framework assumes rigid objects; the abstract provides no quantitative results or evidence of robustness to real-world sensing and force uncertainty.",
+      "evidence_signal": "On look-alike objects with different hidden masses, the integrated system identified objects more reliably than a separate physics module and discovered unannounced differences from motion; the abstract reports no numerical results.",
+      "watch_item": "The framework targets rigid objects; robustness to noisy motion estimates and more complex dynamics remains unestablished in the abstract.",
       "hashtags": [
         "#ScientificMachineLearning",
-        "#EmbodiedAI",
+        "#SensorimotorAI",
         "#ObjectRecognition",
-        "#RigidBodyDynamics",
-        "#SensorimotorLearning"
+        "#IntuitivePhysics",
+        "#ReferenceFrames"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -962,7 +962,7 @@
       "paper_title": "Reference frames are the static limit of a dynamical representation",
       "paper_date": "2026-11-29",
       "paper_category": "Scientific Machine Learning",
-      "generated_at": "2026-12-01T04:33:15",
+      "generated_at": "2026-12-02T12:19:50",
       "generator": "openai"
     }
   },
@@ -996,20 +996,20 @@
     "score": 58,
     "infographic": {
       "key_insight": "Osler-9B leads five headline medical decision benchmarks at 78.0% macro accuracy while using less memory and delivering lower latency than pplx-27B.",
-      "engineering_relevance": "Open Apache-2.0 models enable fast, option-scoring workflows for clinical documentation, MS-DRG assignment, trial eligibility, and drug-warning screening.",
+      "engineering_relevance": "Compact option-scoring models offer an efficient alternative to prose generation for bounded clinical tasks such as diagnosis verification, trial screening, and drug-warning detection.",
       "method": [
-        "Per-item weighting and dynamic option-count augmentation target noisy clinical text and variable choice counts.",
-        "Format-matched KL-to-base regularization and dosed distillation help preserve general medical QA.",
-        "Dev-only temperature scaling calibrates decision scores."
+        "Per-item weighting and dynamic option-count augmentation.",
+        "Format-matched KL-to-base regularization and dosed distillation.",
+        "Dev-only temperature scaling for score calibration."
       ],
       "evidence_signal": "MedDecide-Bench evaluates 14 models across 9 sets totaling 35,769 items; Osler-9B achieves 90.1% accuracy on fresh post-cutoff decisions and External Panel ECE of 0.023.",
-      "watch_item": "Benchmark results and a local MIMIC-IV privacy audit do not establish prospective clinical safety or privacy across deployment settings.",
+      "watch_item": "Benchmark results and a local MIMIC-IV privacy audit do not establish deployment safety; Osler-4B also loses about 1 point on general QA versus its base.",
       "hashtags": [
         "#MedicalAI",
         "#ClinicalDecisionSupport",
-        "#OpenModels",
+        "#EfficientAI",
         "#ModelCalibration",
-        "#EfficientInference"
+        "#OpenModels"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -1017,7 +1017,7 @@
       "paper_title": "Osler: Open Medical Decision Models and MedDecide-Bench",
       "paper_date": "2026-11-29",
       "paper_category": "Scientific Discovery",
-      "generated_at": "2026-12-01T04:33:18",
+      "generated_at": "2026-12-02T12:19:53",
       "generator": "openai"
     }
   },
@@ -1048,21 +1048,21 @@
     ],
     "score": 58,
     "infographic": {
-      "key_insight": "Neural NP4G learns executable programs as neural networks and reuses verified programs to solve new relational reasoning tasks.",
-      "engineering_relevance": "Reusable, formally verified computational modules offer a route to systems that generalize beyond training examples within explicitly defined domains.",
+      "key_insight": "Neural NP4G learns executable neural-network programs from examples and stores verified programs as reusable functions for subsequent reasoning tasks.",
+      "engineering_relevance": "Reusable, formally checked computational modules could support reliable composition of learned reasoning systems within explicitly defined domains.",
       "method": [
         "Jointly learn program structure and numerical parameters in networks of computational nodes.",
-        "Store acquired programs as reusable automatically defined functions.",
-        "Use detectors and equivalence checking to verify candidates and feed counterexamples back into training."
+        "Use behavioral detectors and exact counterexamples to guide candidate acceptance or correction.",
+        "Verify extracted logic against task specifications and retain accepted programs as automatically defined functions."
       ],
-      "evidence_signal": "Selecting the first oracle-verified program among ten seeds per task produced a library covering all 14 tasks; with selected dependencies fixed, downstream acquisition succeeded in 74/100 primary and 22/40 auxiliary attempts.",
-      "watch_item": "Guarantees depend on exact detectors, declared input domains, and real-arithmetic semantics; floating-point deployment requires separate validation.",
+      "evidence_signal": "A 160-run comparison found counterexample feedback improved verified acquisition on two tasks; selecting the first oracle-verified program among ten seeds per task produced a library covering all 14 tasks, with fixed-dependency acquisition succeeding in 74/100 primary and 22/40 auxiliary attempts.",
+      "watch_item": "Correctness guarantees depend on known specifications, exact verification, declared input domains, and real arithmetic; floating-point implementations require separate validation.",
       "hashtags": [
         "#ProgramSynthesis",
         "#NeuroSymbolicAI",
         "#FormalVerification",
-        "#CompositionalLearning",
-        "#RelationalReasoning"
+        "#RelationalReasoning",
+        "#ReusablePrograms"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
@@ -1070,7 +1070,7 @@
       "paper_title": "Learning Programs as Neural Networks for Generalization and Reuse",
       "paper_date": "2026-11-29",
       "paper_category": "Literature and Knowledge Mining",
-      "generated_at": "2026-12-01T04:33:20",
+      "generated_at": "2026-12-02T12:19:55",
       "generator": "openai"
     }
   }

@@ -1,19 +1,19 @@
 {
-  "key_insight": "Test-time depth completion improves by explicitly selecting among underdetermined minimizers and replacing a degenerate adapter initialization.",
-  "engineering_relevance": "The approach adapts a frozen monocular metric-depth model to sparse measurements without a completion training set, reducing optimization cost and depth error.",
+  "key_insight": "Test-time depth completion is limited less by finding a minimizer than by selecting one that generalizes beyond sparse measured pixels.",
+  "engineering_relevance": "Explicit residual propagation and a nondegenerate initialization improve depth completion from a frozen monocular model without requiring a completion training set.",
   "method": [
-    "Analytically eliminate scale-and-shift alignment to expose an objective whose minimizers leave at least 95% of parameter dimensions free.",
+    "Analytically eliminate scale-and-shift alignment, revealing at least 95% unconstrained parameter dimensions and degenerate zero initialization.",
     "Use semiparametric residual propagation (SRP) to combine a predicted-depth correction with a harmonic field on a bandwidth-free affinity graph, constrained by measurements.",
-    "Use a spectral warm start (SWS) for the best rank-r descent step with analytically computed amplitude."
+    "Use a spectral warm start (SWS) to initialize adaptation with the best rank-r descent step and a computed amplitude."
   ],
-  "evidence_signal": "Across five benchmarks, 10 adaptation steps match or beat the 40-step baseline on every metric, reducing MAE by 27% on KITTI and 31% on DDAD; SRP alone requires no backward pass, runs 30–40× faster than baseline adaptation, and reduces MAE by 22% and 26%, respectively.",
-  "watch_item": "Graph construction and sensitivity to noisy or differently distributed sparse measurements warrant validation for deployment.",
+  "evidence_signal": "Across five benchmarks, 10 adaptation steps match or beat the 40-step baseline on every metric, reducing MAE by 27% on KITTI and 31% on DDAD; SRP alone runs 30–40× faster than baseline adaptation and reduces MAE by 22% and 26%, respectively.",
+  "watch_item": "Performance under noisy measurements or different sparsity patterns is not specified in the abstract and warrants validation before deployment.",
   "hashtags": [
     "#DepthCompletion",
     "#TestTimeOptimization",
     "#ComputerVision",
     "#LowRankAdaptation",
-    "#ScientificMachineLearning"
+    "#ResidualPropagation"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Selecting the Minimizer: Test-Time Depth Completion Beyond the Measured Pixels",
   "paper_date": "2026-11-29",
   "paper_category": "Literature and Knowledge Mining",
-  "generated_at": "2026-12-01T04:33:13",
+  "generated_at": "2026-12-02T12:19:48",
   "generator": "openai"
 }

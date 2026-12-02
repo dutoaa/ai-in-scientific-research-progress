@@ -1,19 +1,19 @@
 {
-  "key_insight": "Sharp neural shock fronts are not necessarily correctly located; combining integral-potential and strong-form residuals improves front localization.",
-  "engineering_relevance": "The approach supports neural simulation and solution-operator learning for conservation laws where both discontinuity position and time-dependent accuracy matter.",
+  "key_insight": "Sharp neural shock fronts can still be misplaced; combining integral-potential and strong-form residuals improves front localization in the reported experiments.",
+  "engineering_relevance": "More accurate shock positions and time-dependent predictions could improve learned surrogates for conservation-law simulations.",
   "method": [
-    "Represent an integral potential with a neural network and recover the conserved state by spatial differentiation.",
+    "Recover the conserved state by spatially differentiating a learned integral potential.",
     "Train with separately gradient-downweighted potential and strong-form residuals.",
-    "Extend to parameterized initial conditions using a shared network and a small set of labeled terminal profiles."
+    "Learn solution operators using a shared network conditioned on initial data, PDE residuals, and limited terminal-profile labels."
   ],
-  "evidence_signal": "Across Burgers and Euler tests, removing the potential residual increased terminal shock-position error by about 83× and 14× in paired ablations; with 25 labeled initial conditions, operator learning outperformed the authors’ RiemannONet implementation on nearly all tested Euler inputs across three seeds.",
-  "watch_item": "Local negative pressures at higher pressure ratios remain unresolved, limiting physical reliability in those regimes.",
+  "evidence_signal": "Tests cover 1D/2D Burgers and Euler Riemann problems: removing the potential residual increased terminal shock-position error about 83× and 14× in paired ablations; with 25 labeled initial conditions, operator learning beat the authors’ RiemannONet implementation on 100/100 low-pressure-ratio Euler test inputs across three seeds.",
+  "watch_item": "Local negative pressures remain unresolved at higher pressure ratios, limiting physical reliability in that regime.",
   "hashtags": [
     "#ScientificMachineLearning",
     "#PhysicsInformedNeuralNetworks",
     "#ConservationLaws",
-    "#OperatorLearning",
-    "#ShockCapturing"
+    "#ShockCapturing",
+    "#OperatorLearning"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Solving hyperbolic conservation laws and learning solution operators using integral-potential dual residuals and gradient downweighting",
   "paper_date": "2026-11-29",
   "paper_category": "Scientific Machine Learning",
-  "generated_at": "2026-12-01T04:32:51",
+  "generated_at": "2026-12-02T12:19:31",
   "generator": "openai"
 }
