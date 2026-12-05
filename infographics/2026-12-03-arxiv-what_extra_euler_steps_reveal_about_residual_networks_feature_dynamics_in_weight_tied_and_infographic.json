@@ -1,13 +1,13 @@
 {
-  "key_insight": "Inference-time Euler refinement suggests untied residual stages behave as sequences of distinct blockwise ODEs, while weight tying produces a smoother shared flow.",
-  "engineering_relevance": "Weight tying offers a parameter-saving design trade-off: the studied ConvNeXt-T variant used 34% fewer parameters with a 1.40-point ImageNet top-1 accuracy loss.",
+  "key_insight": "Inference-time refinement suggests trained residual stages behave as sequences of distinct blockwise ODEs, while weight tying turns a stage into a smoother shared flow.",
+  "engineering_relevance": "Weight tying offers a practical parameter–accuracy trade-off: the tested ConvNeXt-T variant used 34% fewer parameters at a cost of 1.40 top-1 points.",
   "method": [
-    "Without retraining, repeat each residual block R times with step size 1/R to refine resolution while preserving its integration horizon.",
+    "Without retraining, repeat each residual block R times with step size 1/R to refine resolution while preserving the integration horizon.",
     "Compare refinement with horizon changes and interpolation between consecutive blocks’ weights.",
-    "Analyze feature trajectories and intermediate-state classification in standard and weight-tied ConvNeXt-T stages."
+    "Trace feature dynamics in standard and weight-tied ConvNeXt-T stages."
   ],
-  "evidence_signal": "Across ConvNeXt, Swin and ResNet, 128-fold refinement cost less than one ImageNet top-1 point; horizon changes reduced accuracy to about 1%, and weight interpolation cost 8–23 points.",
-  "watch_item": "Results focus on vision, and the weight-tying comparison used only two runs per model under one training recipe; language-model generalization remains untested.",
+  "evidence_signal": "Across ConvNeXt, Swin and ResNet, 128-fold refinement cost less than one ImageNet top-1 point; in ConvNeXt-T, frozen downstream layers classified tied-stage features after three blocks at 72.2%, versus 32.5% for the standard stage.",
+  "watch_item": "Evidence is limited to vision, and the weight-tying accuracy comparison used only two runs per model under one training recipe.",
   "hashtags": [
     "#ResidualNetworks",
     "#NeuralODEs",
@@ -21,6 +21,6 @@
   "paper_title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
   "paper_date": "2026-12-03",
   "paper_category": "Modeling and Simulation",
-  "generated_at": "2026-12-04T21:53:54",
+  "generated_at": "2026-12-05T21:48:49",
   "generator": "openai"
 }
