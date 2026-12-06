@@ -1,19 +1,19 @@
 {
-  "key_insight": "DDMD-V distills uniform discrete video diffusion into a one-pass generator that slightly exceeds its 50-step teacher’s reported VBench score.",
-  "engineering_relevance": "Reducing inference from 100 function evaluations to one offers a promising route to low-latency video generation, with over 50 generated frames per second on a single H200 GPU.",
+  "key_insight": "DDMD-V distills uniform discrete video diffusion into a one-step generator, Mei, with comparable VBench performance to its 50-step teacher.",
+  "engineering_relevance": "Mei reduces inference from 100 guided teacher network evaluations to one and exceeds 50 generated video frames per second with BF16 inference on a single H200 GPU.",
   "method": [
-    "Distill URSA-1.7B into the one-step student Mei using on-policy distribution matching.",
-    "Match token distributions at student-induced intermediate states along the teacher’s metric-dependent corruption path.",
-    "Add spatiotemporal adversarial regularization in FSQ embedding space to encourage coherent multi-token structure."
+    "Distill the URSA-1.7B teacher using on-policy distribution matching for uniform discrete diffusion.",
+    "Construct student-induced intermediate states along the teacher’s metric-dependent corruption path.",
+    "Add spatiotemporal adversarial regularization in FSQ embedding space to complement token-level matching."
   ],
-  "evidence_signal": "For 49-frame, 320×512 videos containing 33,280 discrete tokens, Mei scores 82.25 on VBench Total versus the teacher’s 81.75; BF16 throughput exceeds 50 frames per second.",
-  "watch_item": "Reported throughput is specific to BF16 inference on an H200; performance on less capable hardware or longer, higher-resolution videos is not established in the abstract.",
+  "evidence_signal": "For 49-frame, 320×512 videos comprising 33,280 discrete tokens, Mei achieves a VBench Total of 82.25 versus 81.75 for the 50-step teacher.",
+  "watch_item": "Reported throughput depends on H200 hardware and BF16 inference; the abstract does not establish end-to-end latency or performance across other hardware and video lengths.",
   "hashtags": [
     "#VideoGeneration",
     "#DiscreteDiffusion",
     "#ModelDistillation",
-    "#EfficientAI",
-    "#SpatiotemporalModeling"
+    "#OneStepGeneration",
+    "#EfficientAI"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
   "paper_date": "2026-12-03",
   "paper_category": "Literature and Knowledge Mining",
-  "generated_at": "2026-12-05T21:48:51",
+  "generated_at": "2026-12-06T21:40:42",
   "generator": "openai"
 }

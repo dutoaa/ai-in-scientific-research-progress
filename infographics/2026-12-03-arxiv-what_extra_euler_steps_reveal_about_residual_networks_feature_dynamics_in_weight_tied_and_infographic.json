@@ -1,13 +1,13 @@
 {
-  "key_insight": "Inference-time refinement suggests trained residual stages behave as sequences of distinct blockwise ODEs, while weight tying turns a stage into a smoother shared flow.",
-  "engineering_relevance": "Weight tying offers a practical parameter–accuracy trade-off: the tested ConvNeXt-T variant used 34% fewer parameters at a cost of 1.40 top-1 points.",
+  "key_insight": "Inference-time Euler refinement suggests trained residual stages act as sequences of distinct blockwise ODEs, while weight tying produces a smoother shared flow.",
+  "engineering_relevance": "Weight tying offers a parameter–accuracy trade-off: the studied ConvNeXt-T variant used 34% fewer parameters while losing 1.40 ImageNet top-1 points.",
   "method": [
-    "Without retraining, repeat each residual block R times with step size 1/R to refine resolution while preserving the integration horizon.",
-    "Compare refinement with horizon changes and interpolation between consecutive blocks’ weights.",
+    "Without retraining, replace each residual block with R repeated applications using step size 1/R, preserving its integration horizon.",
+    "Compare refinement with horizon changes and interpolation of consecutive blocks’ weights.",
     "Trace feature dynamics in standard and weight-tied ConvNeXt-T stages."
   ],
-  "evidence_signal": "Across ConvNeXt, Swin and ResNet, 128-fold refinement cost less than one ImageNet top-1 point; in ConvNeXt-T, frozen downstream layers classified tied-stage features after three blocks at 72.2%, versus 32.5% for the standard stage.",
-  "watch_item": "Evidence is limited to vision, and the weight-tying accuracy comparison used only two runs per model under one training recipe.",
+  "evidence_signal": "Across ConvNeXt, Swin and ResNet, 128-fold refinement cost less than one ImageNet top-1 point; horizon changes reduced accuracy to about 1%, and weight interpolation cost 8–23 points.",
+  "watch_item": "Evidence is limited to vision models, with the weight-tying comparison based on two runs per model under one training recipe.",
   "hashtags": [
     "#ResidualNetworks",
     "#NeuralODEs",
@@ -21,6 +21,6 @@
   "paper_title": "What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages",
   "paper_date": "2026-12-03",
   "paper_category": "Modeling and Simulation",
-  "generated_at": "2026-12-05T21:48:49",
+  "generated_at": "2026-12-06T21:40:41",
   "generator": "openai"
 }

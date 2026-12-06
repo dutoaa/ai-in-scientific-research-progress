@@ -1,6 +1,6 @@
 # AI Scientists and AI-for-Science Progress Public Resources
 
-Generated: 2026-12-05
+Generated: 2026-12-06
 Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 
 ## 1. StageGate-RSI: Stage-Decoupled Attribution and Statistically Gated Recursive Self-Improvement for Agentic Vulnerability Discovery
