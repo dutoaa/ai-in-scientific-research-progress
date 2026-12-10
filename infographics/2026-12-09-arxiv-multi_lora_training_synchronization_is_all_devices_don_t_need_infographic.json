@@ -1,0 +1,26 @@
+{
+  "key_insight": "MintZero removes cross-GPU synchronization from concurrent LoRA training by exploiting a frozen shared backbone and independent tenant adapters.",
+  "engineering_relevance": "Dynamic scheduling and asynchronous host optimization can reduce GPU stalls and improve utilization for online, multi-tenant fine-tuning.",
+  "method": [
+    "Read backbone shards from peer GPUs without requiring peer participation during compute.",
+    "Offload adapter gradients to host shared memory for asynchronous CPU optimizer updates.",
+    "Pack variable-length requests into multi-LoRA batches and steal tail batches while preserving per-session step order."
+  ],
+  "evidence_signal": "Across Qwen3.5-9B and Qwen3.8-27B, the abstract reports up to 5.58× throughput versus FSDP2, 1.04–1.45× versus enhanced FSDP2, and 98.2% active GPU utilization under bursty arrivals.",
+  "watch_item": "Performance may depend on peer-memory bandwidth and CPU optimizer capacity; the abstract reports evaluation on only two model sizes.",
+  "hashtags": [
+    "#LoRA",
+    "#MultiTenantAI",
+    "#DistributedTraining",
+    "#GPUUtilization",
+    "#AsynchronousTraining"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-09-arxiv-multi_lora_training_synchronization_is_all_devices_don_t_need",
+  "paper_title": "Multi-LoRA Training: Synchronization Is All Devices Don't Need",
+  "paper_date": "2026-12-09",
+  "paper_category": "AI scientific research",
+  "generated_at": "2026-12-10T04:57:37",
+  "generator": "openai"
+}

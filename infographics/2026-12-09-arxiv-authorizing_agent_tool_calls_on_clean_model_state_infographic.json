@@ -1,0 +1,26 @@
+{
+  "key_insight": "Escrow authorizes tool-call targets using model state saved before exposure to untrusted content, preventing that content from independently authorizing new targets.",
+  "engineering_relevance": "A serving-layer reference monitor moves authorization below untrusted agent frameworks and works unchanged across stock SGLang, vLLM, and llama.cpp.",
+  "method": [
+    "Tag input tokens by source and preserve the clean model state.",
+    "Hold side-effecting calls after untrusted reads; release them if a clean-state fork names the same targets, otherwise ask the user.",
+    "Optionally retain clean state in GPU memory and enable audit replay of release decisions."
+  ],
+  "evidence_signal": "On AgentDojo and AgentDyn, including adaptive attacks, Escrow matched ask-every-call task completion, ran no attacker-supplied target without approval, and reduced user prompts by 15%–19%; throughput stayed within 12% of the strongest tuned baseline while saved state fit in GPU memory.",
+  "watch_item": "Target authorization does not establish the safety of attacker-influenced call content, and the reported throughput bound depends on saved state fitting in GPU memory.",
+  "hashtags": [
+    "#LLMSecurity",
+    "#PromptInjection",
+    "#AIAgents",
+    "#ToolAuthorization",
+    "#LLMServing"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-09-arxiv-authorizing_agent_tool_calls_on_clean_model_state",
+  "paper_title": "Authorizing Agent Tool Calls on Clean Model State",
+  "paper_date": "2026-12-09",
+  "paper_category": "AI scientific research",
+  "generated_at": "2026-12-10T04:57:46",
+  "generator": "openai"
+}
