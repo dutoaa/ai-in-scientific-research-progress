@@ -1,164 +1,164 @@
 # AI Scientists and AI-for-Science Progress Public Resources
 
-Generated: 2026-12-10
+Generated: 2026-12-11
 Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 
-## 1. Shared roots, national divides: Mapping the commercial data supply network for large language models
+## 1. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
 
-- Date: 2026-12-09
-- Category: AI Scientists and Research Agents
-- arXiv: https://arxiv.org/abs/2612.15301v1
-- PDF: https://arxiv.org/pdf/2612.15301v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-shared_roots_national_divides_mapping_the_commercial_data_supply_network_for_large_languag_infographic.json
+- Date: 2026-12-10
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.17347v1
+- PDF: https://arxiv.org/pdf/2612.17347v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-mi_mmsearch_multi_image_vision_centric_benchmark_for_multimodal_agentic_search_infographic.json
 
-## 2. Fairness in Cooperative Coevolution: Ownership, Order, and Share
+## 2. AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems
 
-- Date: 2026-12-09
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.15159v1
-- PDF: https://arxiv.org/pdf/2612.15159v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-fairness_in_cooperative_coevolution_ownership_order_and_share_infographic.json
+- Date: 2026-12-10
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.17228v1
+- PDF: https://arxiv.org/pdf/2612.17228v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-agentopt_v0_2_technical_report_cost_efficient_multi_objective_client_side_optimization_for_infographic.json
 
-## 3. Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design
+## 3. Iterative Value-Guided Tilting for Fine-Tuning Discrete Diffusion Models
 
-- Date: 2026-12-09
+- Date: 2026-12-10
+- Category: Biomedical and Physical Sciences
+- arXiv: https://arxiv.org/abs/2612.17203v1
+- PDF: https://arxiv.org/pdf/2612.17203v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-iterative_value_guided_tilting_for_fine_tuning_discrete_diffusion_models_infographic.json
+
+## 4. The Vase Test: When Honest Work Fails the Check in Robot-Use Agents
+
+- Date: 2026-12-10
+- Category: Autonomous Labs
+- arXiv: https://arxiv.org/abs/2612.17223v1
+- PDF: https://arxiv.org/pdf/2612.17223v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-the_vase_test_when_honest_work_fails_the_check_in_robot_use_agents_infographic.json
+
+## 5. Understanding and Harnessing Latent Knowledge in Large Foundation Models
+
+- Date: 2026-12-10
 - Category: Scientific Discovery
-- arXiv: https://arxiv.org/abs/2612.15018v1
-- PDF: https://arxiv.org/pdf/2612.15018v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-aligning_denoising_generative_models_with_reinforcement_learning_for_structure_based_drug_infographic.json
+- arXiv: https://arxiv.org/abs/2612.17246v1
+- PDF: https://arxiv.org/pdf/2612.17246v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-understanding_and_harnessing_latent_knowledge_in_large_foundation_models_infographic.json
 
-## 4. Multi-level Equivalent Parallel Exam Papers Generation via Heterogeneous Graph-based Reinforcement Learning
+## 6. Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
 
-- Date: 2026-12-09
+- Date: 2026-12-10
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.15129v1
-- PDF: https://arxiv.org/pdf/2612.15129v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-multi_level_equivalent_parallel_exam_papers_generation_via_heterogeneous_graph_based_reinf_infographic.json
+- arXiv: https://arxiv.org/abs/2612.17326v1
+- PDF: https://arxiv.org/pdf/2612.17326v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-cognitive_zeitgeist_interactive_framework_to_map_how_tools_impact_humans_infographic.json
 
-## 5. DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models
+## 7. FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning
 
-- Date: 2026-12-09
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.15221v1
-- PDF: https://arxiv.org/pdf/2612.15221v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-dizo_sample_heterogeneity_aware_direction_reweighting_for_zeroth_order_fine_tuning_of_larg_infographic.json
-
-## 6. A Structure-Aware Gradient Conflict Mitigation Framework for Parameter Sharing in Multi-Agent Reinforcement Learning
-
-- Date: 2026-12-09
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.15094v1
-- PDF: https://arxiv.org/pdf/2612.15094v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-a_structure_aware_gradient_conflict_mitigation_framework_for_parameter_sharing_in_multi_ag_infographic.json
-
-## 7. Cooperation Bench: Tools Are Easy, People Are Hard
-
-- Date: 2026-12-09
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.15271v1
-- PDF: https://arxiv.org/pdf/2612.15271v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-cooperation_bench_tools_are_easy_people_are_hard_infographic.json
-
-## 8. Authorization Is Not Enforcement: Provenance-Guided Value Control for Information Leakage in Multi-User LLM Agents
-
-- Date: 2026-12-09
+- Date: 2026-12-10
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.15113v1
-- PDF: https://arxiv.org/pdf/2612.15113v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-authorization_is_not_enforcement_provenance_guided_value_control_for_information_leakage_i_infographic.json
+- arXiv: https://arxiv.org/abs/2612.17241v1
+- PDF: https://arxiv.org/pdf/2612.17241v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-fm_pochi_32b_beyond_open_weights_with_a_fully_open_imo_medalist_llm_to_study_emergent_math_infographic.json
 
-## 9. The Bonn EEG dataset was never designed for epilepsy diagnosis
+## 8. Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents
 
-- Date: 2026-12-09
+- Date: 2026-12-10
 - Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.15061v1
-- PDF: https://arxiv.org/pdf/2612.15061v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-the_bonn_eeg_dataset_was_never_designed_for_epilepsy_diagnosis_infographic.json
+- arXiv: https://arxiv.org/abs/2612.17231v1
+- PDF: https://arxiv.org/pdf/2612.17231v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-typed_plans_lightweight_judges_rethinking_representation_and_verification_in_tool_calling_infographic.json
 
-## 10. LLM-Powered Intrusion Detection Systems for Unmanned Aerial Vehicles
+## 9. MatterGen2: Inverse design of inorganic materials with up to 100 atoms
 
-- Date: 2026-12-09
+- Date: 2026-12-10
+- Category: Scientific Discovery
+- arXiv: https://arxiv.org/abs/2612.17224v1
+- PDF: https://arxiv.org/pdf/2612.17224v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-mattergen2_inverse_design_of_inorganic_materials_with_up_to_100_atoms_infographic.json
+
+## 10. From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking
+
+- Date: 2026-12-10
+- Category: AI Scientists and Research Agents
+- arXiv: https://arxiv.org/abs/2612.17179v1
+- PDF: https://arxiv.org/pdf/2612.17179v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-from_coverage_to_checking_a_post_training_recipe_for_systemverilog_testbench_stimulus_and_infographic.json
+
+## 11. RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems
+
+- Date: 2026-12-10
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.15196v1
-- PDF: https://arxiv.org/pdf/2612.15196v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-llm_powered_intrusion_detection_systems_for_unmanned_aerial_vehicles_infographic.json
+- arXiv: https://arxiv.org/abs/2612.17124v1
+- PDF: https://arxiv.org/pdf/2612.17124v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-romem_role_owned_memory_with_collaboration_traces_for_multi_agent_systems_infographic.json
 
-## 11. WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction
+## 12. Consensus-Gated Lateral Prompting for Mathematical Discovery
 
-- Date: 2026-12-09
+- Date: 2026-12-10
+- Category: Scientific Discovery
+- arXiv: https://arxiv.org/abs/2612.17067v1
+- PDF: https://arxiv.org/pdf/2612.17067v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-consensus_gated_lateral_prompting_for_mathematical_discovery_infographic.json
+
+## 13. Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection
+
+- Date: 2026-12-10
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.17247v1
+- PDF: https://arxiv.org/pdf/2612.17247v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-hierarchically_gated_spiking_neural_networks_for_interpretable_arrhythmia_detection_infographic.json
+
+## 14. Validating the Decision Basis of LLM Resume Screeners
+
+- Date: 2026-12-10
+- Category: Scientific Discovery
+- arXiv: https://arxiv.org/abs/2612.17139v1
+- PDF: https://arxiv.org/pdf/2612.17139v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-validating_the_decision_basis_of_llm_resume_screeners_infographic.json
+
+## 15. CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping
+
+- Date: 2026-12-10
+- Category: AI Scientists and Research Agents
+- arXiv: https://arxiv.org/abs/2612.17119v1
+- PDF: https://arxiv.org/pdf/2612.17119v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-cafe_cost_efficient_agentic_explanation_of_sae_features_via_stagnation_aware_early_stoppin_infographic.json
+
+## 16. Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
+
+- Date: 2026-12-10
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.17333v1
+- PDF: https://arxiv.org/pdf/2612.17333v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-mini_frontier_lab_can_agents_automate_ai_research_and_train_language_models_from_scratch_infographic.json
+
+## 17. Which SDE Does Bridge Matching Learn from Time Series?
+
+- Date: 2026-12-10
 - Category: Modeling and Simulation
-- arXiv: https://arxiv.org/abs/2612.15307v1
-- PDF: https://arxiv.org/pdf/2612.15307v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-worldscape_3_0_reality_grounded_agentic_world_models_for_open_ended_interaction_infographic.json
+- arXiv: https://arxiv.org/abs/2612.17252v1
+- PDF: https://arxiv.org/pdf/2612.17252v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-which_sde_does_bridge_matching_learn_from_time_series_infographic.json
 
-## 12. LORE: Learning to Omit Redundant Experts
+## 18. ASSAY: Testing Harness Edits Where the Agent Fails
 
-- Date: 2026-12-09
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.15200v1
-- PDF: https://arxiv.org/pdf/2612.15200v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-lore_learning_to_omit_redundant_experts_infographic.json
-
-## 13. GENIE: Letting Coding Agents Out of the Bottle for Hardware Design
-
-- Date: 2026-12-09
-- Category: AI Scientists and Research Agents
-- arXiv: https://arxiv.org/abs/2612.15051v1
-- PDF: https://arxiv.org/pdf/2612.15051v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-genie_letting_coding_agents_out_of_the_bottle_for_hardware_design_infographic.json
-
-## 14. Multi-LoRA Training: Synchronization Is All Devices Don't Need
-
-- Date: 2026-12-09
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.15016v1
-- PDF: https://arxiv.org/pdf/2612.15016v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-multi_lora_training_synchronization_is_all_devices_don_t_need_infographic.json
-
-## 15. Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs
-
-- Date: 2026-12-09
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.15180v1
-- PDF: https://arxiv.org/pdf/2612.15180v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-decomposition_adaptive_2_fwl_efficient_graph_representation_learning_via_cut_vertices_and_infographic.json
-
-## 16. MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens
-
-- Date: 2026-12-09
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.15131v1
-- PDF: https://arxiv.org/pdf/2612.15131v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-mira_multimodal_interleaved_reasoning_with_adaptive_visual_tokens_infographic.json
-
-## 17. Multiplicity Amnesia and Paralysis in LLM Data Agents
-
-- Date: 2026-12-09
+- Date: 2026-12-10
 - Category: Scientific Discovery
-- arXiv: https://arxiv.org/abs/2612.15333v1
-- PDF: https://arxiv.org/pdf/2612.15333v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-multiplicity_amnesia_and_paralysis_in_llm_data_agents_infographic.json
+- arXiv: https://arxiv.org/abs/2612.17171v1
+- PDF: https://arxiv.org/pdf/2612.17171v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-assay_testing_harness_edits_where_the_agent_fails_infographic.json
 
-## 18. Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play
+## 19. Evidence-Grounded OTC Medication Identification with Compact Models and a Large Language Model
 
-- Date: 2026-12-09
+- Date: 2026-12-10
 - Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.15329v1
-- PDF: https://arxiv.org/pdf/2612.15329v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-would_firms_adopt_llm_pricing_agents_algorithm_choice_equilibria_punishment_tests_and_fini_infographic.json
+- arXiv: https://arxiv.org/abs/2612.17051v1
+- PDF: https://arxiv.org/pdf/2612.17051v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-evidence_grounded_otc_medication_identification_with_compact_models_and_a_large_language_m_infographic.json
 
-## 19. Authorizing Agent Tool Calls on Clean Model State
+## 20. Learning Electron Densities for Quantum-Informed Modeling of Biological Systems
 
-- Date: 2026-12-09
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.15274v1
-- PDF: https://arxiv.org/pdf/2612.15274v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-authorizing_agent_tool_calls_on_clean_model_state_infographic.json
-
-## 20. OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs
-
-- Date: 2026-12-09
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.15217v1
-- PDF: https://arxiv.org/pdf/2612.15217v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-09-arxiv-otknow_measuring_closed_book_factual_knowledge_of_operational_technology_devices_in_llms_infographic.json
+- Date: 2026-12-10
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.17340v1
+- PDF: https://arxiv.org/pdf/2612.17340v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-10-arxiv-learning_electron_densities_for_quantum_informed_modeling_of_biological_systems_infographic.json
