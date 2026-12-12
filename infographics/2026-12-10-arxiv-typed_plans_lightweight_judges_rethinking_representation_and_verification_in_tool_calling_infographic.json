@@ -1,13 +1,13 @@
 {
-  "key_insight": "Typed plans and selective verification let a 4B tool-calling planner approach a large-model reviewer system’s relevance with far fewer reviewer calls and harmful interventions.",
-  "engineering_relevance": "Explicit data references, return types and safety tags offer a practical structure for checking API workflows while reserving expensive models for flagged cases.",
+  "key_insight": "Typed plans and selective verification let a 4B tool-calling planner nearly match a large-model reviewer system while requiring far fewer reviewer calls.",
+  "engineering_relevance": "Explicit types and data references, paired with threshold-based escalation, offer a practical way to reduce review overhead and harmful edits in tool-calling pipelines.",
   "method": [
-    "A Qwen3-4B planner generates a typed intermediate representation with data references, return types and safe/danger tags.",
-    "JEV screens plans before execution and each step afterward using label probabilities and a fixed threshold.",
+    "A Qwen3-4B planner generates typed intermediate plans with data references, return types, and safe/danger tags.",
+    "JEV screens plans before execution and individual steps afterward using label probabilities and a fixed threshold.",
     "A 27B editor and judge intervene only when JEV flags a problem."
   ],
-  "evidence_signal": "On BFCL Non-Live, the system scores 91.2 relevance versus 91.8 for GPT-4o with an o3-mini reviewer, uses 9.5× fewer reviewer calls and reports 0.6% versus 11.7% harm; LoRA tuning raises relevance to 94.9.",
-  "watch_item": "A fixed probability threshold does not guarantee correct verification; deployment requires validating missed errors and unnecessary escalations on the target APIs.",
+  "evidence_signal": "On BFCL Non-Live, the system scored 91.2 relevance versus 91.8 for the reviewer baseline, used 9.5× fewer reviewer calls, and reduced reported harm from 11.7% to 0.6%; LoRA tuning raised relevance to 94.9.",
+  "watch_item": "A fixed decision threshold does not guarantee correctness; verifier calibration and missed unsafe calls remain deployment concerns.",
   "hashtags": [
     "#ToolCalling",
     "#AIAgents",
@@ -21,6 +21,6 @@
   "paper_title": "Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents",
   "paper_date": "2026-12-10",
   "paper_category": "AI scientific research",
-  "generated_at": "2026-12-11T07:07:18",
+  "generated_at": "2026-12-12T06:58:59",
   "generator": "openai"
 }
