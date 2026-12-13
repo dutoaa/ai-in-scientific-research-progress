@@ -1,16 +1,16 @@
 {
-  "key_insight": "ASSAY improves agent harness evolution by testing whether an edit actually causes better outcomes at specific execution states, rather than trusting whole-run success.",
-  "engineering_relevance": "It provides a framework for validating prompt, tool, memory, and control-logic changes around frozen models before retaining them.",
+  "key_insight": "ASSAY tests harness edits at specific execution states to distinguish genuine improvements from successful reruns that do not depend on the edit.",
+  "engineering_relevance": "It provides a controlled way to improve prompts, tools, memory, and control logic around a frozen LLM without mistaking incidental success for an effective change.",
   "method": [
-    "Build a trajectory prefix tree to locate states where successful and failed runs diverge.",
-    "Branch from the same state for paired counterfactual runs with and without a candidate edit.",
-    "Repeat paired runs on held-out states using a sequential test, retaining edits only when they still help."
+    "Organize trajectories into a prefix tree to locate states where successful and failed runs diverge.",
+    "Branch from the same state for paired counterfactual runs with and without each candidate edit.",
+    "Use sequential testing on held-out states and retain edits only if they continue to help."
   ],
-  "evidence_signal": "Across four benchmarks and two models, ASSAY ranked highest among evaluated evolution methods in all eight settings, averaging 5.6 points above the strongest baseline under the same rollout budget.",
-  "watch_item": "Reliable paired counterfactual testing requires reproducible state branching, which may be difficult in environments with irreversible actions or external side effects.",
+  "evidence_signal": "Across four benchmarks and two models, ASSAY achieves the highest test score among evaluated evolution methods in all eight settings, averaging 5.6 points above the strongest baseline under the same rollout budget.",
+  "watch_item": "Implementation requires reliable execution-state restoration so paired runs remain comparable.",
   "hashtags": [
-    "#AIAgents",
-    "#HarnessEngineering",
+    "#LLMAgents",
+    "#HarnessEvolution",
     "#CounterfactualTesting",
     "#AgentEvaluation",
     "#ScientificDiscovery"
@@ -21,6 +21,6 @@
   "paper_title": "ASSAY: Testing Harness Edits Where the Agent Fails",
   "paper_date": "2026-12-10",
   "paper_category": "Scientific Discovery",
-  "generated_at": "2026-12-12T06:59:19",
+  "generated_at": "2026-12-13T05:32:47",
   "generator": "openai"
 }
