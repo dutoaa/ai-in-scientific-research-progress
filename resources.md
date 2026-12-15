@@ -1,164 +1,164 @@
 # AI Scientists and AI-for-Science Progress Public Resources
 
-Generated: 2026-12-14
+Generated: 2026-12-15
 Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 
-## 1. PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics
+## 1. PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs
 
-- Date: 2026-12-11
+- Date: 2026-12-14
+- Category: AI Scientists and Research Agents
+- arXiv: https://arxiv.org/abs/2612.22794v1
+- PDF: https://arxiv.org/pdf/2612.22794v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-prefertripplan_benchmarking_preference_aware_planning_with_llms_infographic.json
+
+## 2. Agentic Controller Design from Quantitative and Natural-Language Feedback
+
+- Date: 2026-12-14
+- Category: AI Scientists and Research Agents
+- arXiv: https://arxiv.org/abs/2612.22550v1
+- PDF: https://arxiv.org/pdf/2612.22550v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-agentic_controller_design_from_quantitative_and_natural_language_feedback_infographic.json
+
+## 3. Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries
+
+- Date: 2026-12-14
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.22549v1
+- PDF: https://arxiv.org/pdf/2612.22549v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-behind_the_assembly_line_detecting_llm_authorship_in_compiled_go_binaries_infographic.json
+
+## 4. RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement
+
+- Date: 2026-12-14
+- Category: Autonomous Labs
+- arXiv: https://arxiv.org/abs/2612.22670v1
+- PDF: https://arxiv.org/pdf/2612.22670v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-rsi_audit_measuring_frontier_agents_on_auditing_rl_environments_for_recursive_self_improve_infographic.json
+
+## 5. Graph Neural Networks for Explainable and Uncertainty-Aware Design of Permanent-Magnet Microstructures
+
+- Date: 2026-12-14
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.22643v1
+- PDF: https://arxiv.org/pdf/2612.22643v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-graph_neural_networks_for_explainable_and_uncertainty_aware_design_of_permanent_magnet_mic_infographic.json
+
+## 6. Neural Learnability and Verifier Information Efficiency of Substructural Logic Under Zero-Code Pretraining Priors
+
+- Date: 2026-12-14
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.22881v1
+- PDF: https://arxiv.org/pdf/2612.22881v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-neural_learnability_and_verifier_information_efficiency_of_substructural_logic_under_zero_infographic.json
+
+## 7. UTRMAR: Bridging Continuous Guidance and Local Control for 5'UTR Design
+
+- Date: 2026-12-14
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.22580v1
+- PDF: https://arxiv.org/pdf/2612.22580v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-utrmar_bridging_continuous_guidance_and_local_control_for_5_utr_design_infographic.json
+
+## 8. Resource-Constrained Sampling for Long-Tailed Multi-Domain RLVR
+
+- Date: 2026-12-14
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.22677v1
+- PDF: https://arxiv.org/pdf/2612.22677v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-resource_constrained_sampling_for_long_tailed_multi_domain_rlvr_infographic.json
+
+## 9. PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing
+
+- Date: 2026-12-14
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.22668v1
+- PDF: https://arxiv.org/pdf/2612.22668v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-pi_dann_physics_informed_domain_adversarial_networks_for_zero_shot_cross_domain_wi_fi_sens_infographic.json
+
+## 10. Operator Language Model: a world model of PDEs with the precision of numerical solvers
+
+- Date: 2026-12-14
 - Category: Modeling and Simulation
-- arXiv: https://arxiv.org/abs/2612.19022v1
-- PDF: https://arxiv.org/pdf/2612.19022v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-polycosci_a_recurrent_agent_harness_for_polymer_discovery_with_molecular_dynamics_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22806v1
+- PDF: https://arxiv.org/pdf/2612.22806v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-operator_language_model_a_world_model_of_pdes_with_the_precision_of_numerical_solvers_infographic.json
 
-## 2. Fully Physics-Informed Neural Operator Learning for Inverse Helmholtz Scattering with Geometry Encoding
+## 11. Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation
 
-- Date: 2026-12-11
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.18853v1
-- PDF: https://arxiv.org/pdf/2612.18853v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-fully_physics_informed_neural_operator_learning_for_inverse_helmholtz_scattering_with_geom_infographic.json
-
-## 3. Stochastic Subspace Descent Algorithms for Non-Convex Black-Box Optimization
-
-- Date: 2026-12-11
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.18971v1
-- PDF: https://arxiv.org/pdf/2612.18971v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-stochastic_subspace_descent_algorithms_for_non_convex_black_box_optimization_infographic.json
-
-## 4. HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
-
-- Date: 2026-12-11
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.19018v1
-- PDF: https://arxiv.org/pdf/2612.19018v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-harnesskg_evolving_hypergraph_memory_for_llm_context_engineering_infographic.json
-
-## 5. RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement
-
-- Date: 2026-12-11
-- Category: Scientific Discovery
-- arXiv: https://arxiv.org/abs/2612.18769v1
-- PDF: https://arxiv.org/pdf/2612.18769v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-rsi_compass_an_extensible_framework_for_evaluating_autonomous_research_self_improvement_an_infographic.json
-
-## 6. Learning Inference Clocks for Finite-Step Generative ODEs
-
-- Date: 2026-12-11
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.18839v1
-- PDF: https://arxiv.org/pdf/2612.18839v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-learning_inference_clocks_for_finite_step_generative_odes_infographic.json
-
-## 7. A Transformer-Based Architecture for Reinforcement Learning in Tales of Tribute
-
-- Date: 2026-12-11
+- Date: 2026-12-14
 - Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.18784v1
-- PDF: https://arxiv.org/pdf/2612.18784v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-a_transformer_based_architecture_for_reinforcement_learning_in_tales_of_tribute_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22753v1
+- PDF: https://arxiv.org/pdf/2612.22753v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-closing_the_horizon_gaps_in_sample_efficient_offline_reinforcement_learning_with_function_infographic.json
 
-## 8. PINE: Learning Humanoid State Estimation from Collocation Points under Physical Constraints
+## 12. Hierarchical LLM-as-a-Judge for Enterprise Model Governance: Risk-Aware ML Release Decisions through Context Engineering
 
-- Date: 2026-12-11
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.18951v1
-- PDF: https://arxiv.org/pdf/2612.18951v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-pine_learning_humanoid_state_estimation_from_collocation_points_under_physical_constraints_infographic.json
-
-## 9. R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution
-
-- Date: 2026-12-11
+- Date: 2026-12-14
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.18709v1
-- PDF: https://arxiv.org/pdf/2612.18709v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-r3trace_inspectable_long_context_reasoning_with_evidence_attribution_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22542v1
+- PDF: https://arxiv.org/pdf/2612.22542v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-hierarchical_llm_as_a_judge_for_enterprise_model_governance_risk_aware_ml_release_decision_infographic.json
 
-## 10. L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse
+## 13. An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems
 
-- Date: 2026-12-11
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.18998v1
-- PDF: https://arxiv.org/pdf/2612.18998v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-l2ofor2sp_learning_to_optimize_for_two_stage_stochastic_programs_with_continuous_recourse_infographic.json
-
-## 11. Targeted Neuron Editing Reduces Group Performance Gaps in Trained Risk Models
-
-- Date: 2026-12-11
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.18958v1
-- PDF: https://arxiv.org/pdf/2612.18958v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-targeted_neuron_editing_reduces_group_performance_gaps_in_trained_risk_models_infographic.json
-
-## 12. Best Arm Identification with Biased Contexts
-
-- Date: 2026-12-11
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.18944v1
-- PDF: https://arxiv.org/pdf/2612.18944v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-best_arm_identification_with_biased_contexts_infographic.json
-
-## 13. Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design
-
-- Date: 2026-12-11
-- Category: Scientific Discovery
-- arXiv: https://arxiv.org/abs/2612.18909v1
-- PDF: https://arxiv.org/pdf/2612.18909v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-traveling_light_a_bayesian_optimization_layer_for_parallel_experimental_design_infographic.json
-
-## 14. AAFT: Anatomy-Aware Federated Fine-Tuning for Communication-Efficient VLM Adaptation
-
-- Date: 2026-12-11
+- Date: 2026-12-14
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.18712v1
-- PDF: https://arxiv.org/pdf/2612.18712v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-aaft_anatomy_aware_federated_fine_tuning_for_communication_efficient_vlm_adaptation_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22815v1
+- PDF: https://arxiv.org/pdf/2612.22815v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-an_interactive_simulation_benchmark_for_sequential_diagnosis_of_engineered_systems_infographic.json
 
-## 15. Machine-learned molecular dynamics on a photonic processor
+## 14. Strategic Oscillation, Adaptive Memory, and Variable Neighborhood Search: A Framework for AI-Integrated Optimization
 
-- Date: 2026-12-11
+- Date: 2026-12-14
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.22803v1
+- PDF: https://arxiv.org/pdf/2612.22803v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-strategic_oscillation_adaptive_memory_and_variable_neighborhood_search_a_framework_for_ai_infographic.json
+
+## 15. FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization
+
+- Date: 2026-12-14
+- Category: Biomedical and Physical Sciences
+- arXiv: https://arxiv.org/abs/2612.22775v1
+- PDF: https://arxiv.org/pdf/2612.22775v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-flex_edit_constraint_adaptive_molecular_editing_with_mode_aware_reward_optimization_infographic.json
+
+## 16. A Shooting-Type Physics-Informed Neural Network for Quasinormal Modes of Massive Scalar Fields in Schwarzschild Spacetime
+
+- Date: 2026-12-14
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.22526v1
+- PDF: https://arxiv.org/pdf/2612.22526v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-a_shooting_type_physics_informed_neural_network_for_quasinormal_modes_of_massive_scalar_fi_infographic.json
+
+## 17. Synthetic Outcome-Augmented Recursive Learning as a Checkpoint Ensemble: Optimal Weight Selection and Oracle Prediction
+
+- Date: 2026-12-14
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.22799v1
+- PDF: https://arxiv.org/pdf/2612.22799v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-synthetic_outcome_augmented_recursive_learning_as_a_checkpoint_ensemble_optimal_weight_sel_infographic.json
+
+## 18. Semi-Bandit Learning for $k$-of-$n$ Sequential Testing
+
+- Date: 2026-12-14
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.22510v1
+- PDF: https://arxiv.org/pdf/2612.22510v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-semi_bandit_learning_for_k_of_n_sequential_testing_infographic.json
+
+## 19. Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning
+
+- Date: 2026-12-14
 - Category: Modeling and Simulation
-- arXiv: https://arxiv.org/abs/2612.18783v1
-- PDF: https://arxiv.org/pdf/2612.18783v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-machine_learned_molecular_dynamics_on_a_photonic_processor_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22921v1
+- PDF: https://arxiv.org/pdf/2612.22921v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-where_does_forgetting_live_in_actor_critic_component_wise_diagnosis_and_targeted_protectio_infographic.json
 
-## 16. Learning Nonlinear Dynamics with Unknown Spatially Heterogeneous Parameters from Sparse Trajectories
+## 20. LLM Inference as a Learning Rule: Neural Weight Adaptation from Scalar Feedback
 
-- Date: 2026-12-11
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.18711v1
-- PDF: https://arxiv.org/pdf/2612.18711v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-learning_nonlinear_dynamics_with_unknown_spatially_heterogeneous_parameters_from_sparse_tr_infographic.json
-
-## 17. Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models
-
-- Date: 2026-12-11
+- Date: 2026-12-14
 - Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.18807v1
-- PDF: https://arxiv.org/pdf/2612.18807v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-axiomatic_bridge_worlds_a_resource_for_evaluating_conceptual_bridge_formation_in_large_lan_infographic.json
-
-## 18. Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy
-
-- Date: 2026-12-11
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.18742v1
-- PDF: https://arxiv.org/pdf/2612.18742v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-evaluating_llm_translation_into_first_order_logic_surface_similarity_and_prover_accuracy_infographic.json
-
-## 19. TAME: Training-Free Approximate Multiplier Error Compensation for Transformer Accelerators
-
-- Date: 2026-12-11
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.18973v1
-- PDF: https://arxiv.org/pdf/2612.18973v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-tame_training_free_approximate_multiplier_error_compensation_for_transformer_accelerators_infographic.json
-
-## 20. Deep learning approach to the ground- and excited-state energies of particles in arbitrary one-dimensional confinement
-
-- Date: 2026-12-11
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.18970v1
-- PDF: https://arxiv.org/pdf/2612.18970v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-11-arxiv-deep_learning_approach_to_the_ground_and_excited_state_energies_of_particles_in_arbitrary_infographic.json
+- arXiv: https://arxiv.org/abs/2612.22787v1
+- PDF: https://arxiv.org/pdf/2612.22787v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-14-arxiv-llm_inference_as_a_learning_rule_neural_weight_adaptation_from_scalar_feedback_infographic.json
