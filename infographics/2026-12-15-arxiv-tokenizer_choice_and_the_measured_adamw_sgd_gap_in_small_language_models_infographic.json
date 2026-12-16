@@ -1,19 +1,19 @@
 {
-  "key_insight": "Tokenizer choice substantially changes the measured AdamW–SGD loss gap on rare targets, but a smaller rare-target gap does not imply better overall optimization.",
-  "engineering_relevance": "Optimizer comparisons should report both rare-target and whole-validation gaps, with rarity thresholds based on token-occurrence shares rather than vocabulary fractions.",
+  "key_insight": "Tokenizer choice changes the measured SGD–AdamW loss gap: smaller rare-target gaps can coexist with larger whole-validation gaps.",
+  "engineering_relevance": "Optimizer comparisons should report tokenizer choice and both rare-target and whole-validation metrics rather than treating rare-token gains as overall optimization gains.",
   "method": [
-    "Compare AdamW and SGD in a small GPT-2 model on TinyStories and WikiText-103.",
-    "Evaluate Standard, Shifted, and boundary-free BPE using five shared limits on rare-token occurrence share.",
-    "Analyze loss gaps, matched source spans, and rare-to-frequent relative parameter updates."
+    "Train small GPT-2 models with AdamW and SGD on TinyStories and WikiText-103.",
+    "Compare Standard, Shifted, and boundary-free BPE using five shared limits on rare-token occurrence share.",
+    "Evaluate loss gaps at 10,000 steps, matched source spans, and relative parameter updates."
   ],
-  "evidence_signal": "At 10,000 steps, Standard BPE had larger rare-target gaps across both corpora, all five limits, and three seeds; at TinyStories’ 1% limit, gaps were 2.00, 0.44, and 0.47 nats per selected target for Standard, Shifted, and boundary-free BPE, respectively.",
-  "watch_item": "Tokenizers change prediction units and modeled information; these diagnostics neither rank common-text quality nor isolate a frequency mechanism, and both variants had larger mean whole-validation per-target gaps.",
+  "evidence_signal": "Across both corpora, all five limits, and three seeds, Standard BPE had larger rare-target gaps; at the 1% limit on TinyStories, gaps were 2.00, 0.44, and 0.47 nats per selected target for Standard, Shifted, and boundary-free BPE, respectively.",
+  "watch_item": "Tokenizers change prediction units and modeled information, so these diagnostics neither rank common-text quality nor isolate a token-frequency mechanism.",
   "hashtags": [
     "#Tokenization",
-    "#OptimizerEvaluation",
     "#AdamW",
     "#SGD",
-    "#LanguageModels"
+    "#LanguageModels",
+    "#OptimizerEvaluation"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
   "paper_date": "2026-12-15",
   "paper_category": "Modeling and Simulation",
-  "generated_at": "2026-12-16T06:55:56",
+  "generated_at": "2026-12-16T22:07:03",
   "generator": "openai"
 }

@@ -1,13 +1,13 @@
 {
-  "key_insight": "Generating reusable policy weights from interaction history lets an offline-trained agent outperform action-predicting baselines while avoiding a sequence-model call at every control step.",
-  "engineering_relevance": "Lightweight native policies enable faster serial control and directly initialize unmodified online PPO without extra distillation.",
+  "key_insight": "Generating reusable policy weights from interaction history lets in-context reinforcement learning agents outperform action-predicting baselines while avoiding a sequence-model call at every control step.",
+  "engineering_relevance": "Lightweight native policies reduce serial control latency and can directly initialize standard online PPO without extra distillation.",
   "method": [
-    "Use a frozen experience encoder to map state–action–reward history into lightweight MLP policy weights.",
-    "Generate policies through Folded Concat, Foldable FiLM, or residual full-weight linear hypernetworks.",
-    "Execute policies independently between context refreshes, with no critics or saved teacher weights."
+    "Train on offline action trajectories, then freeze an experience encoder that maps state–action–reward history to MLP policy weights.",
+    "Generate policies using Folded Concat, Foldable FiLM, or residual full-weight linear hypernetworks, without critics or saved teacher weights.",
+    "Run generated policies independently between context-driven refreshes."
   ],
-  "evidence_signal": "Across 135 sealed unseen tasks in three continuous-control suites and five meta-seeds, Periodic FiLM outperformed matched Action-DPT with 47–60× faster serial control, or 24–44× including simulation.",
-  "watch_item": "Refresh schedules and checkpoint selection need care: useful refresh frequency varies by task regime, and validation likelihood can misrank control performance.",
+  "evidence_signal": "Across 135 sealed unseen tasks in three continuous-control suites with five meta-seeds, Periodic FiLM outperformed matched Action-DPT with 47–60× faster serial control, or 24–44× including simulation.",
+  "watch_item": "Refresh frequency must match the task regime, and validation negative log-likelihood can misrank checkpoints relative to actual control performance.",
   "hashtags": [
     "#InContextLearning",
     "#ReinforcementLearning",
@@ -21,6 +21,6 @@
   "paper_title": "Weight-Space In-Context Reinforcement Learning",
   "paper_date": "2026-12-15",
   "paper_category": "Modeling and Simulation",
-  "generated_at": "2026-12-16T06:55:33",
+  "generated_at": "2026-12-16T22:06:36",
   "generator": "openai"
 }

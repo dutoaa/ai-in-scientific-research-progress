@@ -1,18 +1,18 @@
 {
-  "key_insight": "Carrying hidden states or predictions and loop state across denoising steps improves looped diffusion language models, with both carries together delivering the best quality at lower cost per step.",
-  "engineering_relevance": "Reusing computation across denoising steps can improve generation quality while reducing the loop iterations needed per step.",
+  "key_insight": "Carrying hidden states or predictions and loop state between denoising steps improves looped diffusion language models’ generation quality while reducing computation per step.",
+  "engineering_relevance": "Reusing state instead of restarting each denoising step offers a practical way to improve the quality–compute trade-off in iterative language generation.",
   "method": [
     "Compare looped and non-looped language models trained from scratch at up to 1.3B parameters.",
     "Use horizontal carries to preserve final hidden states or predictions between denoising steps.",
-    "Use a vertical carry to initialize each step’s loop from the previous step’s final loop state."
+    "Use a vertical carry to resume the loop from its previous state, and evaluate both carries together."
   ],
-  "evidence_signal": "Evaluations show looping improves likelihood and all tested downstream tasks; combined carries perform best on unconditional generation and GSM8K mathematical reasoning.",
-  "watch_item": "Horizontal-carry gains depend on using many denoising steps, and lower cost per step does not establish an end-to-end latency reduction.",
+  "evidence_signal": "In unconditional generation and GSM8K mathematical reasoning, combined carries deliver the best quality at lower cost per denoising step; horizontal carries help when denoising steps are numerous, while vertical carry enables fewer loop iterations.",
+  "watch_item": "Lower cost per denoising step does not establish end-to-end speedups; state-storage overhead and total denoising steps should be measured.",
   "hashtags": [
     "#DiffusionLanguageModels",
     "#LoopedTransformers",
     "#StateReuse",
-    "#EfficientInference",
+    "#EfficientAI",
     "#MathematicalReasoning"
   ],
   "model": "gpt-6.1-sol",
@@ -21,6 +21,6 @@
   "paper_title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models",
   "paper_date": "2026-12-15",
   "paper_category": "Modeling and Simulation",
-  "generated_at": "2026-12-16T06:56:00",
+  "generated_at": "2026-12-16T22:07:07",
   "generator": "openai"
 }

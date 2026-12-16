@@ -1,19 +1,19 @@
 {
-  "key_insight": "NL2KS shows that fine-tuning LLMs can substantially improve translation of natural-language system descriptions into formally evaluated Kripke structures.",
-  "engineering_relevance": "Automating formal-model construction could reduce a manual, error-prone bottleneck before model checking.",
+  "key_insight": "NL2KS shows that a fine-tuned 9B LLM can translate natural-language system descriptions into Kripke structures with 92.4% bisimulation accuracy on two domains unseen in training.",
+  "engineering_relevance": "Automating formal-model construction could reduce a manual, error-prone bottleneck in model-checking workflows.",
   "method": [
     "Build 3,000 description–Kripke structure pairs across five domains, six difficulty levels, and 2–28 states.",
-    "Parse canonical LLM outputs deterministically and compare them with reference models using bisimulation up to proposition renaming.",
-    "Fine-tune a 9B model with QLoRA and evaluate with few-shot prompts on two domains unseen during training."
+    "Parse canonical LLM outputs deterministically and evaluate by bisimulation up to proposition renaming, without human or LLM judges.",
+    "Fine-tune a 9B model with QLoRA and evaluate using few-shot prompts."
   ],
-  "evidence_signal": "The fine-tuned 9B model achieved 92.4% bisimilar answers, versus 57.0% before fine-tuning and 79.6% for Gemini 3.5 Flash-Lite, without human or LLM judging.",
-  "watch_item": "Errors concentrate on structures larger than training examples and on indirect descriptions, so generalization to complex specifications remains a concern.",
+  "evidence_signal": "On two unseen domains, the fine-tuned 9B model achieves 92.4% bisimilar outputs versus 57.0% before fine-tuning and 79.6% for Gemini 3.5 Flash-Lite, while remaining below the strongest evaluated 27B model.",
+  "watch_item": "Errors concentrate on structures larger than training examples and highly indirect descriptions, so extrapolation remains a deployment concern.",
   "hashtags": [
     "#FormalMethods",
     "#ModelChecking",
-    "#LargeLanguageModels",
-    "#QLoRA",
-    "#KripkeStructures"
+    "#KripkeStructures",
+    "#LLMFineTuning",
+    "#ScientificMachineLearning"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "NL2KS: Generating Kripke Structures from Natural Language",
   "paper_date": "2026-12-15",
   "paper_category": "Scientific Machine Learning",
-  "generated_at": "2026-12-16T06:55:41",
+  "generated_at": "2026-12-16T22:06:45",
   "generator": "openai"
 }

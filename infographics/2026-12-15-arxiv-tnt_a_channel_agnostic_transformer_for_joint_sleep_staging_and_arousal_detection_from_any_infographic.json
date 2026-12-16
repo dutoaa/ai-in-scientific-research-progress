@@ -1,19 +1,19 @@
 {
-  "key_insight": "TNT jointly predicts sleep stages and arousals every second from variable PSG channel sets, supporting full and reduced montages without retraining.",
-  "engineering_relevance": "Channel-agnostic fusion enables one model to support different EEG, EOG, and chin EMG configurations while delivering 30× finer temporal output than standard 30-second staging.",
+  "key_insight": "TNT jointly predicts sleep stages and arousal probabilities every second using one model that supports full or reduced PSG montages without retraining.",
+  "engineering_relevance": "Channel-agnostic fusion enables a single scoring system to accommodate varying EEG, EOG, and chin EMG availability.",
   "method": [
-    "Tokenize raw signals with a learnable Gabor filterbank.",
-    "Model four minutes of within-channel context, then fuse available channels with a mask-aware transformer.",
-    "Identify channels by electrode positions and modality; randomly drop channels during training."
+    "Learnable Gabor filterbank tokenizes raw physiological signals.",
+    "Within-channel transformers model four minutes of context; a mask-aware transformer fuses available channels.",
+    "Electrode-position and modality identifiers replace fixed input slots, while random channel dropping trains montage robustness."
   ],
-  "evidence_signal": "Trained on 43,440 nights and tested on 14,544 held-out nights across five cohorts, TNT achieved staging macro-F1/arousal event F1 of 0.790/0.431 with all channels and 0.757/0.365 with one central EEG derivation.",
-  "watch_item": "Arousal event F1 remained modest and declined with a single EEG channel, warranting validation before clinical deployment.",
+  "evidence_signal": "Trained on 43,440 nights and tested on 14,544 held-out nights across five cohorts, TNT achieved sleep-staging macro-F1/arousal event F1 of 0.790/0.431 with all channels and 0.757/0.365 with one central EEG derivation.",
+  "watch_item": "Reduced-channel performance still declines, and generalization beyond the evaluated cohorts and channel configurations requires validation.",
   "hashtags": [
-    "#SleepAI",
-    "#Polysomnography",
+    "#SleepScoring",
+    "#MultimodalAI",
     "#Transformers",
-    "#MultimodalLearning",
-    "#ArousalDetection"
+    "#Polysomnography",
+    "#ChannelAgnostic"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "TNT: A Channel-Agnostic Transformer for Joint Sleep Staging and Arousal Detection from Any PSG Montage",
   "paper_date": "2026-12-15",
   "paper_category": "Modeling and Simulation",
-  "generated_at": "2026-12-16T06:55:58",
+  "generated_at": "2026-12-16T22:07:05",
   "generator": "openai"
 }

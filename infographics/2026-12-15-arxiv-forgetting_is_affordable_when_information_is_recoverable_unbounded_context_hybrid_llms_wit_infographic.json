@@ -1,19 +1,19 @@
 {
-  "key_insight": "SpillKV keeps GPU memory constant as context grows by retaining selective memories on-device and recovering forgotten information from a full transcript stored on the host.",
-  "engineering_relevance": "This architecture offers a path to long-context agents without linearly growing GPU caches, while shifting storage and retrieval costs to host memory.",
+  "key_insight": "SpillKV keeps GPU cache memory constant as context grows by retaining selective information on-device and recovering forgotten details from a full host-side transcript.",
+  "engineering_relevance": "This architecture offers a path to long-horizon LLM agents without context-proportional GPU cache growth, while shifting storage and retrieval demands to the host.",
   "method": [
-    "Use four memory tiers: recent tokens, a fixed recurrent summary, learned verbatim passages, and a full host-side transcript.",
+    "Use four memory tiers: recent tokens, a fixed recurrent summary, learned verbatim passages, and a full host-text transcript.",
     "Bound GPU memory and per-step cache reads to O(1) with respect to context length.",
-    "Train with frozen-prefill reinforcement learning to answer from retained memory or search and re-read transcript excerpts without prefix recomputation."
+    "Train with frozen-prefill reinforcement learning to answer from memory or search and re-read host excerpts without prefix recomputation."
   ],
-  "evidence_signal": "The abstract reports comparable five-benchmark averages, 8/9 boundary-exact paired 4M-token recall on 9B versus 1/9 for 16× YaRN, and a 35B-A3B LongMemEval increase from 20.5 to 45.3 over a matched sliding-window agent.",
-  "watch_item": "Constant GPU memory does not imply constant total storage or retrieval latency; the full host transcript still grows, and the reported 4M-token recall evaluation contains only nine pairs.",
+  "evidence_signal": "On Qwen3.5-9B, SpillKV achieved 8/9 boundary-exact and 5/9 strict paired 4M-token recall versus 1/9 for 16× YaRN; on Qwen3.6-35B-A3B, it raised LongMemEval from 20.5 to 45.3 versus a matched sliding-window agent.",
+  "watch_item": "Constant GPU memory does not mean constant total storage or retrieval latency: the host transcript grows with context, and successful recovery depends on search quality.",
   "hashtags": [
-    "#LongContext",
-    "#LLMMemory",
+    "#LongContextLLMs",
+    "#MemoryEfficientAI",
     "#KVCache",
-    "#RetrievalAugmentedAI",
-    "#EfficientAI"
+    "#RetrievalAugmentedGeneration",
+    "#LLMAgents"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory",
   "paper_date": "2026-12-15",
   "paper_category": "Literature and Knowledge Mining",
-  "generated_at": "2026-12-16T06:55:47",
+  "generated_at": "2026-12-16T22:06:52",
   "generator": "openai"
 }
