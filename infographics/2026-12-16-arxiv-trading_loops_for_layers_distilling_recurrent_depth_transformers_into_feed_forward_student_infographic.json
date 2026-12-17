@@ -1,0 +1,26 @@
+{
+  "key_insight": "Replacing recurrent transformer loops with untied feed-forward layers can improve accuracy at matched layer evaluations, trading weight memory for fewer inference steps.",
+  "engineering_relevance": "This approach offers a way to reduce inference depth relative to full-loop teachers, but requires extra weight memory and does not establish measured wall-clock speedups.",
+  "method": [
+    "Unroll t teacher loops into t untied copies of the shared block.",
+    "Fit rank-32 adapters on gold-labelled multiple-choice data and merge them at scale 0.7; use preliminary token distillation where needed.",
+    "Show that shrinking per-loop updates imply an O(ρ^(2t)) output-divergence bound relative to larger loop counts."
+  ],
+  "evidence_signal": "Across ten tasks, 24- and 48-layer Ouro students gain 11.1 and 3.3 points at matched layer evaluations; across six multiple-choice tasks, Huginn students gain 6.7–10.5 points at matched recurrence counts.",
+  "watch_item": "Gains are strongest on multiple-choice tasks: the 72-layer Ouro student trails the three-loop teacher by 3.5 points on generative reasoning.",
+  "hashtags": [
+    "#KnowledgeDistillation",
+    "#TransformerModels",
+    "#EfficientInference",
+    "#RecurrentDepth",
+    "#ModelCompression"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-16-arxiv-trading_loops_for_layers_distilling_recurrent_depth_transformers_into_feed_forward_student",
+  "paper_title": "Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students",
+  "paper_date": "2026-12-16",
+  "paper_category": "AI scientific research",
+  "generated_at": "2026-12-17T18:53:09",
+  "generator": "openai"
+}
