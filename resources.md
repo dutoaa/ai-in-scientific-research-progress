@@ -1,164 +1,164 @@
 # AI Scientists and AI-for-Science Progress Public Resources
 
-Generated: 2026-12-17
+Generated: 2026-12-18
 Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 
-## 1. Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity
+## 1. Iditarod: What Makes a Good Distributed Trace Representation?
 
-- Date: 2026-12-16
-- Category: Modeling and Simulation
-- arXiv: https://arxiv.org/abs/2612.27198v1
-- PDF: https://arxiv.org/pdf/2612.27198v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-data_free_training_of_neural_network_subgrid_scale_models_via_online_optimization_of_the_g_infographic.json
-
-## 2. Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights
-
-- Date: 2026-12-16
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.26840v1
-- PDF: https://arxiv.org/pdf/2612.26840v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-weight_space_response_oracles_generalizing_program_equilibrium_from_code_to_neural_weights_infographic.json
-
-## 3. Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning
-
-- Date: 2026-12-16
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.26994v1
-- PDF: https://arxiv.org/pdf/2612.26994v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-supercharging_visual_generation_observations_insights_and_recipes_for_scaling_diffusion_re_infographic.json
-
-## 4. Agent-Driven Optimization for Semantic Query Plans
-
-- Date: 2026-12-16
+- Date: 2026-12-17
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.26961v1
-- PDF: https://arxiv.org/pdf/2612.26961v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-agent_driven_optimization_for_semantic_query_plans_infographic.json
+- arXiv: https://arxiv.org/abs/2612.29133v1
+- PDF: https://arxiv.org/pdf/2612.29133v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-iditarod_what_makes_a_good_distributed_trace_representation_infographic.json
 
-## 5. Generative Artificial Intelligence
+## 2. Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs
 
-- Date: 2026-12-16
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.26960v1
-- PDF: https://arxiv.org/pdf/2612.26960v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-generative_artificial_intelligence_infographic.json
-
-## 6. MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning
-
-- Date: 2026-12-16
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.27067v1
-- PDF: https://arxiv.org/pdf/2612.27067v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-molmoweb2_advancing_open_visual_web_agents_with_reinforcement_learning_infographic.json
-
-## 7. Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design
-
-- Date: 2026-12-16
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.27211v1
-- PDF: https://arxiv.org/pdf/2612.27211v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-unit_tests_for_circuit_boards_closing_the_feedback_loop_for_ai_hardware_design_infographic.json
-
-## 8. ACES: Specializing Query Engines with AI Agents under Assumption Contracts
-
-- Date: 2026-12-16
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.26905v1
-- PDF: https://arxiv.org/pdf/2612.26905v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-aces_specializing_query_engines_with_ai_agents_under_assumption_contracts_infographic.json
-
-## 9. Developing AI Research Systems Through Scientific Discovery: The Cosmological Wavefunction as a Laboratory
-
-- Date: 2026-12-16
-- Category: Scientific Discovery
-- arXiv: https://arxiv.org/abs/2612.27063v1
-- PDF: https://arxiv.org/pdf/2612.27063v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-developing_ai_research_systems_through_scientific_discovery_the_cosmological_wavefunction_infographic.json
-
-## 10. Multi-Order SO(3) Rotation Gram Geometry and Differentiable Riemannian Gauss-Newton Decoding for 3D Molecular Alignment and Ligand Overlay
-
-- Date: 2026-12-16
-- Category: Scientific Discovery
-- arXiv: https://arxiv.org/abs/2612.27006v1
-- PDF: https://arxiv.org/pdf/2612.27006v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-multi_order_so_3_rotation_gram_geometry_and_differentiable_riemannian_gauss_newton_decodin_infographic.json
-
-## 11. StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents
-
-- Date: 2026-12-16
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.26972v1
-- PDF: https://arxiv.org/pdf/2612.26972v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-statvalidbench_benchmarking_statistical_conclusion_support_in_data_analysis_agents_infographic.json
-
-## 12. NIFTSy: Combining Private Tabular Synthesis with Context-Aware Language Model-Generated Tex
-
-- Date: 2026-12-16
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.27110v1
-- PDF: https://arxiv.org/pdf/2612.27110v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-niftsy_combining_private_tabular_synthesis_with_context_aware_language_model_generated_tex_infographic.json
-
-## 13. Skydive Duo: Bridge, Don't Swallow -- A Differentiable Latent Harness for Frozen-LM Multimodality and Full-Duplex Speech
-
-- Date: 2026-12-16
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.27098v1
-- PDF: https://arxiv.org/pdf/2612.27098v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-skydive_duo_bridge_don_t_swallow_a_differentiable_latent_harness_for_frozen_lm_multimodali_infographic.json
-
-## 14. CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents
-
-- Date: 2026-12-16
+- Date: 2026-12-17
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.27096v1
-- PDF: https://arxiv.org/pdf/2612.27096v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-cybermaze_automatically_crafting_multi_host_ctf_scenarios_for_ai_agents_infographic.json
+- arXiv: https://arxiv.org/abs/2612.29121v1
+- PDF: https://arxiv.org/pdf/2612.29121v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-beyond_training_in_human_activity_recognition_weight_space_programming_with_llms_infographic.json
 
-## 15. TrialCopilot: An agentic AI system for target trial emulation using real-world data
+## 3. MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models
 
-- Date: 2026-12-16
-- Category: AI Scientists and Research Agents
-- arXiv: https://arxiv.org/abs/2612.27064v1
-- PDF: https://arxiv.org/pdf/2612.27064v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-trialcopilot_an_agentic_ai_system_for_target_trial_emulation_using_real_world_data_infographic.json
+- Date: 2026-12-17
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.29267v1
+- PDF: https://arxiv.org/pdf/2612.29267v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-ma_bptt_scaling_multi_agent_reinforcement_learning_with_differentiable_world_models_infographic.json
 
-## 16. A Generative Framework for Angles-only Cislunar Orbit Determination
+## 4. Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026
 
-- Date: 2026-12-16
+- Date: 2026-12-17
+- Category: Scientific Discovery
+- arXiv: https://arxiv.org/abs/2612.29308v1
+- PDF: https://arxiv.org/pdf/2612.29308v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-comparing_approaches_to_screening_for_cognitive_impairment_during_sleep_studies_in_the_geo_infographic.json
+
+## 5. Hybrid Analytic Differentiability for Physics Simulation
+
+- Date: 2026-12-17
 - Category: Modeling and Simulation
-- arXiv: https://arxiv.org/abs/2612.27035v1
-- PDF: https://arxiv.org/pdf/2612.27035v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-a_generative_framework_for_angles_only_cislunar_orbit_determination_infographic.json
+- arXiv: https://arxiv.org/abs/2612.29429v1
+- PDF: https://arxiv.org/pdf/2612.29429v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-hybrid_analytic_differentiability_for_physics_simulation_infographic.json
 
-## 17. Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents
+## 6. Distribution-Based Synthetic Responses Support Psychometric Item Pretesting
 
-- Date: 2026-12-16
+- Date: 2026-12-17
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.29211v1
+- PDF: https://arxiv.org/pdf/2612.29211v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-distribution_based_synthetic_responses_support_psychometric_item_pretesting_infographic.json
+
+## 7. ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices
+
+- Date: 2026-12-17
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.29160v1
+- PDF: https://arxiv.org/pdf/2612.29160v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-espa_an_efficient_and_secure_personal_assistant_powered_by_trillion_parameter_models_on_co_infographic.json
+
+## 8. Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing
+
+- Date: 2026-12-17
 - Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.26947v1
-- PDF: https://arxiv.org/pdf/2612.26947v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-confidently_noncompliant_limits_of_uncertainty_based_monitoring_for_delegated_llm_agents_infographic.json
+- arXiv: https://arxiv.org/abs/2612.29100v1
+- PDF: https://arxiv.org/pdf/2612.29100v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-fit_for_purpose_multi_stakeholder_perspectives_on_evaluations_of_language_based_ai_in_poli_infographic.json
 
-## 18. Trading Loops for Layers: Distilling Recurrent-Depth Transformers into Feed-Forward Students
+## 9. Training Thermodynamic Language Models for Code by Semantic Mutational Learning
 
-- Date: 2026-12-16
+- Date: 2026-12-17
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.29391v1
+- PDF: https://arxiv.org/pdf/2612.29391v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-training_thermodynamic_language_models_for_code_by_semantic_mutational_learning_infographic.json
+
+## 10. Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving
+
+- Date: 2026-12-17
 - Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.26865v1
-- PDF: https://arxiv.org/pdf/2612.26865v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-trading_loops_for_layers_distilling_recurrent_depth_transformers_into_feed_forward_student_infographic.json
+- arXiv: https://arxiv.org/abs/2612.29390v1
+- PDF: https://arxiv.org/pdf/2612.29390v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-prefix_cache_thrashing_stability_limits_and_admission_control_in_llm_agent_serving_infographic.json
 
-## 19. Lyncia-o1: Learning Multi-Session Counseling through Interactive Reinforcement Learning
+## 11. EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis
 
-- Date: 2026-12-16
+- Date: 2026-12-17
 - Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.27068v1
-- PDF: https://arxiv.org/pdf/2612.27068v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-lyncia_o1_learning_multi_session_counseling_through_interactive_reinforcement_learning_infographic.json
+- arXiv: https://arxiv.org/abs/2612.29131v1
+- PDF: https://arxiv.org/pdf/2612.29131v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-evosynth_self_evolving_data_synthesis_for_tool_use_agents_via_capability_diagnosis_infographic.json
 
-## 20. ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning
+## 12. Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors
 
-- Date: 2026-12-16
+- Date: 2026-12-17
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.29251v1
+- PDF: https://arxiv.org/pdf/2612.29251v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-hierarchical_bayesian_calibration_of_low_fidelity_models_with_physics_informed_gaussian_pr_infographic.json
+
+## 13. AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction
+
+- Date: 2026-12-17
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.29152v1
+- PDF: https://arxiv.org/pdf/2612.29152v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-autoflow_autoregressive_normalizing_flows_for_next_vector_prediction_infographic.json
+
+## 14. Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion
+
+- Date: 2026-12-17
 - Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.26870v1
-- PDF: https://arxiv.org/pdf/2612.26870v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-16-arxiv-revalue_betting_against_the_majority_in_prediction_markets_reduces_conformity_and_improves_infographic.json
+- arXiv: https://arxiv.org/abs/2612.29153v1
+- PDF: https://arxiv.org/pdf/2612.29153v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-growing_in_the_right_coordinates_schur_gated_function_preserving_network_expansion_infographic.json
+
+## 15. Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
+
+- Date: 2026-12-17
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.29447v1
+- PDF: https://arxiv.org/pdf/2612.29447v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-self_sparsifying_representations_in_joint_embedding_predictive_architectures_infographic.json
+
+## 16. To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
+
+- Date: 2026-12-17
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.29341v1
+- PDF: https://arxiv.org/pdf/2612.29341v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-to_fool_a_judge_fool_yourself_cot_and_white_box_monitors_can_miss_biases_learned_via_rl_wi_infographic.json
+
+## 17. Negotiation-Based Attacks on Language Model Agents
+
+- Date: 2026-12-17
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.29325v1
+- PDF: https://arxiv.org/pdf/2612.29325v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-negotiation_based_attacks_on_language_model_agents_infographic.json
+
+## 18. PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?
+
+- Date: 2026-12-17
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.29306v1
+- PDF: https://arxiv.org/pdf/2612.29306v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-pluribusbench_can_ai_agents_competently_represent_your_interests_in_multi_party_negotiatio_infographic.json
+
+## 19. Generative Verification of Evolving Code States for Early Feedback and RL Rewards
+
+- Date: 2026-12-17
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.29253v1
+- PDF: https://arxiv.org/pdf/2612.29253v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-generative_verification_of_evolving_code_states_for_early_feedback_and_rl_rewards_infographic.json
+
+## 20. TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery
+
+- Date: 2026-12-17
+- Category: Scientific Discovery
+- arXiv: https://arxiv.org/abs/2612.29210v1
+- PDF: https://arxiv.org/pdf/2612.29210v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-triloupe_a_self_evolving_multimodal_reasoning_agent_for_hierarchical_taxonomic_identificat_infographic.json

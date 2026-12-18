@@ -1,0 +1,26 @@
+{
+  "key_insight": "Above cache-disabled throughput, LLM agent serving can enter persistent prefix-cache thrashing, while concurrency caps preserve cache hits and prevent collapse.",
+  "engineering_relevance": "Gate active sessions per replica rather than relying on load-aware rerouting, which can spread cache thrashing across a cluster.",
+  "method": [
+    "Stress-tested SGLang and vLLM with multi-turn session surges on A100, A40, and four-GPU tensor-parallel deployments.",
+    "Analyzed stability using FCFS/LRU and processor-sharing queueing models.",
+    "Evaluated lossless admission queues, shedding, pausing caps, and multi-replica routing."
+  ],
+  "evidence_signal": "Initial 7B/8B surge tests thrashed in 30/30 runs, with median session latency inflated at least 20.8–35.4× where reached; concurrency caps prevented thrashing in 30/30 runs.",
+  "watch_item": "Cap sizing and recovery depend on workload and scheduling assumptions; lossless admission can move waiting upstream rather than eliminate it.",
+  "hashtags": [
+    "#LLMServing",
+    "#PrefixCaching",
+    "#AdmissionControl",
+    "#QueueingTheory",
+    "#AIInfrastructure"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-17-arxiv-prefix_cache_thrashing_stability_limits_and_admission_control_in_llm_agent_serving",
+  "paper_title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+  "paper_date": "2026-12-17",
+  "paper_category": "AI scientific research",
+  "generated_at": "2026-12-18T18:42:08",
+  "generator": "openai"
+}
