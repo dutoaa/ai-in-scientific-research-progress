@@ -1,13 +1,13 @@
 {
-  "key_insight": "MA-BPTT scales cooperative multi-agent learning by differentiating team returns through learned world models to assign action-level credit to each agent.",
-  "engineering_relevance": "Differentiable imagination can reduce reliance on costly multi-robot simulation while enabling coordination under a shared team reward.",
+  "key_insight": "MA-BPTT trains cooperative multi-agent policies by differentiating team rewards through learned world-model rollouts, improving credit assignment and scaling to 2,000 humanoid agents.",
+  "engineering_relevance": "Differentiable world models can reduce reliance on costly simulation while supporting coordination in large robot teams and contact-rich tasks.",
   "method": [
     "Learn a differentiable world model of one agent and compose copies into a team model.",
-    "Train policies with backpropagation through time over autoregressive imagined rollouts.",
-    "Differentiate team returns with respect to each agent’s actions rather than estimate gradients from sampled returns."
+    "Train policies with backpropagation through time over autoregressive model rollouts.",
+    "Differentiate team returns with respect to each agent’s actions for agent-specific credit assignment."
   ],
-  "evidence_signal": "Across three humanoid-team tasks, MA-BPTT outperformed MAPPO with less training time: 93% vs. 1% text coverage with 2,000 agents, 73% vs. 0% success in 60-agent counterflow, and 2.68 vs. 8.19 m conceded per football play.",
-  "watch_item": "Policy optimization depends on world-model fidelity; compounding rollout errors and inaccurate contact dynamics could distort action gradients.",
+  "evidence_signal": "With less training time than MAPPO, MA-BPTT achieved 93% vs. 1% text coverage in Formation, 73% vs. 0% all-agent passage success in Counterflow, and 2.68 vs. 8.19 m conceded per Football play.",
+  "watch_item": "Errors in learned dynamics may accumulate during autoregressive rollouts; robustness beyond the evaluated simulated tasks remains unestablished by the abstract.",
   "hashtags": [
     "#MultiAgentRL",
     "#WorldModels",
@@ -21,6 +21,6 @@
   "paper_title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
   "paper_date": "2026-12-17",
   "paper_category": "Scientific Machine Learning",
-  "generated_at": "2026-12-18T18:41:55",
+  "generated_at": "2026-12-19T18:10:03",
   "generator": "openai"
 }

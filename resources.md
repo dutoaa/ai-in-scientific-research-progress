@@ -1,6 +1,6 @@
 # AI Scientists and AI-for-Science Progress Public Resources
 
-Generated: 2026-12-18
+Generated: 2026-12-19
 Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 
 ## 1. Iditarod: What Makes a Good Distributed Trace Representation?
@@ -19,21 +19,21 @@ Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 - PDF: https://arxiv.org/pdf/2612.29121v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-beyond_training_in_human_activity_recognition_weight_space_programming_with_llms_infographic.json
 
-## 3. MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models
-
-- Date: 2026-12-17
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.29267v1
-- PDF: https://arxiv.org/pdf/2612.29267v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-ma_bptt_scaling_multi_agent_reinforcement_learning_with_differentiable_world_models_infographic.json
-
-## 4. Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026
+## 3. Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026
 
 - Date: 2026-12-17
 - Category: Scientific Discovery
 - arXiv: https://arxiv.org/abs/2612.29308v1
 - PDF: https://arxiv.org/pdf/2612.29308v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-comparing_approaches_to_screening_for_cognitive_impairment_during_sleep_studies_in_the_geo_infographic.json
+
+## 4. MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models
+
+- Date: 2026-12-17
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.29267v1
+- PDF: https://arxiv.org/pdf/2612.29267v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-ma_bptt_scaling_multi_agent_reinforcement_learning_with_differentiable_world_models_infographic.json
 
 ## 5. Hybrid Analytic Differentiability for Physics Simulation
 
@@ -83,47 +83,7 @@ Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 - PDF: https://arxiv.org/pdf/2612.29390v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-prefix_cache_thrashing_stability_limits_and_admission_control_in_llm_agent_serving_infographic.json
 
-## 11. EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis
-
-- Date: 2026-12-17
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.29131v1
-- PDF: https://arxiv.org/pdf/2612.29131v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-evosynth_self_evolving_data_synthesis_for_tool_use_agents_via_capability_diagnosis_infographic.json
-
-## 12. Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors
-
-- Date: 2026-12-17
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.29251v1
-- PDF: https://arxiv.org/pdf/2612.29251v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-hierarchical_bayesian_calibration_of_low_fidelity_models_with_physics_informed_gaussian_pr_infographic.json
-
-## 13. AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction
-
-- Date: 2026-12-17
-- Category: Modeling and Simulation
-- arXiv: https://arxiv.org/abs/2612.29152v1
-- PDF: https://arxiv.org/pdf/2612.29152v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-autoflow_autoregressive_normalizing_flows_for_next_vector_prediction_infographic.json
-
-## 14. Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion
-
-- Date: 2026-12-17
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.29153v1
-- PDF: https://arxiv.org/pdf/2612.29153v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-growing_in_the_right_coordinates_schur_gated_function_preserving_network_expansion_infographic.json
-
-## 15. Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
-
-- Date: 2026-12-17
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.29447v1
-- PDF: https://arxiv.org/pdf/2612.29447v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-self_sparsifying_representations_in_joint_embedding_predictive_architectures_infographic.json
-
-## 16. To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
+## 11. To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges
 
 - Date: 2026-12-17
 - Category: AI scientific research
@@ -131,7 +91,7 @@ Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 - PDF: https://arxiv.org/pdf/2612.29341v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-to_fool_a_judge_fool_yourself_cot_and_white_box_monitors_can_miss_biases_learned_via_rl_wi_infographic.json
 
-## 17. Negotiation-Based Attacks on Language Model Agents
+## 12. Negotiation-Based Attacks on Language Model Agents
 
 - Date: 2026-12-17
 - Category: Literature and Knowledge Mining
@@ -139,7 +99,7 @@ Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 - PDF: https://arxiv.org/pdf/2612.29325v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-negotiation_based_attacks_on_language_model_agents_infographic.json
 
-## 18. PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?
+## 13. PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?
 
 - Date: 2026-12-17
 - Category: AI scientific research
@@ -147,18 +107,58 @@ Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 - PDF: https://arxiv.org/pdf/2612.29306v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-pluribusbench_can_ai_agents_competently_represent_your_interests_in_multi_party_negotiatio_infographic.json
 
-## 19. Generative Verification of Evolving Code States for Early Feedback and RL Rewards
+## 14. EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis
 
 - Date: 2026-12-17
 - Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.29253v1
-- PDF: https://arxiv.org/pdf/2612.29253v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-generative_verification_of_evolving_code_states_for_early_feedback_and_rl_rewards_infographic.json
+- arXiv: https://arxiv.org/abs/2612.29131v1
+- PDF: https://arxiv.org/pdf/2612.29131v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-evosynth_self_evolving_data_synthesis_for_tool_use_agents_via_capability_diagnosis_infographic.json
 
-## 20. TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery
+## 15. Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors
 
 - Date: 2026-12-17
-- Category: Scientific Discovery
-- arXiv: https://arxiv.org/abs/2612.29210v1
-- PDF: https://arxiv.org/pdf/2612.29210v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-triloupe_a_self_evolving_multimodal_reasoning_agent_for_hierarchical_taxonomic_identificat_infographic.json
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.29251v1
+- PDF: https://arxiv.org/pdf/2612.29251v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-hierarchical_bayesian_calibration_of_low_fidelity_models_with_physics_informed_gaussian_pr_infographic.json
+
+## 16. AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction
+
+- Date: 2026-12-17
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.29152v1
+- PDF: https://arxiv.org/pdf/2612.29152v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-autoflow_autoregressive_normalizing_flows_for_next_vector_prediction_infographic.json
+
+## 17. Executable contracts and version selection govern capability retention in artificial intelligence agents
+
+- Date: 2026-12-17
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.29296v1
+- PDF: https://arxiv.org/pdf/2612.29296v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-executable_contracts_and_version_selection_govern_capability_retention_in_artificial_intel_infographic.json
+
+## 18. Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion
+
+- Date: 2026-12-17
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.29153v1
+- PDF: https://arxiv.org/pdf/2612.29153v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-growing_in_the_right_coordinates_schur_gated_function_preserving_network_expansion_infographic.json
+
+## 19. Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
+
+- Date: 2026-12-17
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.29447v1
+- PDF: https://arxiv.org/pdf/2612.29447v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-self_sparsifying_representations_in_joint_embedding_predictive_architectures_infographic.json
+
+## 20. ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation
+
+- Date: 2026-12-17
+- Category: AI Scientists and Research Agents
+- arXiv: https://arxiv.org/abs/2612.29305v1
+- PDF: https://arxiv.org/pdf/2612.29305v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-reelbranch_reinforcement_learning_for_long_horizon_agentic_video_generation_infographic.json

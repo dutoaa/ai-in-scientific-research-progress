@@ -1,13 +1,13 @@
 {
-  "key_insight": "Above cache-disabled throughput, LLM agent serving can enter persistent prefix-cache thrashing, while concurrency caps preserve cache hits and prevent collapse.",
-  "engineering_relevance": "Gate active sessions per replica rather than relying on load-aware rerouting, which can spread cache thrashing across a cluster.",
+  "key_insight": "LLM agent serving can enter persistent prefix-cache thrashing after traffic surges, while concurrency caps preserve cache hits and prevent collapse.",
+  "engineering_relevance": "Use cache-aware admission control and per-replica session caps rather than relying on load-aware routing alone to sustain agent-serving performance.",
   "method": [
-    "Stress-tested SGLang and vLLM with multi-turn session surges on A100, A40, and four-GPU tensor-parallel deployments.",
+    "Stress-tested SGLang and vLLM with surges and gradual session arrivals across A100, A40, and 4-GPU TP4 configurations.",
     "Analyzed stability using FCFS/LRU and processor-sharing queueing models.",
-    "Evaluated lossless admission queues, shedding, pausing caps, and multi-replica routing."
+    "Evaluated lossless admission queues, shedding, pausing, parking, and replica-level caps."
   ],
-  "evidence_signal": "Initial 7B/8B surge tests thrashed in 30/30 runs, with median session latency inflated at least 20.8–35.4× where reached; concurrency caps prevented thrashing in 30/30 runs.",
-  "watch_item": "Cap sizing and recovery depend on workload and scheduling assumptions; lossless admission can move waiting upstream rather than eliminate it.",
+  "evidence_signal": "Thrashing occurred in 30/30 initial 7B/8B surge runs, with median session latency increasing at least 20.8–35.4× where measured; lossless concurrency caps prevented thrashing in 30/30 runs.",
+  "watch_item": "The exact all-miss stability threshold is model-specific; production caps require workload-specific calibration and explicit handling of queued or rejected sessions.",
   "hashtags": [
     "#LLMServing",
     "#PrefixCaching",
@@ -21,6 +21,6 @@
   "paper_title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
   "paper_date": "2026-12-17",
   "paper_category": "AI scientific research",
-  "generated_at": "2026-12-18T18:42:08",
+  "generated_at": "2026-12-19T18:10:15",
   "generator": "openai"
 }

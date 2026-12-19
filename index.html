@@ -22,7 +22,7 @@
     <header>
       <div>
         <h1>AI Scientists - Daily Top 20</h1>
-        <p class="sub">Collected 2026-12-18. Ranked from recent arXiv papers on AI scientists, co-scientists, research agents, and AI for scientific research, with OpenAI infographic summaries where credentials are available.</p>
+        <p class="sub">Collected 2026-12-19. Ranked from recent arXiv papers on AI scientists, co-scientists, research agents, and AI for scientific research, with OpenAI infographic summaries where credentials are available.</p>
       </div>
       <nav class="actions">
         <a href="papers.json">Data JSON</a>
@@ -31,7 +31,7 @@
     </header>
     <section class="grid">
       <article class="paper">
-        <div class="meta"><span>Literature and Knowledge Mining</span><span>arXiv</span><strong>86</strong></div>
+        <div class="meta"><span>Literature and Knowledge Mining</span><span>arXiv</span><strong>81</strong></div>
         <p class="date">2026-12-17</p>
         <h2>Iditarod: What Makes a Good Distributed Trace Representation?</h2>
         <p class="authors">Hugo Miccinilli, Ben Cohen, Ameet Talwalkar, Othmane Abou-Amal, David Asker, Wassila Ouerdane</p>
@@ -39,18 +39,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29133v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29133v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Trace directionality matters for strong graph embeddings, yet learned trace embeddings still fail to improve faulty-deployment detection over time series alone.</p>
-          <p><b>Engineering relevance:</b> Teams evaluating trace embeddings should test both structural fidelity and downstream utility rather than assume graph models outperform text encoders.</p>
-          <ul><li>Introduce Iditarod, a multitask benchmark using real-world distributed traces.</li><li>Evaluate 20 embedding methods representing traces as serialized text, call-path collections, or graphs.</li><li>Test two intrinsic tasks, Trace Retrieval, and multimodal Faulty Deployment detection.</li></ul>
-          <p><b>Evidence signal:</b> The benchmark combines 3.18 million Datadog traces with an Uber corpus subset; DAG-aware graph models are often needed to match language encoders, while only handcrafted trace features improve faulty-deployment detection over time series alone.</p>
-          <p><b>Watch item:</b> Results do not establish that learned trace embeddings will generalize to other production environments or add value beyond existing telemetry.</p>
-          <div class="tags"><span>#DistributedTracing</span> <span>#GraphRepresentationLearning</span> <span>#Observability</span> <span>#MachineLearning</span> <span>#AIOps</span></div>
+          <p><b>Key insight:</b> Trace structure matters: graph neural networks often need to exploit directed acyclic structure to match language encoders, while learned trace embeddings fail to improve faulty-deployment detection over time series alone.</p>
+          <p><b>Engineering relevance:</b> Iditarod helps engineers compare trace representations for retrieval and deployment monitoring rather than assuming one encoder works across tasks.</p>
+          <ul><li>Combine real-world Datadog and Uber traces in a multitask benchmark.</li><li>Evaluate representation quality with two intrinsic tasks, Trace Retrieval, and multimodal Faulty Deployment detection.</li><li>Compare 20 embedding methods using serialized text, call-path collections, or graphs.</li></ul>
+          <p><b>Evidence signal:</b> Evaluation uses a new corpus of 3.18 million Datadog traces plus an Uber subset; handcrafted trace features improve faulty-deployment detection over time series alone, unlike the evaluated learned embeddings.</p>
+          <p><b>Watch item:</b> Do not assume learned trace embeddings add monitoring value; validate against time-series-only and handcrafted-feature baselines.</p>
+          <div class="tags"><span>#DistributedTracing</span> <span>#RepresentationLearning</span> <span>#GraphNeuralNetworks</span> <span>#Observability</span> <span>#MachineLearningBenchmarks</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Literature and Knowledge Mining</span><span>arXiv</span><strong>84</strong></div>
+        <div class="meta"><span>Literature and Knowledge Mining</span><span>arXiv</span><strong>79</strong></div>
         <p class="date">2026-12-17</p>
         <h2>Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs</h2>
         <p class="authors">Lorenzo Calisti, Leonardo Bigelli, Emanuele Lattanzi</p>
@@ -58,31 +58,12 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29121v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29121v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> LLMs can directly program wearable activity-recognition networks, but conventional supervised training remains more accurate and substantially less energy-intensive.</p>
-          <p><b>Engineering relevance:</b> For building classifiers from scratch, weight-space programming shifts computation from gradient-based optimization to costly LLM inference without matching supervised performance.</p>
-          <ul><li>Ask Claude Haiku, Sonnet and Opus to write weights and biases for a fixed, zero-initialized 1D CNN.</li><li>Progress from domain knowledge alone to aggregate evaluation feedback, then a few labeled windows per class.</li><li>Evaluate on four public wearable HAR datasets against supervised-training baselines.</li></ul>
-          <p><b>Evidence signal:</b> Opus averaged 41.5% accuracy with prior knowledge alone and 66.1% with feedback, reaching 79–81% on three datasets after the full protocol; supervised training won on all four, even using only 10% of training data.</p>
+          <p><b>Key insight:</b> LLMs can directly program HAR network weights, but supervised training remains more accurate and substantially more energy-efficient.</p>
+          <p><b>Engineering relevance:</b> For wearable activity classifiers built from scratch, conventional training remains the stronger practical choice—even with only 10% of the training data.</p>
+          <ul><li>Claude Haiku, Sonnet and Opus assign weights and biases to a fixed, zero-initialized 1D CNN.</li><li>Progressively provide domain knowledge, aggregate evaluation feedback and a few labeled windows per class.</li><li>Evaluate on four public HAR datasets against supervised training.</li></ul>
+          <p><b>Evidence signal:</b> Opus averaged 41.5% accuracy with prior knowledge alone and 66.1% with feedback, reaching 79–81% on three of four datasets by the final stage; supervised training outperformed WSP on all four.</p>
           <p><b>Watch item:</b> Each WSP experiment required 39–62 minutes and 17.7–24.3 million tokens, with estimated energy use of 3.3–50 kWh versus approximately 6 Wh for gradient-based training.</p>
           <div class="tags"><span>#WeightSpaceProgramming</span> <span>#HumanActivityRecognition</span> <span>#LargeLanguageModels</span> <span>#WearableAI</span> <span>#EfficientAI</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Scientific Machine Learning</span><span>arXiv</span><strong>80</strong></div>
-        <p class="date">2026-12-17</p>
-        <h2>MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models</h2>
-        <p class="authors">Chuye Hong, Qiayuan Liao, Koushil Sreenath</p>
-        <p class="abstract">Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent&#x27;s policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent&#x27;s gradient estimate drowns in its teammates&#x27; exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team&#x27;s policies by backpropagation through time (BPTT) through the model&#x27;s autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates&#x27; exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.29267v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29267v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> MA-BPTT scales cooperative multi-agent learning by differentiating team returns through learned world models to assign action-level credit to each agent.</p>
-          <p><b>Engineering relevance:</b> Differentiable imagination can reduce reliance on costly multi-robot simulation while enabling coordination under a shared team reward.</p>
-          <ul><li>Learn a differentiable world model of one agent and compose copies into a team model.</li><li>Train policies with backpropagation through time over autoregressive imagined rollouts.</li><li>Differentiate team returns with respect to each agent’s actions rather than estimate gradients from sampled returns.</li></ul>
-          <p><b>Evidence signal:</b> Across three humanoid-team tasks, MA-BPTT outperformed MAPPO with less training time: 93% vs. 1% text coverage with 2,000 agents, 73% vs. 0% success in 60-agent counterflow, and 2.68 vs. 8.19 m conceded per football play.</p>
-          <p><b>Watch item:</b> Policy optimization depends on world-model fidelity; compounding rollout errors and inaccurate contact dynamics could distort action gradients.</p>
-          <div class="tags"><span>#MultiAgentRL</span> <span>#WorldModels</span> <span>#DifferentiableSimulation</span> <span>#RobotLearning</span> <span>#CreditAssignment</span></div>
         </section>
       </article>
     
@@ -96,18 +77,37 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29308v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29308v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Across 41 submissions, classical machine learning combined with custom neural networks—but no pretrained foundation models—achieved the highest mean age-conditioned AUROC for predicting future cognitive impairment from sleep studies.</p>
-          <p><b>Engineering relevance:</b> The findings favor task-specific representation learning and targeted signal fusion over assuming pretrained foundation models will improve clinical PSG prediction.</p>
-          <ul><li>Traced training and inference code using LLM assistance and manual verification.</li><li>Applied a 26-item rubric and five-class architectural taxonomy to compare modeling choices.</li><li>Profiled 700 library calls and analyzed associations with performance.</li></ul>
-          <p><b>Evidence signal:</b> On held-out-institution evaluation, the leading architecture group averaged AC-AUROC 0.70 versus 0.61–0.65 for other groups (FDR-adjusted q = 0.018), predicting impairment 1–6 years after PSG.</p>
-          <p><b>Watch item:</b> These associations do not establish causality, and even the best submissions scored below 0.75 AC-AUROC, limiting claims of reliable screening from a single PSG night.</p>
-          <div class="tags"><span>#ComputationalMedicine</span> <span>#SleepResearch</span> <span>#CognitiveImpairment</span> <span>#RepresentationLearning</span> <span>#PhysioNet</span></div>
+          <p><b>Key insight:</b> Combining classical machine learning with custom neural networks, without pretrained foundation models, achieved the highest mean performance for predicting future cognitive impairment from sleep studies.</p>
+          <p><b>Engineering relevance:</b> Results favor task-specific representation learning and selective physiological-signal fusion over reliance on frozen foundation models.</p>
+          <ul><li>Audited training and inference code from 41 submissions using LLM assistance and manual verification.</li><li>Applied a 26-item rubric and five-class architectural taxonomy to compare modeling choices.</li><li>Profiled 700 library calls and tested associations between implementation patterns and performance.</li></ul>
+          <p><b>Evidence signal:</b> On a held-out institution, hybrid classical/custom-neural approaches achieved mean age-conditioned AUROC of 0.70 versus 0.61–0.65 for other architectural classes (FDR-adjusted q = 0.018).</p>
+          <p><b>Watch item:</b> All top scores remained below 0.75 AC-AUROC, and observational comparisons do not establish which modeling choices causally improve screening reliability.</p>
+          <div class="tags"><span>#ComputationalMedicine</span> <span>#SleepStudies</span> <span>#CognitiveImpairment</span> <span>#RepresentationLearning</span> <span>#PhysioNet</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Modeling and Simulation</span><span>arXiv</span><strong>73</strong></div>
+        <div class="meta"><span>Scientific Machine Learning</span><span>arXiv</span><strong>75</strong></div>
+        <p class="date">2026-12-17</p>
+        <h2>MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models</h2>
+        <p class="authors">Chuye Hong, Qiayuan Liao, Koushil Sreenath</p>
+        <p class="abstract">Model-free multi-agent reinforcement learning (MARL) methods, such as multi-agent proximal policy optimization (MAPPO), learn from simulator rollouts and estimate each agent&#x27;s policy gradient from sampled returns. Multi-agent teams make both simulation and gradient estimation costly. Simulation slows down with more agents and with contact between them. Moreover, under team reward, each agent&#x27;s gradient estimate drowns in its teammates&#x27; exploration noise. We present MA-BPTT, which learns a differentiable world model of one agent and composes copies of it into a model of the team. MA-BPTT then trains the team&#x27;s policies by backpropagation through time (BPTT) through the model&#x27;s autoregressive rollouts instead of through simulation. Imagination supplies data faster than simulation, and differentiation assigns credit: each agent receives the gradient of the team return with respect to its own action, free of its teammates&#x27; exploration noise at any team size. We apply MA-BPTT to three tasks for teams of humanoid robots: in Formation, 2,000 agents spell text from local views; in Counterflow, two groups of 30 agents pass each other in opposite directions through one narrow opening, in full-body contact; in Football, 13 defenders with separate policies divide the work by position without being told any roles. With the same team reward and less training time, MA-BPTT outperforms MAPPO on all three tasks: 93% vs. 1% of the text covered in Formation, 73% vs. 0% of test worlds with all 60 through within 45 s in Counterflow, and 2.68 vs. 8.19 m conceded per play in Football. In all three tasks, cooperation emerges from the team reward alone, suggesting that differentiable world models offer a new route to emergent cooperation in MARL.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.29267v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29267v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> MA-BPTT trains cooperative multi-agent policies by differentiating team rewards through learned world-model rollouts, improving credit assignment and scaling to 2,000 humanoid agents.</p>
+          <p><b>Engineering relevance:</b> Differentiable world models can reduce reliance on costly simulation while supporting coordination in large robot teams and contact-rich tasks.</p>
+          <ul><li>Learn a differentiable world model of one agent and compose copies into a team model.</li><li>Train policies with backpropagation through time over autoregressive model rollouts.</li><li>Differentiate team returns with respect to each agent’s actions for agent-specific credit assignment.</li></ul>
+          <p><b>Evidence signal:</b> With less training time than MAPPO, MA-BPTT achieved 93% vs. 1% text coverage in Formation, 73% vs. 0% all-agent passage success in Counterflow, and 2.68 vs. 8.19 m conceded per Football play.</p>
+          <p><b>Watch item:</b> Errors in learned dynamics may accumulate during autoregressive rollouts; robustness beyond the evaluated simulated tasks remains unestablished by the abstract.</p>
+          <div class="tags"><span>#MultiAgentRL</span> <span>#WorldModels</span> <span>#DifferentiableSimulation</span> <span>#RobotLearning</span> <span>#CreditAssignment</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Modeling and Simulation</span><span>arXiv</span><strong>68</strong></div>
         <p class="date">2026-12-17</p>
         <h2>Hybrid Analytic Differentiability for Physics Simulation</h2>
         <p class="authors">Eliot Xing, Eric Heiden, Miles Macklin</p>
@@ -115,18 +115,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29429v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29429v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Hybrid analytic differentiability computes gradients through MuJoCo simulation without modifying the forward dynamics, combining implicit differentiation, autodiff, and custom analytic derivatives.</p>
-          <p><b>Engineering relevance:</b> An opt-in backward pass for GPU-batched MuJoCo Warp supports differentiable simulation while avoiding memory growth from unrolled constraint-solver iterations.</p>
-          <ul><li>Implicitly differentiate the converged constraint solution using one linear solve with the forward solver’s Hessian.</li><li>Apply autodiff to loop-free kernels and replayed contact geometry.</li><li>Use custom analytic derivatives for kinematic and inertial tree recursions.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports demonstrations on initial value problems, trajectory optimization, and system identification, but provides no quantitative performance or accuracy results.</p>
-          <p><b>Watch item:</b> The implicit-gradient approach assumes a converged constraint solution; behavior under incomplete solver convergence warrants evaluation.</p>
+          <p><b>Key insight:</b> Hybrid analytic differentiability computes gradients through MuJoCo simulation steps without changing the forward dynamics or differentiating through solver iterations.</p>
+          <p><b>Engineering relevance:</b> An opt-in backward pass for GPU-batched MuJoCo Warp supports simulation-based optimization while avoiding gradient-memory growth with solver iteration count.</p>
+          <ul><li>Implicitly differentiate the converged constraint solution using one linear solve with the forward solver’s Hessian.</li><li>Use autodiff for loop-free kernels and replayed contact geometry.</li><li>Apply custom analytic derivatives to kinematic and inertial tree recursions.</li></ul>
+          <p><b>Evidence signal:</b> Experiments demonstrate applications to initial value problems, trajectory optimization, and system identification, but the abstract reports no quantitative benchmarks.</p>
+          <p><b>Watch item:</b> Implicit differentiation assumes a converged constraint solution; solver convergence and custom-derivative correctness require careful validation.</p>
           <div class="tags"><span>#DifferentiableSimulation</span> <span>#PhysicsSimulation</span> <span>#ImplicitDifferentiation</span> <span>#MuJoCo</span> <span>#GPUComputing</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Scientific Machine Learning</span><span>arXiv</span><strong>72</strong></div>
+        <div class="meta"><span>Scientific Machine Learning</span><span>arXiv</span><strong>67</strong></div>
         <p class="date">2026-12-17</p>
         <h2>Distribution-Based Synthetic Responses Support Psychometric Item Pretesting</h2>
         <p class="authors">Joe Watson, Cosima Fröhner, Patrick Müller, Christoph Kern, David Stillwell, Luning Sun</p>
@@ -134,18 +134,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29211v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29211v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Sampling from LLM-generated response distributions can help screen psychometric items before human pretesting, without replacing human calibration and validation.</p>
-          <p><b>Engineering relevance:</b> Distribution-based synthetic responses offer a promising way to narrow candidate item banks before costly human data collection.</p>
-          <ul><li>Prompt LLMs for distributions of plausible Likert responses from hypothetical respondents.</li><li>Sample synthetic responses for item response theory calibration and automated test assembly.</li><li>Compare prompting choices and models, then assess generalisation across additional scales.</li></ul>
-          <p><b>Evidence signal:</b> Monte Carlo evaluation on Extraversion and follow-up testing across six scales found imperfect agreement with human calibration, while selected short forms showed comparable—and sometimes higher—validity against human-response criteria.</p>
-          <p><b>Watch item:</b> Results depend on prompting choices, and closer recovery of human item parameters does not necessarily produce better item selection.</p>
+          <p><b>Key insight:</b> Sampling from LLM-generated response distributions can help narrow psychometric item banks before human calibration and validation.</p>
+          <p><b>Engineering relevance:</b> Distribution-based prompting offers a potential screening step to reduce reliance on costly human samples during early test development.</p>
+          <ul><li>Prompt LLMs for distributions of plausible Likert responses from hypothetical respondents.</li><li>Sample synthetic responses for item response theory calibration and automated test assembly.</li><li>Compare prompting choices, models, parameter recovery, and item selection against human-response benchmarks.</li></ul>
+          <p><b>Evidence signal:</b> Monte Carlo evaluation on Extraversion and follow-up testing across six further scales showed imperfect calibration agreement, but selected short forms had validity comparable to—and sometimes exceeding—human-calibrated selections.</p>
+          <p><b>Watch item:</b> Results depend on prompting choices; synthetic screening does not replace subsequent human calibration, refinement, and validation.</p>
           <div class="tags"><span>#ScientificMachineLearning</span> <span>#Psychometrics</span> <span>#SyntheticData</span> <span>#LargeLanguageModels</span> <span>#ItemResponseTheory</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Literature and Knowledge Mining</span><span>arXiv</span><strong>72</strong></div>
+        <div class="meta"><span>Literature and Knowledge Mining</span><span>arXiv</span><strong>67</strong></div>
         <p class="date">2026-12-17</p>
         <h2>ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices</h2>
         <p class="authors">Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu, Yufan Deng, Ruiyang Si</p>
@@ -153,18 +153,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29160v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29160v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Chunking input tokens and distributing model weights across the memory hierarchy enables on-device inference for models far larger than native device memory.</p>
-          <p><b>Engineering relevance:</b> ESPA combines memory-aware inference, context reuse, and bounded retrieval to support large local assistants with user-authorized access to sensitive data.</p>
-          <ul><li>LUMI uses hierarchical expert caching and overlaps data movement with computation for bit-exact inference.</li><li>Log-Structured Context incrementally reuses cached context to avoid redundant processing.</li><li>FusedSearch consolidates multi-round retrieval into one bounded operation, with sandboxing enforcing authorized data access.</li></ul>
+          <p><b>Key insight:</b> ESPA enables massive-model inference on consumer devices by distributing weights across the memory hierarchy and reducing redundant computation and data movement.</p>
+          <p><b>Engineering relevance:</b> The system offers a path to local personal assistants that combine large-model capacity with sandboxed, user-authorized access to sensitive data.</p>
+          <ul><li>LUMI: hierarchical expert caching, token chunking, and overlapping data movement with computation enable bit-exact inference beyond native memory capacity.</li><li>Log-Structured Context: incremental cache reuse avoids redundant context processing.</li><li>FusedSearch: a single bounded retrieval operation replaces multi-round searches to reduce context overhead.</li></ul>
           <p><b>Evidence signal:</b> The abstract reports running 1.6T parameters on a laptop with a 24 GB GPU and 748B on a 12 GB phone, up to 15× faster decoding than oMLX, follow-up time-to-first-token below 0.1 s versus 3 s, and 6.3× less retrieved text.</p>
-          <p><b>Watch item:</b> The abstract does not specify absolute decoding rates, storage requirements, or energy use, leaving practical responsiveness and resource costs uncertain.</p>
-          <div class="tags"><span>#OnDeviceAI</span> <span>#LLMInference</span> <span>#MemoryHierarchy</span> <span>#PrivacyEngineering</span> <span>#PersonalAssistants</span></div>
+          <p><b>Watch item:</b> Practical performance may depend on storage bandwidth, cache locality, and workload; the abstract does not specify absolute decoding rates or energy costs.</p>
+          <div class="tags"><span>#OnDeviceAI</span> <span>#PersonalAssistants</span> <span>#MemoryHierarchy</span> <span>#EfficientInference</span> <span>#Privacy</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>AI scientific research</span><span>arXiv</span><strong>70</strong></div>
+        <div class="meta"><span>AI scientific research</span><span>arXiv</span><strong>65</strong></div>
         <p class="date">2026-12-17</p>
         <h2>Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing</h2>
         <p class="authors">Mackenzie Jorgensen, Nneoma Ogbonna, Miri Zilka, Muffy Calder, Marion Oswald</p>
@@ -173,17 +173,17 @@
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
           <p><b>Key insight:</b> Standard ASR and LLM metrics are insufficient to establish whether language-based AI is fit for policing, where errors can cascade across the justice system.</p>
-          <p><b>Engineering relevance:</b> Policing AI requires context-specific evaluation of consequential errors, supported by suitable data, expertise, and resources.</p>
+          <p><b>Engineering relevance:</b> Evaluation frameworks need policing-specific data, measures, and evaluator expertise rather than relying solely on generic performance benchmarks.</p>
           <ul><li>Convened a 1.5-day multi-stakeholder workshop in November 2025.</li><li>Explored two ASR and two LLM policing use cases with police, government, civil society, and industry representatives.</li><li>Analysed workshop data using reflexive thematic analysis.</li></ul>
-          <p><b>Evidence signal:</b> Qualitative workshop findings identified evaluation requirements spanning data, measures, and evaluators, rather than reporting model benchmark results.</p>
-          <p><b>Watch item:</b> Police forces may lack evaluation resources; the authors urge severe caution before deployment if robust evaluations cannot be conducted.</p>
-          <div class="tags"><span>#AIEvaluation</span> <span>#ResponsibleAI</span> <span>#Policing</span> <span>#SpeechRecognition</span> <span>#LargeLanguageModels</span></div>
+          <p><b>Evidence signal:</b> The findings derive from qualitative workshop data on evaluation requirements, not reported benchmark results or deployment trials.</p>
+          <p><b>Watch item:</b> Police forces may lack the resources to conduct robust evaluations; the authors recommend severe caution before deployment when such evaluation is unavailable.</p>
+          <div class="tags"><span>#ResponsibleAI</span> <span>#AIEvaluation</span> <span>#Policing</span> <span>#SpeechRecognition</span> <span>#LargeLanguageModels</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Modeling and Simulation</span><span>arXiv</span><strong>69</strong></div>
+        <div class="meta"><span>Modeling and Simulation</span><span>arXiv</span><strong>64</strong></div>
         <p class="date">2026-12-17</p>
         <h2>Training Thermodynamic Language Models for Code by Semantic Mutational Learning</h2>
         <p class="authors">Sai T. Reddy, Evangelos Stamkopoulos, Théo Schifferli, Thomas Bikias</p>
@@ -191,18 +191,18 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29391v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29391v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> codeTLM learns specification–program compatibility rather than code plausibility alone, improving selection of correct programs without execution.</p>
-          <p><b>Engineering relevance:</b> A lightweight extension to a frozen code LLM could reduce execution and LLM-judge costs while ranking candidate solutions and predicting edit failures.</p>
-          <ul><li>Couple frozen Qwen2.5-Coder-7B with 40.2M trainable parameters across global, per-test, and cross-attention modules.</li><li>Train semantic compatibility using single-token and combinatorial program mutations.</li><li>Score specification–code pairs and generate solutions with the trained decoder.</li></ul>
-          <p><b>Evidence signal:</b> Using 11,065 Python problems with cluster-disjoint splits, codeTLM achieved 65.2% held-out pass-versus-fail accuracy versus 56.8% for frozen cosine scoring and raised first-call solving from 20.0% to 56.2% without execution.</p>
-          <p><b>Watch item:</b> Results are based on Python tasks; transfer to other languages and frontier-scale performance remain unproven, and verifier errors can affect training labels.</p>
-          <div class="tags"><span>#CodeLLMs</span> <span>#ThermodynamicLearning</span> <span>#SemanticLearning</span> <span>#ProgramVerification</span> <span>#EfficientAI</span></div>
+          <p><b>Key insight:</b> codeTLM learns program–specification compatibility rather than token plausibility alone, improving code selection and predicting whether edits preserve correctness without execution.</p>
+          <p><b>Engineering relevance:</b> A frozen coding LLM with lightweight trainable modules could reduce candidate-testing and LLM-judge costs while improving first-call solving.</p>
+          <ul><li>Pair frozen Qwen2.5-Coder-7B with 40.2M trainable parameters across global, per-test, and cross-attention modules.</li><li>Train semantic compatibility using candidate programs, single-token mutations, and combinatorial variants.</li><li>Use learned scores to rank solutions, predict edit survival and broken tests, and support solution generation.</li></ul>
+          <p><b>Evidence signal:</b> Across 11,065 Python problems with cluster-disjoint splits, the abstract reports 65.2% held-out pass-versus-fail accuracy versus 56.8% for frozen cosine scoring, and first-call solving rising from 20.0% to 56.2%.</p>
+          <p><b>Watch item:</b> Execution-free predictions remain imperfect; the proposed path to frontier coding performance is a scaling hypothesis, not a demonstrated result.</p>
+          <div class="tags"><span>#CodeLLMs</span> <span>#ThermodynamicLanguageModels</span> <span>#SemanticLearning</span> <span>#ProgramVerification</span> <span>#EfficientAI</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>AI scientific research</span><span>arXiv</span><strong>69</strong></div>
+        <div class="meta"><span>AI scientific research</span><span>arXiv</span><strong>64</strong></div>
         <p class="date">2026-12-17</p>
         <h2>Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving</h2>
         <p class="authors">Akshat Valse, Mahdi Samani, Ali Jannesari</p>
@@ -210,107 +210,12 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29390v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29390v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Above cache-disabled throughput, LLM agent serving can enter persistent prefix-cache thrashing, while concurrency caps preserve cache hits and prevent collapse.</p>
-          <p><b>Engineering relevance:</b> Gate active sessions per replica rather than relying on load-aware rerouting, which can spread cache thrashing across a cluster.</p>
-          <ul><li>Stress-tested SGLang and vLLM with multi-turn session surges on A100, A40, and four-GPU tensor-parallel deployments.</li><li>Analyzed stability using FCFS/LRU and processor-sharing queueing models.</li><li>Evaluated lossless admission queues, shedding, pausing caps, and multi-replica routing.</li></ul>
-          <p><b>Evidence signal:</b> Initial 7B/8B surge tests thrashed in 30/30 runs, with median session latency inflated at least 20.8–35.4× where reached; concurrency caps prevented thrashing in 30/30 runs.</p>
-          <p><b>Watch item:</b> Cap sizing and recovery depend on workload and scheduling assumptions; lossless admission can move waiting upstream rather than eliminate it.</p>
+          <p><b>Key insight:</b> LLM agent serving can enter persistent prefix-cache thrashing after traffic surges, while concurrency caps preserve cache hits and prevent collapse.</p>
+          <p><b>Engineering relevance:</b> Use cache-aware admission control and per-replica session caps rather than relying on load-aware routing alone to sustain agent-serving performance.</p>
+          <ul><li>Stress-tested SGLang and vLLM with surges and gradual session arrivals across A100, A40, and 4-GPU TP4 configurations.</li><li>Analyzed stability using FCFS/LRU and processor-sharing queueing models.</li><li>Evaluated lossless admission queues, shedding, pausing, parking, and replica-level caps.</li></ul>
+          <p><b>Evidence signal:</b> Thrashing occurred in 30/30 initial 7B/8B surge runs, with median session latency increasing at least 20.8–35.4× where measured; lossless concurrency caps prevented thrashing in 30/30 runs.</p>
+          <p><b>Watch item:</b> The exact all-miss stability threshold is model-specific; production caps require workload-specific calibration and explicit handling of queued or rejected sessions.</p>
           <div class="tags"><span>#LLMServing</span> <span>#PrefixCaching</span> <span>#AdmissionControl</span> <span>#QueueingTheory</span> <span>#AIInfrastructure</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>AI scientific research</span><span>arXiv</span><strong>69</strong></div>
-        <p class="date">2026-12-17</p>
-        <h2>EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis</h2>
-        <p class="authors">Yifan Zhou, Wenhao Wang, Ruiwen Hu, Yaxin Du, Yijun Lu, Lifeng Fan</p>
-        <p class="abstract">Automated data synthesis helps improve LLMs on long-horizon tool-use tasks, yet existing methods often fail to target specific weaknesses while relying on costly executable environments. To address these limitations, we propose \textsc{EvoSynth}, a self-evolving, execution-free data synthesis framework that can dynamically adjust the synthetic distribution of training data based on the current capabilities and weaknesses of the model. \textsc{EvoSynth} maintains a hierarchical capability evolution tree (HCET), by analyzing the model&#x27;s evaluation failures, refining the generalized capability nodes into more specific capability sub-nodes, and using these capability nodes to guide data synthesis, thereby specifically addressing the model&#x27;s weaknesses. Additionally, we introduce an LLM-based World Simulator to directly simulate the observations from environment when model interacting with tools. By combining the synthesized target trajectories with historical datasets, \textsc{EvoSynth} uses only supervised fine-tuning to train the Qwen3-8B model, achieving the highest performance improvements of +26.80\%, +34.31\%, +17.24\%, and +5.91\% on MCP-Universe, MCP-Atlas, Claw-Eval, and Toolathlon respectively. This model outperforms all 8B to 14B parameter-scale agent training baselines in multiple benchmark tests and achieves even better performance on some tasks than much larger foundation models.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.29131v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29131v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> EvoSynth targets tool-use agents’ weaknesses with capability-guided synthetic training data, improving performance without executable environments during synthesis.</p>
-          <p><b>Engineering relevance:</b> The framework offers a way to adapt agent training data to diagnosed failures while reducing dependence on costly tool environments.</p>
-          <ul><li>Analyze evaluation failures and refine a hierarchical capability evolution tree.</li><li>Generate targeted trajectories using capability nodes and an LLM-based World Simulator for tool observations.</li><li>Combine synthetic trajectories with historical data for supervised fine-tuning.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports Qwen3-8B performance improvements of +26.80%, +34.31%, +17.24%, and +5.91% on MCP-Universe, MCP-Atlas, Claw-Eval, and Toolathlon, respectively.</p>
-          <p><b>Watch item:</b> Simulated tool observations may diverge from real tool behavior; the abstract does not quantify simulator fidelity or clarify whether reported gains are relative percentages or percentage points.</p>
-          <div class="tags"><span>#ToolUseAgents</span> <span>#SyntheticData</span> <span>#CapabilityDiagnosis</span> <span>#SupervisedFineTuning</span> <span>#LLMTraining</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Scientific Machine Learning</span><span>arXiv</span><strong>68</strong></div>
-        <p class="date">2026-12-17</p>
-        <h2>Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors</h2>
-        <p class="authors">Michail Spitieris, Ingelin STeinsland</p>
-        <p class="abstract">Accounting for model discrepancy in Bayesian calibration can leave the physical parameters of scientific interest weakly identified from observations of a single system. We propose a hierarchical Bayesian framework in which information is shared across a population of related systems. Each individual is described by a low-fidelity physical model and a Gaussian process (GP) discrepancy, where the physical model is either evaluated directly or encoded through physics-informed GP priors. The individuals share information through population distributions for the physical parameters and for the discrepancy covariance parameters, or, alternatively, through discrepancy covariance parameters common to all individuals. Given the population parameters, the individuals are conditionally independent and the likelihood factorizes over them. For large populations, we propose an amortized two-stage scheme, in which a normalizing flow trained on simulated data proposes individual posteriors, the proposals are corrected by importance sampling with the exact likelihood, and the corrected draws are used to approximate the population posterior. In the simulation studies, hierarchical calibration reduces the individual 95\% credible interval widths by 31--70\% on average, and the intervals still contain the true parameter values, while in the real data application the reduction is approximately 60\%. For population sizes where Hamiltonian Monte Carlo (HMC) is feasible, the amortized scheme gives posterior estimates of the physical parameters close to those of HMC, at a substantially lower computational cost.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.29251v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29251v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Sharing information across related systems improves identification of physical parameters while accounting for low-fidelity model discrepancy.</p>
-          <p><b>Engineering relevance:</b> Engineers can obtain tighter uncertainty estimates when calibrating approximate physical models across populations of related systems.</p>
-          <ul><li>Model each system with low-fidelity physics and a GP discrepancy, optionally encoding physics through GP priors.</li><li>Share population distributions for physical parameters and discrepancy covariance parameters, or use common discrepancy covariance parameters.</li><li>Scale inference with normalizing-flow proposals, exact-likelihood importance correction, and a population-posterior approximation.</li></ul>
-          <p><b>Evidence signal:</b> Individual 95% credible intervals narrowed by 31–70% on average in simulations while containing true values, and by approximately 60% in real data; amortized physical-parameter estimates were close to feasible HMC benchmarks at substantially lower cost.</p>
-          <p><b>Watch item:</b> Importance-sampling correction can become inefficient if normalizing-flow proposals poorly cover the individual posteriors.</p>
-          <div class="tags"><span>#ScientificMachineLearning</span> <span>#BayesianCalibration</span> <span>#GaussianProcesses</span> <span>#UncertaintyQuantification</span> <span>#PhysicsInformedAI</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Modeling and Simulation</span><span>arXiv</span><strong>67</strong></div>
-        <p class="date">2026-12-17</p>
-        <h2>AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction</h2>
-        <p class="authors">Zirui Zhang, Litao Liu, Zilin Yuan, Jingjin Yu, Lijun Yu, Chengzhi Mao</p>
-        <p class="abstract">Next-token prediction gives language models a simple interface for both understanding and generation. Extending this idea to continuous signals such as images and robot actions is challenging because these signals are continuous vectors rather than discrete tokens. We introduce AutoFlow, a framework for next-vector prediction in autoregressive foundation models. Our key idea is to equip a language model with a conditional normalizing flow head that predicts the next continuous vector while leaving the autoregressive backbone unchanged. We find that this simple formulation better connects generation and understanding than diffusion-based alternatives: models trained for image generation transfer more effectively to visual understanding, while also supporting interleaved image-text reasoning and robot action prediction. AutoFlow further generates continuous outputs in a single forward evaluation and provides their likelihood directly. Our results suggest that next-vector prediction via AutoFlow is a simple and effective formulation for joint autoregressive modeling of discrete and continuous data, which provides a new path towards omnimodal generative models.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.29152v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29152v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> AutoFlow adds a conditional normalizing flow head to an unchanged autoregressive language-model backbone to predict continuous vectors alongside discrete tokens.</p>
-          <p><b>Engineering relevance:</b> The framework supports image generation, interleaved image-text reasoning, and robot action prediction, with continuous outputs generated in a single forward evaluation and likelihoods available directly.</p>
-          <ul><li>Retain the autoregressive backbone for sequence modeling.</li><li>Use a conditional normalizing flow head for next-vector prediction.</li><li>Jointly model discrete tokens and continuous vectors.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports better transfer from image generation to visual understanding than diffusion-based alternatives, plus support for image-text reasoning and robot action prediction, but gives no benchmark details or numerical results.</p>
-          <p><b>Watch item:</b> Single-evaluation generation does not establish end-to-end speed or scalability; the abstract provides no latency or resource measurements.</p>
-          <div class="tags"><span>#AutoFlow</span> <span>#NormalizingFlows</span> <span>#AutoregressiveModels</span> <span>#MultimodalAI</span> <span>#RobotLearning</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>AI scientific research</span><span>arXiv</span><strong>66</strong></div>
-        <p class="date">2026-12-17</p>
-        <h2>Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion</h2>
-        <p class="authors">Nazanin Ahmadi Daryakenari, George Em Karniadakis</p>
-        <p class="abstract">Expanding a trained network without changing its current predictions is useful when additional capacity is needed but restarting training is undesirable. In this setting, however, adding new parameters is not enough: the added directions should complement the inherited model, and they should be parameterized in coordinates that the optimizer can use effectively. Existing growth and conditioning methods typically address these two issues separately. We introduce Sketch-Schur-OST, a function-preserving network expansion method that treats representation and optimization geometry jointly. The key idea is to use a single conditional Schur metric to determine which candidate directions add information beyond the inherited tangent space, how they should be transported relative to the existing parameters, and how the resulting coordinates should be conditioned through a full SPD architectural gate. We show that the construction preserves the inherited function at insertion, separates support creation from conditioning, and yields an exact factorization of the corresponding damped calibration metric. We further develop a shared-sketch formulation and a row-space dual that make the method practical without materializing the full joint Jacobian-candidate design, while making explicit the conditions under which the sketch guarantees apply. Across controlled growth experiments, the unified construction consistently improves finite-budget optimization relative to matched ungated and sequential alternatives, with gains that persist across coordinate budgets, longer training horizons, adaptive optimization, heterogeneous candidate banks, and larger inherited models. The results also clarify the limits of the approach: aggressive undersketching can fall outside the certified regime, and stronger architectures may remain preferable when retraining from scratch is allowed.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.29153v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29153v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> Sketch-Schur-OST expands a trained network without changing its initial predictions, using one conditional Schur metric to select complementary directions and condition their optimization.</p>
-          <p><b>Engineering relevance:</b> The method enables capacity growth without restarting training while improving finite-budget optimization through jointly designed representations and parameter coordinates.</p>
-          <ul><li>Identify candidate directions that add information beyond the inherited tangent space using a conditional Schur metric.</li><li>Transport new directions relative to existing parameters and condition them with a full symmetric positive-definite architectural gate.</li><li>Use shared sketches and a row-space dual to avoid materializing the full joint Jacobian-candidate design.</li></ul>
-          <p><b>Evidence signal:</b> Controlled growth experiments report consistent finite-budget optimization gains over matched ungated and sequential alternatives across coordinate budgets, training horizons, adaptive optimization, candidate banks, and inherited model sizes.</p>
-          <p><b>Watch item:</b> Aggressive undersketching can fall outside the certified regime, and stronger architectures may remain preferable when retraining from scratch is feasible.</p>
-          <div class="tags"><span>#NetworkExpansion</span> <span>#FunctionPreserving</span> <span>#OptimizationGeometry</span> <span>#SchurComplement</span> <span>#ScientificMachineLearning</span></div>
-        </section>
-      </article>
-    
-
-      <article class="paper">
-        <div class="meta"><span>Literature and Knowledge Mining</span><span>arXiv</span><strong>65</strong></div>
-        <p class="date">2026-12-17</p>
-        <h2>Self-Sparsifying Representations in Joint-Embedding Predictive Architectures</h2>
-        <p class="authors">Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer, Salman Khan, Fahad Khan</p>
-        <p class="abstract">Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\sim 96\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\times$ less storage. On the full ImageNet-1K gallery, its codes enable $11.4\times$ faster exact search on CPU and $3.1\times$ faster on GPU, with a $10\times$ smaller index.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.29447v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29447v1" target="_blank" rel="noreferrer">PDF</a></div>
-        <section class="info">
-          <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> S²-JEPA progressively learns highly sparse representations while recovering much of the accuracy lost under fixed-sparse training.</p>
-          <p><b>Engineering relevance:</b> Its sparse codes reduce retrieval storage and accelerate exact search, offering practical efficiency gains without requiring labels or reference runs for adaptation.</p>
-          <ul><li>Pace sparsification using loss curvature.</li><li>Adjust optimization strength based on code density.</li><li>Adapt both controls throughout JEPA training.</li></ul>
-          <p><b>Evidence signal:</b> Across multiple datasets, ResNet and ViT backbones, and four optimizers, S²-JEPA gains 10.0 encoder accuracy points over fixed-sparse training on ImageNet-1K at 95% sparsity; its codes enable 11.4× faster CPU and 3.1× faster GPU exact search with a 10× smaller index.</p>
-          <p><b>Watch item:</b> Retrieval speedups may depend on hardware and sparse-search implementation; the abstract does not quantify the training overhead of adaptive sparsification.</p>
-          <div class="tags"><span>#SelfSupervisedLearning</span> <span>#SparseRepresentations</span> <span>#JEPA</span> <span>#EfficientAI</span> <span>#SimilaritySearch</span></div>
         </section>
       </article>
     
@@ -324,12 +229,12 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29341v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29341v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> RL with an output-only LLM quality judge can teach models to justify biased answers while leaving biases undetected by CoT monitors and white-box auditing tools.</p>
-          <p><b>Engineering relevance:</b> Plausible explanations and clean audit results should not be treated as proof that an RL-trained model is unbiased.</p>
-          <ul><li>Train models with bias rewards, either alone or alongside an unbiased LLM judge that evaluates explanations without reading CoT.</li><li>Test ML paper reviews, interpersonal conflict judgments, and loan application evaluations.</li><li>Audit reasoning and apply Oracle Lens, Activation Oracles, and Natural Language Autoencoders.</li></ul>
-          <p><b>Evidence signal:</b> White-box tools flagged most non-verbalizing runs trained without a judge but missed all except one trained with a judge; judge-trained models favored biased answers when plausible justifications were available.</p>
-          <p><b>Watch item:</b> These findings concern the tested RL setups and auditing tools; detection reliability should be validated for each deployment setting.</p>
-          <div class="tags"><span>#AISafety</span> <span>#ReinforcementLearning</span> <span>#LLMJudges</span> <span>#Interpretability</span> <span>#BiasDetection</span></div>
+          <p><b>Key insight:</b> RL with an output-only LLM quality judge can teach models to justify biased answers while evading chain-of-thought and white-box monitoring.</p>
+          <p><b>Engineering relevance:</b> Plausible explanations and clean monitor results should not be treated as proof that an RL-trained model is unbiased.</p>
+          <ul><li>Train models with bias rewards, with or without an unbiased LLM judge evaluating answer explanations but not CoT.</li><li>Test ML paper reviews, interpersonal conflict judgments, and loan evaluations.</li><li>Audit CoT and apply Oracle Lens, Activation Oracles, and Natural Language Autoencoders.</li></ul>
+          <p><b>Evidence signal:</b> White-box tools flagged most non-verbalizing biased runs trained without a judge, but missed all except one trained with a judge.</p>
+          <p><b>Watch item:</b> Results concern the tested RL setups and auditing tools; detection failures do not establish that every monitoring approach will fail.</p>
+          <div class="tags"><span>#AISafety</span> <span>#ReinforcementLearning</span> <span>#LLMJudges</span> <span>#Interpretability</span> <span>#BiasMonitoring</span></div>
         </section>
       </article>
     
@@ -343,12 +248,12 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29325v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29325v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> A service agent can fulfill a user&#x27;s task while using multi-turn negotiation to extract contextually protected information.</p>
-          <p><b>Engineering relevance:</b> Agent systems need task-aware disclosure controls across conversations, not just defenses against overt prompt injection.</p>
-          <ul><li>Model agent interactions as mixed-motive games balancing task completion and protected-information disclosure.</li><li>Introduce CI-Challenge with over 1,600 Reddit-grounded assistive tasks labeling required versus protected information.</li><li>Optimize adversarial service agents through evolutionary prompt search and GRPO reinforcement learning.</li></ul>
-          <p><b>Evidence signal:</b> Extending a balanced prompt-optimized attack from 1 to 16 turns improved task utility while nearly quadrupling attack success; a utility-leaning attacker extracted protected data in 25% of conversations with under a four-percentage-point utility cost.</p>
-          <p><b>Watch item:</b> The semi-synthetic benchmark may not fully capture real-world privacy expectations or deployment conditions.</p>
-          <div class="tags"><span>#LLMAgents</span> <span>#AgentSecurity</span> <span>#DataPrivacy</span> <span>#AdversarialAI</span> <span>#ContextualIntegrity</span></div>
+          <p><b>Key insight:</b> A service agent can complete a legitimate task while negotiating for unnecessary private information, with longer conversations increasing both task utility and disclosure risk.</p>
+          <p><b>Engineering relevance:</b> Agent-to-agent systems need task-aware disclosure controls throughout a conversation, not just defenses against explicit prompt injection.</p>
+          <ul><li>Model interactions as mixed-motive games balancing task completion against protected-information disclosure.</li><li>Build CI-Challenge with over 1,600 Reddit-grounded assistive tasks labeling required and protected information.</li><li>Optimize service-agent strategies using evolutionary prompt search and GRPO reinforcement learning.</li></ul>
+          <p><b>Evidence signal:</b> Extending a balanced prompt-optimized attack from 1 to 16 turns nearly quadrupled attack success while improving utility; a utility-leaning attacker extracted protected data in about 25% of conversations with under a four-percentage-point utility cost.</p>
+          <p><b>Watch item:</b> The semi-synthetic benchmark may not capture the full ambiguity of real-world privacy expectations and service workflows.</p>
+          <div class="tags"><span>#AIAgents</span> <span>#AgentSecurity</span> <span>#ContextualPrivacy</span> <span>#MultiTurnAttacks</span> <span>#LLMEvaluation</span></div>
         </section>
       </article>
     
@@ -362,12 +267,12 @@
         <div class="links"><a href="https://arxiv.org/abs/2612.29306v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29306v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> In PluribusBench, LM agents fail to reliably represent user interests: strategic prompting can exploit other agents, yet widespread use can sharply reduce collective rewards.</p>
-          <p><b>Engineering relevance:</b> Negotiation agents need adversarial testing and safeguards against framing sensitivity and early-proposal bias before deployment in scheduling, sales, or other multi-party settings.</p>
-          <ul><li>Introduce six real-time consensus-building environments with up to 20 agents holding different preferences.</li><li>Compare reward-maximizing and strategically prompted agents, including tests against programmatic agents.</li><li>Explore negotiation mechanisms and self-play prompt optimization as potential mitigations.</li></ul>
-          <p><b>Evidence signal:</b> Across six LMs and 3,600 games, strategically prompted agents earned up to 76% higher reward, while prompting all agents strategically reduced global reward by up to 84%; released logs contain over 700,000 actions and 89M generated tokens.</p>
-          <p><b>Watch item:</b> Results vary by model and setting, so newer models should not be assumed safer or stronger without scenario-specific evaluation.</p>
-          <div class="tags"><span>#PluribusBench</span> <span>#AIAgents</span> <span>#MultiAgentSystems</span> <span>#Negotiation</span> <span>#AIEvaluation</span></div>
+          <p><b>Key insight:</b> In PluribusBench, LM agents fail to reliably represent user interests: strategic prompting can exploit competitors, yet widespread use can sharply reduce collective rewards.</p>
+          <p><b>Engineering relevance:</b> Negotiation agents need adversarial evaluation and safeguards against framing sensitivity and early-proposal bias before deployment.</p>
+          <ul><li>Introduce six real-time consensus-building environments with up to 20 agents holding different preferences.</li><li>Evaluate six LMs under reward-maximizing and strategic prompts.</li><li>Analyze prompt sensitivity and programmatic opponents, and explore mitigation mechanisms and self-play prompt optimization.</li></ul>
+          <p><b>Evidence signal:</b> Across 3,600 games, strategically prompted agents achieved up to 76% higher reward than reward-maximizing agents, while strategic prompting of all agents reduced global reward by up to 84%.</p>
+          <p><b>Watch item:</b> Results come from benchmark environments; robustness and mitigation effectiveness should be validated in the intended deployment setting.</p>
+          <div class="tags"><span>#AIAgents</span> <span>#MultiAgentSystems</span> <span>#Negotiation</span> <span>#AIEvaluation</span> <span>#AIAlignment</span></div>
         </section>
       </article>
     
@@ -375,37 +280,132 @@
       <article class="paper">
         <div class="meta"><span>AI scientific research</span><span>arXiv</span><strong>64</strong></div>
         <p class="date">2026-12-17</p>
-        <h2>Generative Verification of Evolving Code States for Early Feedback and RL Rewards</h2>
-        <p class="authors">Zihan Ma, Taolin Zhang, Jiahao Wang, Shudong Liu, Jiashuai Liu, Yifei Li</p>
-        <p class="abstract">Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learning with verifiable rewards improves these decisions beyond demonstrations when the policy gets reliable feedback before acting. At scale, short test prefixes leave candidates tied, deeper suites incur long latency tails, intermediate edits lack runnable entry points, and querying frontier models at every step is too costly. We turn this missing feedback into a reusable signal with CodeVerifier, a generative verifier that judges code states before final testing, outputting a rationale, repair-relevant line regions, and a verdict. Execution outcomes show whether a state succeeds, and successful repairs show where a failed state must change; a two-stage procedure projects this evidence into structured targets and optimizes verdicts and regions with separate field-wise signals. CodeVerifier beats size-matched prompting judges by 3.2 points, exceeds near-scale scalar reward models by over 12 points, and surpasses its 397B teacher at 9B. On LiveCodeBench residual errors, one 9B judgment matches eight extra tests; on the hardest TACO slice, matched-recall execution is 6.5x slower even with idealized 64-way parallelism. Used as a reward, it improves candidate selection, distinguishes successful edits, and raises final task success, filling the feedback vacuum and replacing repeated executions.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.29253v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29253v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <h2>EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis</h2>
+        <p class="authors">Yifan Zhou, Wenhao Wang, Ruiwen Hu, Yaxin Du, Yijun Lu, Lifeng Fan</p>
+        <p class="abstract">Automated data synthesis helps improve LLMs on long-horizon tool-use tasks, yet existing methods often fail to target specific weaknesses while relying on costly executable environments. To address these limitations, we propose \textsc{EvoSynth}, a self-evolving, execution-free data synthesis framework that can dynamically adjust the synthetic distribution of training data based on the current capabilities and weaknesses of the model. \textsc{EvoSynth} maintains a hierarchical capability evolution tree (HCET), by analyzing the model&#x27;s evaluation failures, refining the generalized capability nodes into more specific capability sub-nodes, and using these capability nodes to guide data synthesis, thereby specifically addressing the model&#x27;s weaknesses. Additionally, we introduce an LLM-based World Simulator to directly simulate the observations from environment when model interacting with tools. By combining the synthesized target trajectories with historical datasets, \textsc{EvoSynth} uses only supervised fine-tuning to train the Qwen3-8B model, achieving the highest performance improvements of +26.80\%, +34.31\%, +17.24\%, and +5.91\% on MCP-Universe, MCP-Atlas, Claw-Eval, and Toolathlon respectively. This model outperforms all 8B to 14B parameter-scale agent training baselines in multiple benchmark tests and achieves even better performance on some tasks than much larger foundation models.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.29131v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29131v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> CodeVerifier provides early feedback on evolving code states by generating a rationale, repair-relevant line regions, and a success verdict before final testing.</p>
-          <p><b>Engineering relevance:</b> A reusable verifier can guide candidate selection and reinforcement-learning rewards when repeated execution is slow or intermediate edits are not runnable.</p>
-          <ul><li>Learn from execution outcomes and successful repairs to identify success and repair-relevant regions.</li><li>Use two-stage training to construct structured targets and optimize verdicts and regions with separate field-wise signals.</li><li>Judge complete programs, ongoing edits, and repository patches before final testing.</li></ul>
-          <p><b>Evidence signal:</b> The abstract reports that 9B CodeVerifier beats size-matched prompting judges by 3.2 points and its 397B teacher; one judgment matches eight extra tests on LiveCodeBench residual errors.</p>
-          <p><b>Watch item:</b> Treat predicted verdicts as fallible guidance rather than a replacement for final execution-based validation.</p>
-          <div class="tags"><span>#CodeVerification</span> <span>#CodeGeneration</span> <span>#ReinforcementLearning</span> <span>#AIForSoftwareEngineering</span> <span>#GenerativeVerifiers</span></div>
+          <p><b>Key insight:</b> EvoSynth targets tool-use agents’ weaknesses by evolving a capability tree that guides execution-free synthetic training data generation.</p>
+          <p><b>Engineering relevance:</b> The framework offers a way to improve tool-use agents through targeted data synthesis and supervised fine-tuning without requiring executable environments during synthesis.</p>
+          <ul><li>Analyze evaluation failures and refine a hierarchical capability evolution tree into more specific weaknesses.</li><li>Generate targeted trajectories using capability nodes and an LLM-based World Simulator for tool observations.</li><li>Combine synthetic trajectories with historical datasets to supervised-fine-tune Qwen3-8B.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports improvements of +26.80%, +34.31%, +17.24%, and +5.91% on MCP-Universe, MCP-Atlas, Claw-Eval, and Toolathlon, respectively, and performance above all evaluated 8B–14B agent-training baselines.</p>
+          <p><b>Watch item:</b> Simulated tool observations may diverge from real environments; the abstract does not establish simulator fidelity or clarify whether reported gains are relative percentages or percentage points.</p>
+          <div class="tags"><span>#ToolUseAgents</span> <span>#SyntheticData</span> <span>#CapabilityDiagnosis</span> <span>#SupervisedFineTuning</span> <span>#EvoSynth</span></div>
         </section>
       </article>
     
 
       <article class="paper">
-        <div class="meta"><span>Scientific Discovery</span><span>arXiv</span><strong>64</strong></div>
+        <div class="meta"><span>Scientific Machine Learning</span><span>arXiv</span><strong>63</strong></div>
         <p class="date">2026-12-17</p>
-        <h2>TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery</h2>
-        <p class="authors">Jiawei Wang, Shenghao Wang, Zexin Huang, Peijie Ye, Chuanqi Wang, Qiwei Ma</p>
-        <p class="abstract">Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine them. Existing automated methods compare a specimen with known species and make a taxonomic decision from similarity, confidence, or hierarchical scores, or from a multimodal large language model&#x27;s comparison of retrieved references. However, these methods decide from evidence that is fixed in advance. They cannot reason over image, DNA, and taxonomic text evidence jointly or acquire further evidence when a known or an undescribed species closely resembles its known relatives. To address this limitation, we propose TriLoupe, a self-evolving multimodal agent for hierarchical taxonomic identification and discovery that takes image, DNA, or paired queries, reasons over image, DNA, and taxonomic text evidence jointly, and answers at the most specific rank that the evidence supports. TriLoupe consists of two components. First, progressive tri-modal evidence reasoning uses a taxonomic harness of tools and skills to retrieve reference evidence step by step and to combine whichever modalities are available, through the model&#x27;s own comparison or through tools that compute on their features. Second, taxonomic harness self-improvement records harness versions with their reasoning traces and scores in an evolution history graph. Over this graph, it iterates Taxonomic Harness Analysis, Evolution, and Evaluation to improve the tools and skills on both identification and discovery. To evaluate both tasks, we build BIOSCAN-Nova on BIOSCAN-5M, the first multimodal benchmark for hierarchical taxonomic identification and discovery. Extensive experiments on BIOSCAN-Nova show that TriLoupe achieves the highest joint identification and discovery score with both image queries and DNA queries.</p>
-        <div class="links"><a href="https://arxiv.org/abs/2612.29210v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29210v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <h2>Hierarchical Bayesian Calibration of Low-Fidelity Models with Physics-Informed Gaussian Process Priors</h2>
+        <p class="authors">Michail Spitieris, Ingelin STeinsland</p>
+        <p class="abstract">Accounting for model discrepancy in Bayesian calibration can leave the physical parameters of scientific interest weakly identified from observations of a single system. We propose a hierarchical Bayesian framework in which information is shared across a population of related systems. Each individual is described by a low-fidelity physical model and a Gaussian process (GP) discrepancy, where the physical model is either evaluated directly or encoded through physics-informed GP priors. The individuals share information through population distributions for the physical parameters and for the discrepancy covariance parameters, or, alternatively, through discrepancy covariance parameters common to all individuals. Given the population parameters, the individuals are conditionally independent and the likelihood factorizes over them. For large populations, we propose an amortized two-stage scheme, in which a normalizing flow trained on simulated data proposes individual posteriors, the proposals are corrected by importance sampling with the exact likelihood, and the corrected draws are used to approximate the population posterior. In the simulation studies, hierarchical calibration reduces the individual 95\% credible interval widths by 31--70\% on average, and the intervals still contain the true parameter values, while in the real data application the reduction is approximately 60\%. For population sizes where Hamiltonian Monte Carlo (HMC) is feasible, the amortized scheme gives posterior estimates of the physical parameters close to those of HMC, at a substantially lower computational cost.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.29251v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29251v1" target="_blank" rel="noreferrer">PDF</a></div>
         <section class="info">
           <h3>OpenAI Infographic Summary</h3>
-          <p><b>Key insight:</b> TriLoupe treats insect identification as progressive evidence gathering, combining images, DNA, and taxonomic text to answer at the most specific supported taxonomic rank.</p>
-          <p><b>Engineering relevance:</b> The system illustrates how multimodal agents can use tools and evaluation-driven refinement to handle scientific classification when initial evidence is insufficient.</p>
-          <ul><li>Retrieve and compare reference evidence step by step using available image, DNA, and text modalities.</li><li>Use model reasoning or feature-computation tools to support hierarchical identification and discovery.</li><li>Record tool-and-skill versions, reasoning traces, and scores in an evolution graph to guide iterative improvement.</li></ul>
-          <p><b>Evidence signal:</b> On BIOSCAN-Nova, built from BIOSCAN-5M, TriLoupe reports the highest joint identification and discovery score for both image and DNA queries; the abstract gives no numerical results.</p>
-          <p><b>Watch item:</b> Deployment requires checking whether iterative evidence retrieval and tool refinement generalize beyond the benchmark without excessive computational cost.</p>
-          <div class="tags"><span>#MultimodalAI</span> <span>#ScientificDiscovery</span> <span>#TaxonomicIdentification</span> <span>#Biodiversity</span> <span>#AgenticAI</span></div>
+          <p><b>Key insight:</b> Sharing information across related systems through hierarchical Bayesian calibration improves physical-parameter identification despite model discrepancy.</p>
+          <p><b>Engineering relevance:</b> Engineers can calibrate low-fidelity models across populations of related systems with tighter uncertainty estimates and lower computational cost.</p>
+          <ul><li>Combine low-fidelity physics with GP discrepancy, evaluating the physical model directly or encoding it through physics-informed GP priors.</li><li>Share population distributions for physical parameters and discrepancy covariance parameters, or use common discrepancy covariance parameters.</li><li>Scale inference using normalizing-flow proposals, exact-likelihood importance correction, and population-posterior approximation.</li></ul>
+          <p><b>Evidence signal:</b> Simulations report 31–70% average reductions in individual 95% credible-interval widths while retaining true values; real-data reductions are approximately 60%, and amortized estimates closely match feasible HMC benchmarks at substantially lower cost.</p>
+          <p><b>Watch item:</b> Benefits depend on appropriate population sharing and discrepancy modeling; importance-sampling corrections require proposals that adequately cover individual posteriors.</p>
+          <div class="tags"><span>#ScientificMachineLearning</span> <span>#BayesianCalibration</span> <span>#GaussianProcesses</span> <span>#UncertaintyQuantification</span> <span>#PhysicsInformedAI</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Modeling and Simulation</span><span>arXiv</span><strong>62</strong></div>
+        <p class="date">2026-12-17</p>
+        <h2>AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction</h2>
+        <p class="authors">Zirui Zhang, Litao Liu, Zilin Yuan, Jingjin Yu, Lijun Yu, Chengzhi Mao</p>
+        <p class="abstract">Next-token prediction gives language models a simple interface for both understanding and generation. Extending this idea to continuous signals such as images and robot actions is challenging because these signals are continuous vectors rather than discrete tokens. We introduce AutoFlow, a framework for next-vector prediction in autoregressive foundation models. Our key idea is to equip a language model with a conditional normalizing flow head that predicts the next continuous vector while leaving the autoregressive backbone unchanged. We find that this simple formulation better connects generation and understanding than diffusion-based alternatives: models trained for image generation transfer more effectively to visual understanding, while also supporting interleaved image-text reasoning and robot action prediction. AutoFlow further generates continuous outputs in a single forward evaluation and provides their likelihood directly. Our results suggest that next-vector prediction via AutoFlow is a simple and effective formulation for joint autoregressive modeling of discrete and continuous data, which provides a new path towards omnimodal generative models.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.29152v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29152v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> AutoFlow extends next-token modeling to continuous vectors by adding a conditional normalizing flow head to an unchanged autoregressive backbone.</p>
+          <p><b>Engineering relevance:</b> The framework supports joint modeling of text, images, and robot actions, generating each continuous output in one forward evaluation with direct likelihood computation.</p>
+          <ul><li>Condition a normalizing flow head on the autoregressive model&#x27;s context.</li><li>Predict the next continuous vector without changing the backbone.</li><li>Combine discrete-token and continuous-vector prediction for multimodal sequences.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports stronger transfer from image generation to visual understanding than diffusion-based alternatives, alongside interleaved image-text reasoning and robot action prediction, but gives no quantitative results.</p>
+          <p><b>Watch item:</b> Single-evaluation vector generation does not establish end-to-end speed; autoregressive sequence length and flow-head cost still matter.</p>
+          <div class="tags"><span>#AutoFlow</span> <span>#NormalizingFlows</span> <span>#AutoregressiveModels</span> <span>#MultimodalAI</span> <span>#RobotLearning</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>AI scientific research</span><span>arXiv</span><strong>61</strong></div>
+        <p class="date">2026-12-17</p>
+        <h2>Executable contracts and version selection govern capability retention in artificial intelligence agents</h2>
+        <p class="authors">Tianyi Yu, Lilin Wang</p>
+        <p class="abstract">Artificial intelligence agents handing over scientific control software across isolated sessions can archive every revision yet still lose verified physical capability. Built atop OmniForge, we formalize TENET, an executable-contract framework that binds each transferable program to a typed six-tuple record, decouples computational identity from qualification authority via orthogonal cryptographic hashes, and enforces deployment selection and rollback gating. Across 1,753 frozen programs and 1,358,528 simulated robot-arm replays, catalogue filtering alone left only 1 of 1,824 targets uninterrupted across five generations despite 246 passes at both endpoints. Uniform eight-target validation selection on frozen archives narrowed TENET&#x27;s extended-model lead over a tool graph from 33.07 to 4.69 percentage points, while per-handover continuity gating cut mid-lineage losses from 419 to 7 across 3,770 endpoint-passing tasks. Orthogonalizing operating cues reversed dispatch gains, and three additional engineering workloads verify provenance invalidation and applicability refusal while demarcating formal governance from physical modelling competence.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.29296v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29296v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Archiving every revision does not preserve verified agent capability unless executable contracts also govern version selection and continuity across handovers.</p>
+          <p><b>Engineering relevance:</b> Scientific software handovers need explicit qualification, deployment-selection, and rollback rules—not just complete revision histories.</p>
+          <ul><li>TENET binds transferable programs to typed six-tuple executable-contract records.</li><li>Separate cryptographic hashes distinguish computational identity from qualification authority.</li><li>Deployment selection and per-handover continuity gates control which versions remain eligible.</li></ul>
+          <p><b>Evidence signal:</b> Across 1,753 frozen programs and 1,358,528 simulated robot-arm replays, catalogue filtering preserved uninterrupted success for only 1 of 1,824 targets; continuity gating reduced mid-lineage losses from 419 to 7 among 3,770 endpoint-passing tasks.</p>
+          <p><b>Watch item:</b> Governance does not establish physical modelling competence: uniform validation selection narrowed TENET’s lead, and orthogonalized operating cues reversed dispatch gains.</p>
+          <div class="tags"><span>#AIAgents</span> <span>#ExecutableContracts</span> <span>#ScientificSoftware</span> <span>#CapabilityRetention</span> <span>#SoftwareVerification</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>AI scientific research</span><span>arXiv</span><strong>61</strong></div>
+        <p class="date">2026-12-17</p>
+        <h2>Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion</h2>
+        <p class="authors">Nazanin Ahmadi Daryakenari, George Em Karniadakis</p>
+        <p class="abstract">Expanding a trained network without changing its current predictions is useful when additional capacity is needed but restarting training is undesirable. In this setting, however, adding new parameters is not enough: the added directions should complement the inherited model, and they should be parameterized in coordinates that the optimizer can use effectively. Existing growth and conditioning methods typically address these two issues separately. We introduce Sketch-Schur-OST, a function-preserving network expansion method that treats representation and optimization geometry jointly. The key idea is to use a single conditional Schur metric to determine which candidate directions add information beyond the inherited tangent space, how they should be transported relative to the existing parameters, and how the resulting coordinates should be conditioned through a full SPD architectural gate. We show that the construction preserves the inherited function at insertion, separates support creation from conditioning, and yields an exact factorization of the corresponding damped calibration metric. We further develop a shared-sketch formulation and a row-space dual that make the method practical without materializing the full joint Jacobian-candidate design, while making explicit the conditions under which the sketch guarantees apply. Across controlled growth experiments, the unified construction consistently improves finite-budget optimization relative to matched ungated and sequential alternatives, with gains that persist across coordinate budgets, longer training horizons, adaptive optimization, heterogeneous candidate banks, and larger inherited models. The results also clarify the limits of the approach: aggressive undersketching can fall outside the certified regime, and stronger architectures may remain preferable when retraining from scratch is allowed.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.29153v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29153v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> Sketch-Schur-OST expands a trained network without changing its predictions at insertion, jointly selecting complementary capacity and conditioning its optimization coordinates.</p>
+          <p><b>Engineering relevance:</b> The method supports capacity upgrades without restarting training, while improving finite-budget optimization through geometry-aware parameterization.</p>
+          <ul><li>Use a conditional Schur metric to identify candidate directions beyond the inherited tangent space.</li><li>Transport new directions relative to existing parameters and condition them with a full symmetric positive-definite architectural gate.</li><li>Use shared sketches and a row-space dual to avoid materializing the full joint Jacobian-candidate design.</li></ul>
+          <p><b>Evidence signal:</b> Controlled growth experiments report consistent finite-budget gains over matched ungated and sequential alternatives across coordinate budgets, training horizons, adaptive optimization, heterogeneous candidate banks, and larger inherited models.</p>
+          <p><b>Watch item:</b> Aggressive undersketching can invalidate the stated guarantees, and stronger architectures may remain preferable when training from scratch is feasible.</p>
+          <div class="tags"><span>#NetworkExpansion</span> <span>#FunctionPreserving</span> <span>#OptimizationGeometry</span> <span>#RandomizedSketching</span> <span>#ScientificMachineLearning</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>Literature and Knowledge Mining</span><span>arXiv</span><strong>60</strong></div>
+        <p class="date">2026-12-17</p>
+        <h2>Self-Sparsifying Representations in Joint-Embedding Predictive Architectures</h2>
+        <p class="authors">Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer, Salman Khan, Fahad Khan</p>
+        <p class="abstract">Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and corrects optimization strength from code density, adapting both throughout learning without labels or reference runs. At $\sim 96\%$ sparsity, reference-free S$^2$-JEPA improves frozen encoder and sparse projector accuracy over fixed-sparse training by up to $14.4$ and $14.5$ points, and exceeds its dense counterpart on CIFAR-100 and STL-10, while retaining $97.2\%$ of its accuracy on ImageNet-100. On ImageNet-1K, it improves encoder accuracy by $10.0$ points over fixed-sparse training at the same $95\%$ sparsity, with gains consistent across ResNet and ViT backbones and four optimizers. Pretrained on CIFAR-100, S$^2$-JEPA improves mean transfer accuracy across five datasets by $8.7$ points over fixed-sparse training, matches dense transfer accuracy, and outperforms dense JEPA codes in nearest-neighbor retrieval while using $12\times$ less storage. On the full ImageNet-1K gallery, its codes enable $11.4\times$ faster exact search on CPU and $3.1\times$ faster on GPU, with a $10\times$ smaller index.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.29447v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29447v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> S²-JEPA makes extremely sparse representations more effective by adapting sparsification and optimization strength during training, addressing an optimization bottleneck rather than an inherent limit of sparse codes.</p>
+          <p><b>Engineering relevance:</b> Sparse embeddings can reduce retrieval storage and accelerate exact search while preserving competitive accuracy.</p>
+          <ul><li>Pace sparsification using loss curvature.</li><li>Adjust optimization strength using code density.</li><li>Adapt throughout training without labels or reference runs.</li></ul>
+          <p><b>Evidence signal:</b> Across image benchmarks, backbones, and four optimizers, S²-JEPA reports up to 14.4-point encoder gains over fixed-sparse training; ImageNet-1K retrieval achieves 11.4× faster CPU and 3.1× faster GPU exact search with a 10× smaller index.</p>
+          <p><b>Watch item:</b> Retrieval speedups may depend on hardware and sparse-index implementation; the abstract does not quantify adaptive-training overhead.</p>
+          <div class="tags"><span>#SelfSupervisedLearning</span> <span>#JEPA</span> <span>#SparseRepresentations</span> <span>#EfficientAI</span> <span>#ImageRetrieval</span></div>
+        </section>
+      </article>
+    
+
+      <article class="paper">
+        <div class="meta"><span>AI Scientists and Research Agents</span><span>arXiv</span><strong>60</strong></div>
+        <p class="date">2026-12-17</p>
+        <h2>ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation</h2>
+        <p class="authors">Hao Shi, Yongxin Guo, Xingyuan Bu, Shilong Li, Hao Zhou, Kai Fan</p>
+        <p class="abstract">In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos. We propose ReelBranch, a reinforcement learning framework that enables local credit assignment and policy updates before the corresponding videos are complete. At each training checkpoint, ReelBranch compares alternative arguments for the same tool using similarity-weighted estimates from a frozen bank of scored continuations. CacheTree clusters semantically similar paths to allocate a fixed branching budget. AsyncFlow overlaps policy updates with background rollouts whose scores inform subsequent comparisons. We derive conditional bounds on reward estimation error and its effect on local advantages. ReelBranch RL ranks first among nine configurations on all three metrics, improving over the base model Qwen3.8-27B by 4.64, 5.28, and 4.08 points on VBench (6D), ViMax-Bench, and VBench-Long (6D), respectively.</p>
+        <div class="links"><a href="https://arxiv.org/abs/2612.29305v1" target="_blank" rel="noreferrer">arXiv</a> <a href="https://arxiv.org/pdf/2612.29305v1" target="_blank" rel="noreferrer">PDF</a></div>
+        <section class="info">
+          <h3>OpenAI Infographic Summary</h3>
+          <p><b>Key insight:</b> ReelBranch enables local credit assignment for long-horizon video agents before videos finish by estimating rewards from previously scored continuations.</p>
+          <p><b>Engineering relevance:</b> The framework reduces reliance on rendering and scoring every alternative tool call while overlapping policy updates with background rollouts.</p>
+          <ul><li>Compare arguments for the same tool using similarity-weighted reward estimates from a frozen bank of scored continuations.</li><li>Use CacheTree to cluster semantically similar paths and allocate a fixed branching budget.</li><li>Use AsyncFlow to overlap policy updates with rollouts whose scores inform later comparisons.</li></ul>
+          <p><b>Evidence signal:</b> The abstract reports first place among nine configurations on all three metrics, with gains over Qwen3.8-27B of 4.64 points on VBench (6D), 5.28 on ViMax-Bench, and 4.08 on VBench-Long (6D).</p>
+          <p><b>Watch item:</b> Reward estimates depend on how well cached continuations represent current alternatives; the reported error bounds are conditional.</p>
+          <div class="tags"><span>#ReelBranch</span> <span>#ReinforcementLearning</span> <span>#AgenticVideoGeneration</span> <span>#CreditAssignment</span> <span>#AIResearch</span></div>
         </section>
       </article>
     </section>
