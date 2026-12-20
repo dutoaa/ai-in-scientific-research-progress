@@ -1,19 +1,19 @@
 {
-  "key_insight": "ESPA enables massive-model inference on consumer devices by distributing weights across the memory hierarchy and reducing redundant computation and data movement.",
-  "engineering_relevance": "The system offers a path to local personal assistants that combine large-model capacity with sandboxed, user-authorized access to sensitive data.",
+  "key_insight": "ESPA enables very large models to run locally by chunking input tokens and coordinating model-weight movement across the device memory hierarchy.",
+  "engineering_relevance": "The design offers a path to privacy-preserving personal assistants on memory-constrained consumer devices through coordinated inference, context reuse, and retrieval.",
   "method": [
-    "LUMI: hierarchical expert caching, token chunking, and overlapping data movement with computation enable bit-exact inference beyond native memory capacity.",
-    "Log-Structured Context: incremental cache reuse avoids redundant context processing.",
-    "FusedSearch: a single bounded retrieval operation replaces multi-round searches to reduce context overhead."
+    "LUMI hierarchically caches experts, overlaps data movement with computation, and predicts cache reuse for bit-exact inference.",
+    "Log-Structured Context incrementally reuses caches to avoid redundant context processing.",
+    "FusedSearch combines multi-round retrieval into one bounded operation, while sandboxing enforces user-authorized data access."
   ],
-  "evidence_signal": "The abstract reports running 1.6T parameters on a laptop with a 24 GB GPU and 748B on a 12 GB phone, up to 15× faster decoding than oMLX, follow-up time-to-first-token below 0.1 s versus 3 s, and 6.3× less retrieved text.",
-  "watch_item": "Practical performance may depend on storage bandwidth, cache locality, and workload; the abstract does not specify absolute decoding rates or energy costs.",
+  "evidence_signal": "The abstract reports a 1.6T-parameter model running on a laptop with a 24 GB GPU and a 748B model on a 12 GB phone, up to 15× faster decoding than oMLX, follow-up time-to-first-token below 0.1 s versus 3 s, and 6.3× less retrieved text.",
+  "watch_item": "The abstract does not specify absolute decoding speeds, storage requirements, or energy use, leaving practical responsiveness and deployment costs uncertain.",
   "hashtags": [
     "#OnDeviceAI",
-    "#PersonalAssistants",
     "#MemoryHierarchy",
     "#EfficientInference",
-    "#Privacy"
+    "#PersonalAssistants",
+    "#PrivacyEngineering"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
   "paper_date": "2026-12-17",
   "paper_category": "Literature and Knowledge Mining",
-  "generated_at": "2026-12-19T18:10:09",
+  "generated_at": "2026-12-20T18:12:07",
   "generator": "openai"
 }

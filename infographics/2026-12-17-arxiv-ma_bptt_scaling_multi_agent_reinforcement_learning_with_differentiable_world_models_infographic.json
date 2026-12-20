@@ -1,13 +1,13 @@
 {
-  "key_insight": "MA-BPTT trains cooperative multi-agent policies by differentiating team rewards through learned world-model rollouts, improving credit assignment and scaling to 2,000 humanoid agents.",
-  "engineering_relevance": "Differentiable world models can reduce reliance on costly simulation while supporting coordination in large robot teams and contact-rich tasks.",
+  "key_insight": "MA-BPTT trains multi-agent policies through differentiable imagined rollouts, enabling agent-specific credit assignment from a shared team reward.",
+  "engineering_relevance": "Composing a learned single-agent world model into a team model offers a route to faster training for large, interacting robot teams.",
   "method": [
     "Learn a differentiable world model of one agent and compose copies into a team model.",
-    "Train policies with backpropagation through time over autoregressive model rollouts.",
-    "Differentiate team returns with respect to each agent’s actions for agent-specific credit assignment."
+    "Generate autoregressive imagined rollouts instead of simulator rollouts for policy training.",
+    "Backpropagate team return through time to each agent’s actions."
   ],
-  "evidence_signal": "With less training time than MAPPO, MA-BPTT achieved 93% vs. 1% text coverage in Formation, 73% vs. 0% all-agent passage success in Counterflow, and 2.68 vs. 8.19 m conceded per Football play.",
-  "watch_item": "Errors in learned dynamics may accumulate during autoregressive rollouts; robustness beyond the evaluated simulated tasks remains unestablished by the abstract.",
+  "evidence_signal": "Against MAPPO with the same team reward and less training time, MA-BPTT achieved 93% vs. 1% text coverage with 2,000 humanoids, 73% vs. 0% success in 60-agent Counterflow, and 2.68 vs. 8.19 m conceded per play with 13 Football defenders.",
+  "watch_item": "Performance may depend on learned-model accuracy during long rollouts and contact-heavy interactions; the abstract does not establish real-world robot transfer.",
   "hashtags": [
     "#MultiAgentRL",
     "#WorldModels",
@@ -21,6 +21,6 @@
   "paper_title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
   "paper_date": "2026-12-17",
   "paper_category": "Scientific Machine Learning",
-  "generated_at": "2026-12-19T18:10:03",
+  "generated_at": "2026-12-20T18:12:01",
   "generator": "openai"
 }

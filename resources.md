@@ -1,6 +1,6 @@
 # AI Scientists and AI-for-Science Progress Public Resources
 
-Generated: 2026-12-19
+Generated: 2026-12-20
 Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 
 ## 1. Iditarod: What Makes a Good Distributed Trace Representation?
@@ -131,15 +131,7 @@ Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 - PDF: https://arxiv.org/pdf/2612.29152v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-autoflow_autoregressive_normalizing_flows_for_next_vector_prediction_infographic.json
 
-## 17. Executable contracts and version selection govern capability retention in artificial intelligence agents
-
-- Date: 2026-12-17
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.29296v1
-- PDF: https://arxiv.org/pdf/2612.29296v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-executable_contracts_and_version_selection_govern_capability_retention_in_artificial_intel_infographic.json
-
-## 18. Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion
+## 17. Growing in the Right Coordinates: Schur-Gated Function-Preserving Network Expansion
 
 - Date: 2026-12-17
 - Category: AI scientific research
@@ -147,7 +139,7 @@ Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 - PDF: https://arxiv.org/pdf/2612.29153v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-growing_in_the_right_coordinates_schur_gated_function_preserving_network_expansion_infographic.json
 
-## 19. Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
+## 18. Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
 
 - Date: 2026-12-17
 - Category: Literature and Knowledge Mining
@@ -155,10 +147,18 @@ Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 - PDF: https://arxiv.org/pdf/2612.29447v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-self_sparsifying_representations_in_joint_embedding_predictive_architectures_infographic.json
 
-## 20. ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation
+## 19. ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation
 
 - Date: 2026-12-17
 - Category: AI Scientists and Research Agents
 - arXiv: https://arxiv.org/abs/2612.29305v1
 - PDF: https://arxiv.org/pdf/2612.29305v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-reelbranch_reinforcement_learning_for_long_horizon_agentic_video_generation_infographic.json
+
+## 20. Generative Verification of Evolving Code States for Early Feedback and RL Rewards
+
+- Date: 2026-12-17
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.29253v1
+- PDF: https://arxiv.org/pdf/2612.29253v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-17-arxiv-generative_verification_of_evolving_code_states_for_early_feedback_and_rl_rewards_infographic.json

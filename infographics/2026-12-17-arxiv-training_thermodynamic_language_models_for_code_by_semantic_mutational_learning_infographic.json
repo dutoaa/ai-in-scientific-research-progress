@@ -1,13 +1,13 @@
 {
-  "key_insight": "codeTLM learns program–specification compatibility rather than token plausibility alone, improving code selection and predicting whether edits preserve correctness without execution.",
-  "engineering_relevance": "A frozen coding LLM with lightweight trainable modules could reduce candidate-testing and LLM-judge costs while improving first-call solving.",
+  "key_insight": "codeTLM pairs a frozen code LLM with trainable semantic modules to distinguish specification-satisfying programs from plausible but incorrect code.",
+  "engineering_relevance": "Execution-free scoring could improve candidate selection, prioritize useful edits, and reduce costly LLM-judge calls in coding pipelines.",
   "method": [
-    "Pair frozen Qwen2.5-Coder-7B with 40.2M trainable parameters across global, per-test, and cross-attention modules.",
-    "Train semantic compatibility using candidate programs, single-token mutations, and combinatorial variants.",
-    "Use learned scores to rank solutions, predict edit survival and broken tests, and support solution generation."
+    "Freeze Qwen2.5-Coder-7B and train 40.2M parameters across global-pair, per-test, and cross-attention decoder modules.",
+    "Use semantic mutational learning with single-token and combinatorial program variants.",
+    "Learn pairwise semantic compatibility rather than relying solely on token likelihood."
   ],
   "evidence_signal": "Across 11,065 Python problems with cluster-disjoint splits, the abstract reports 65.2% held-out pass-versus-fail accuracy versus 56.8% for frozen cosine scoring, and first-call solving rising from 20.0% to 56.2%.",
-  "watch_item": "Execution-free predictions remain imperfect; the proposed path to frontier coding performance is a scaling hypothesis, not a demonstrated result.",
+  "watch_item": "Evaluation centers on Python and same-generator candidates; broader generalization and the projected frontier-scale performance remain unproven.",
   "hashtags": [
     "#CodeLLMs",
     "#ThermodynamicLanguageModels",
@@ -21,6 +21,6 @@
   "paper_title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
   "paper_date": "2026-12-17",
   "paper_category": "Modeling and Simulation",
-  "generated_at": "2026-12-19T18:10:13",
+  "generated_at": "2026-12-20T18:12:10",
   "generator": "openai"
 }

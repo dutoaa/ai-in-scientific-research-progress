@@ -1,19 +1,19 @@
 {
-  "key_insight": "Trace structure matters: graph neural networks often need to exploit directed acyclic structure to match language encoders, while learned trace embeddings fail to improve faulty-deployment detection over time series alone.",
-  "engineering_relevance": "Iditarod helps engineers compare trace representations for retrieval and deployment monitoring rather than assuming one encoder works across tasks.",
+  "key_insight": "Trace structure matters: graph neural networks often need to exploit directed acyclic structure to match language encoders, while learned trace embeddings still fall short for faulty-deployment detection.",
+  "engineering_relevance": "Choose trace representations by operational task rather than assuming learned graph embeddings will outperform language encoders or handcrafted features.",
   "method": [
-    "Combine real-world Datadog and Uber traces in a multitask benchmark.",
-    "Evaluate representation quality with two intrinsic tasks, Trace Retrieval, and multimodal Faulty Deployment detection.",
-    "Compare 20 embedding methods using serialized text, call-path collections, or graphs."
+    "Introduce Iditarod, a four-task benchmark covering intrinsic trace properties, retrieval, and multimodal faulty-deployment detection.",
+    "Combine 3.18 million Datadog traces with a subset of the Uber trace corpus.",
+    "Evaluate 20 embedding methods representing traces as serialized text, call-path collections, or graphs."
   ],
-  "evidence_signal": "Evaluation uses a new corpus of 3.18 million Datadog traces plus an Uber subset; handcrafted trace features improve faulty-deployment detection over time series alone, unlike the evaluated learned embeddings.",
-  "watch_item": "Do not assume learned trace embeddings add monitoring value; validate against time-series-only and handcrafted-feature baselines.",
+  "evidence_signal": "Across the benchmark, no evaluated encoder's trace embeddings improved faulty-deployment detection over time series alone, but a handcrafted feature extractor did.",
+  "watch_item": "Results come from the included Datadog and Uber corpora; validate representation quality and downstream gains on your own production traces.",
   "hashtags": [
     "#DistributedTracing",
-    "#RepresentationLearning",
-    "#GraphNeuralNetworks",
+    "#GraphRepresentationLearning",
     "#Observability",
-    "#MachineLearningBenchmarks"
+    "#MachineLearning",
+    "#Benchmarking"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Iditarod: What Makes a Good Distributed Trace Representation?",
   "paper_date": "2026-12-17",
   "paper_category": "Literature and Knowledge Mining",
-  "generated_at": "2026-12-19T18:09:57",
+  "generated_at": "2026-12-20T18:11:55",
   "generator": "openai"
 }
