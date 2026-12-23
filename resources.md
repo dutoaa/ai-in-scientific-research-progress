@@ -1,164 +1,164 @@
 # AI Scientists and AI-for-Science Progress Public Resources
 
-Generated: 2026-12-22
+Generated: 2026-12-23
 Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 
-## 1. Agentic Nanoindentation
+## 1. Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning
 
-- Date: 2026-12-21
-- Category: Autonomous Labs
-- arXiv: https://arxiv.org/abs/2612.35516v1
-- PDF: https://arxiv.org/pdf/2612.35516v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-agentic_nanoindentation_infographic.json
-
-## 2. LLM Agents Can Beat Commercial EDA Tool from Scratch
-
-- Date: 2026-12-21
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.35488v1
-- PDF: https://arxiv.org/pdf/2612.35488v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-llm_agents_can_beat_commercial_eda_tool_from_scratch_infographic.json
-
-## 3. NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation
-
-- Date: 2026-12-21
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.35246v1
-- PDF: https://arxiv.org/pdf/2612.35246v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-netpilot_a_tool_augmented_llm_agent_for_gate_level_netlist_analysis_and_transformation_infographic.json
-
-## 4. Agentic AI in System Identification: An Extensive Benchmark Study
-
-- Date: 2026-12-21
+- Date: 2026-12-22
 - Category: AI Scientists and Research Agents
-- arXiv: https://arxiv.org/abs/2612.35346v1
-- PDF: https://arxiv.org/pdf/2612.35346v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-agentic_ai_in_system_identification_an_extensive_benchmark_study_infographic.json
+- arXiv: https://arxiv.org/abs/2612.37570v1
+- PDF: https://arxiv.org/pdf/2612.37570v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-focal_credit_assignment_for_ultra_long_horizon_agentic_reinforcement_learning_infographic.json
 
-## 5. Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference
+## 2. Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents
 
-- Date: 2026-12-21
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.35431v1
-- PDF: https://arxiv.org/pdf/2612.35431v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-simultaneous_estimation_and_uncertainty_quantification_for_physics_constrained_machine_lea_infographic.json
+- Date: 2026-12-22
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.37536v1
+- PDF: https://arxiv.org/pdf/2612.37536v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-learning_what_to_remember_dedicated_memory_writers_for_long_term_ai_agents_infographic.json
 
-## 6. Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering
+## 3. Error analysis of PINNs for HJB equations via forward-backward splitting
 
-- Date: 2026-12-21
-- Category: Modeling and Simulation
-- arXiv: https://arxiv.org/abs/2612.35256v1
-- PDF: https://arxiv.org/pdf/2612.35256v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-evaluating_direct_and_latent_fallback_predictors_in_budget_constrained_anticipatory_tool_b_infographic.json
-
-## 7. A unifying approach to generative denoising and classical and quantum annealing
-
-- Date: 2026-12-21
-- Category: Biomedical and Physical Sciences
-- arXiv: https://arxiv.org/abs/2612.35169v1
-- PDF: https://arxiv.org/pdf/2612.35169v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-a_unifying_approach_to_generative_denoising_and_classical_and_quantum_annealing_infographic.json
-
-## 8. SEM-FASTGym: Dataset and Reinforcement Learning Agent for Focus and Astigmatism Correction in Scanning Electron Microscopy
-
-- Date: 2026-12-21
-- Category: Autonomous Labs
-- arXiv: https://arxiv.org/abs/2612.35441v1
-- PDF: https://arxiv.org/pdf/2612.35441v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-sem_fastgym_dataset_and_reinforcement_learning_agent_for_focus_and_astigmatism_correction_infographic.json
-
-## 9. BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout
-
-- Date: 2026-12-21
+- Date: 2026-12-22
 - Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.35410v1
-- PDF: https://arxiv.org/pdf/2612.35410v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-beyonddrc_stress_testing_llm_agents_against_human_experts_in_analog_ic_layout_infographic.json
+- arXiv: https://arxiv.org/abs/2612.37292v1
+- PDF: https://arxiv.org/pdf/2612.37292v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-error_analysis_of_pinns_for_hjb_equations_via_forward_backward_splitting_infographic.json
 
-## 10. OmegaLoop: Towards Scalable Deep Looping in Language Models
+## 4. Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design
 
-- Date: 2026-12-21
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.35519v1
-- PDF: https://arxiv.org/pdf/2612.35519v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-omegaloop_towards_scalable_deep_looping_in_language_models_infographic.json
-
-## 11. Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs
-
-- Date: 2026-12-21
+- Date: 2026-12-22
 - Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.35501v1
-- PDF: https://arxiv.org/pdf/2612.35501v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-graph2rule_learning_behavioral_rules_from_transformer_computation_graphs_infographic.json
+- arXiv: https://arxiv.org/abs/2612.37335v1
+- PDF: https://arxiv.org/pdf/2612.37335v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-evolutionary_potential_aware_iterative_preference_learning_for_llm_based_automatic_heurist_infographic.json
 
-## 12. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space
+## 5. DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin
 
-- Date: 2026-12-21
-- Category: Autonomous Labs
-- arXiv: https://arxiv.org/abs/2612.35476v1
-- PDF: https://arxiv.org/pdf/2612.35476v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-when_the_model_holds_the_scalpel_breaking_and_locking_llm_alignment_in_weight_space_infographic.json
+- Date: 2026-12-22
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.37718v1
+- PDF: https://arxiv.org/pdf/2612.37718v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-dreg_distributional_registration_for_dynamic_risk_prediction_with_an_unknown_time_origin_infographic.json
 
-## 13. From AI/machine learning to governed action: a datadriven microservice-based architecture for cognitive agentic digital twins
+## 6. Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization
 
-- Date: 2026-12-21
+- Date: 2026-12-22
 - Category: AI Scientists and Research Agents
-- arXiv: https://arxiv.org/abs/2612.35342v1
-- PDF: https://arxiv.org/pdf/2612.35342v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-from_ai_machine_learning_to_governed_action_a_datadriven_microservice_based_architecture_f_infographic.json
+- arXiv: https://arxiv.org/abs/2612.37458v1
+- PDF: https://arxiv.org/pdf/2612.37458v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-lightspeed_trustworthy_feedback_for_agentic_improvement_loops_tested_on_cuda_kernel_optimi_infographic.json
 
-## 14. A Compound Framework Combining Rule-Based Scoring, Machine Learning, and Large Language Models for Privilege Document Detection in E-Discovery
+## 7. Learning Conditional and Joint Transmitter Placement from City Maps
 
-- Date: 2026-12-21
+- Date: 2026-12-22
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.37681v1
+- PDF: https://arxiv.org/pdf/2612.37681v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-learning_conditional_and_joint_transmitter_placement_from_city_maps_infographic.json
+
+## 8. How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective
+
+- Date: 2026-12-22
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.37375v1
+- PDF: https://arxiv.org/pdf/2612.37375v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-how_communication_shapes_convergence_and_generalization_in_decentralized_training_a_featur_infographic.json
+
+## 9. AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference
+
+- Date: 2026-12-22
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.37607v1
+- PDF: https://arxiv.org/pdf/2612.37607v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-attunekv_receiver_aware_kv_cache_handoff_for_efficient_multi_agent_inference_infographic.json
+
+## 10. LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models
+
+- Date: 2026-12-22
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.37295v1
+- PDF: https://arxiv.org/pdf/2612.37295v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-llms_as_trustors_trustworthiness_evaluation_and_task_delegation_in_large_language_models_infographic.json
+
+## 11. Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions
+
+- Date: 2026-12-22
+- Category: AI Scientists and Research Agents
+- arXiv: https://arxiv.org/abs/2612.37726v1
+- PDF: https://arxiv.org/pdf/2612.37726v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-is_holm_correction_the_new_delve_tracing_ai_influence_on_research_design_in_iclr_submissio_infographic.json
+
+## 12. A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis
+
+- Date: 2026-12-22
+- Category: AI Scientists and Research Agents
+- arXiv: https://arxiv.org/abs/2612.37520v1
+- PDF: https://arxiv.org/pdf/2612.37520v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-a_goal_driven_agentic_ai_framework_for_autonomous_partial_wave_analysis_infographic.json
+
+## 13. Boundary Conditions as Architectural Priors for Data-Efficient Neural Surrogate Modeling of Metasurface Near Fields
+
+- Date: 2026-12-22
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.37340v1
+- PDF: https://arxiv.org/pdf/2612.37340v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-boundary_conditions_as_architectural_priors_for_data_efficient_neural_surrogate_modeling_o_infographic.json
+
+## 14. Scaling Graph Neural Bandits to Million-Molecule Virtual Screening
+
+- Date: 2026-12-22
 - Category: Scientific Discovery
-- arXiv: https://arxiv.org/abs/2612.35158v1
-- PDF: https://arxiv.org/pdf/2612.35158v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-a_compound_framework_combining_rule_based_scoring_machine_learning_and_large_language_mode_infographic.json
+- arXiv: https://arxiv.org/abs/2612.37496v1
+- PDF: https://arxiv.org/pdf/2612.37496v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-scaling_graph_neural_bandits_to_million_molecule_virtual_screening_infographic.json
 
-## 15. Fusion.BiTab: Scalable Integration of Bi-dimensional Tables
+## 15. Duality-Based Neural Warm Starts for TV-Minimization
 
-- Date: 2026-12-21
+- Date: 2026-12-22
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.35320v1
-- PDF: https://arxiv.org/pdf/2612.35320v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-fusion_bitab_scalable_integration_of_bi_dimensional_tables_infographic.json
+- arXiv: https://arxiv.org/abs/2612.37449v1
+- PDF: https://arxiv.org/pdf/2612.37449v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-duality_based_neural_warm_starts_for_tv_minimization_infographic.json
 
-## 16. DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
+## 16. ORGANIC-BO: Learning a Non-Additive Coupling-Graph Representation of the Search Space for Chemical Reaction Planning
 
-- Date: 2026-12-21
-- Category: Modeling and Simulation
-- arXiv: https://arxiv.org/abs/2612.35449v1
-- PDF: https://arxiv.org/pdf/2612.35449v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-dexwla_scaling_embodied_foundation_models_for_agentic_dexterous_manipulation_infographic.json
-
-## 17. Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable
-
-- Date: 2026-12-21
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.35423v1
-- PDF: https://arxiv.org/pdf/2612.35423v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-optimal_llm_scheduling_what_is_impossible_vs_what_is_achievable_infographic.json
-
-## 18. $R^3$ = RSI Freedom? One Model, Three Roles, and the Ability to Improve the Improver
-
-- Date: 2026-12-21
+- Date: 2026-12-22
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.35479v1
-- PDF: https://arxiv.org/pdf/2612.35479v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-r_3_rsi_freedom_one_model_three_roles_and_the_ability_to_improve_the_improver_infographic.json
+- arXiv: https://arxiv.org/abs/2612.37281v1
+- PDF: https://arxiv.org/pdf/2612.37281v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-organic_bo_learning_a_non_additive_coupling_graph_representation_of_the_search_space_for_c_infographic.json
 
-## 19. Core Literacies in the AI Age: A Curriculum Framework for Ages 6-13
+## 17. PurpAgent: Integrating Security Reasoning into Coding Agents
 
-- Date: 2026-12-21
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.35455v1
-- PDF: https://arxiv.org/pdf/2612.35455v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-core_literacies_in_the_ai_age_a_curriculum_framework_for_ages_6_13_infographic.json
+- Date: 2026-12-22
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.37651v1
+- PDF: https://arxiv.org/pdf/2612.37651v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-purpagent_integrating_security_reasoning_into_coding_agents_infographic.json
 
-## 20. From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering
+## 18. About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents
 
-- Date: 2026-12-21
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.35255v1
-- PDF: https://arxiv.org/pdf/2612.35255v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-21-arxiv-from_imagining_questions_to_imagining_tools_building_executable_world_models_for_simulatio_infographic.json
+- Date: 2026-12-22
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.37647v1
+- PDF: https://arxiv.org/pdf/2612.37647v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-about_them_without_them_understanding_third_party_privacy_in_llm_based_conversational_agen_infographic.json
+
+## 19. Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents
+
+- Date: 2026-12-22
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.37502v1
+- PDF: https://arxiv.org/pdf/2612.37502v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-which_weights_should_change_and_by_how_much_machine_unlearning_with_language_agents_infographic.json
+
+## 20. Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment
+
+- Date: 2026-12-22
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.37493v1
+- PDF: https://arxiv.org/pdf/2612.37493v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-22-arxiv-catching_schemers_in_the_act_training_online_monitors_to_detect_covert_misalignment_infographic.json
