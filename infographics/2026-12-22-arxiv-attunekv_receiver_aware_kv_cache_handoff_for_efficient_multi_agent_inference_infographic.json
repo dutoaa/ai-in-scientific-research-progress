@@ -1,19 +1,19 @@
 {
-  "key_insight": "AttuneKV uses receiver-side signals to selectively recompute and retain transferred KV-cache entries, reducing both first-token latency and memory versus dense prefill.",
-  "engineering_relevance": "Multi-agent LLM systems sharing a model can reuse message KV caches more efficiently while accounting for receiver-context differences.",
+  "key_insight": "AttuneKV uses receiver-side signals to selectively recompute and retain transferred KV-cache entries, reducing both startup latency and memory versus dense prefill.",
+  "engineering_relevance": "Multi-agent systems sharing an LLM can reuse message caches while adapting them to the receiver’s context and memory budget.",
   "method": [
-    "Forward the first receiver-side token after the incoming message before any recomputation.",
-    "Use its layerwise attention to rank message positions for selective recomputation.",
-    "Rank entries for retention by the attention-output change caused by removal, without a persistent reference pool."
+    "Forward only the first receiver-side token after the incoming message to obtain selection signals.",
+    "Rank message positions for recomputation using layerwise attention.",
+    "Rank entries for retention by the attention-output change caused by removing each entry."
   ],
-  "evidence_signal": "At 12,288 incoming tokens, AttuneKV reports 2.92× faster TTFT and 50% less message-KV memory than dense prefill; a separate ~10K-token workload achieves 76.95% accuracy versus 77.10%.",
-  "watch_item": "Accuracy preservation varies by workload: the largest reported drop versus dense prefill is 3.56 percentage points.",
+  "evidence_signal": "At 12,288 incoming tokens, AttuneKV reports 2.92× faster TTFT and 50% less message-KV memory than dense prefill; on a roughly 10K-token workload, accuracy is 76.95% versus 77.10%.",
+  "watch_item": "Selective cache reuse is not accuracy-neutral: the largest reported drop across evaluated tasks is 3.56 percentage points versus dense prefill.",
   "hashtags": [
-    "#AttuneKV",
-    "#KVCache",
     "#MultiAgentAI",
     "#LLMInference",
-    "#EfficientAI"
+    "#KVCache",
+    "#MemoryEfficiency",
+    "#InferenceOptimization"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
   "paper_date": "2026-12-22",
   "paper_category": "Literature and Knowledge Mining",
-  "generated_at": "2026-12-23T19:51:06",
+  "generated_at": "2026-12-24T19:56:29",
   "generator": "openai"
 }

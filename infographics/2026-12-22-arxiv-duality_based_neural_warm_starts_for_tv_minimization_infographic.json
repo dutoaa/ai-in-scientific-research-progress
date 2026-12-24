@@ -1,19 +1,19 @@
 {
-  "key_insight": "Feasible neural primal-dual warm starts accelerate Armijo semi-smooth Newton TV minimization mainly by shortening globalization, but do not benefit every solver.",
-  "engineering_relevance": "Reference-free training with a primal-dual gap objective can reduce solver runtime while preserving finite-element feasibility.",
+  "key_insight": "A duality-trained graph neural network produces feasible TV-minimization warm starts that accelerate Armijo semi-smooth Newton solves mainly by shortening globalization.",
+  "engineering_relevance": "Learned initialization can reduce end-to-end solve time, but its value depends on the downstream solver.",
   "method": [
-    "Predict Crouzeix–Raviart primal variables and Raviart–Thomas dual fluxes using an edge-based graph neural network.",
-    "Apply a feasibility map preserving dual normal continuity and bounding element-wise flux averages by one.",
-    "Train on normalized primal-dual gaps, which equal the sum of discrete primal and dual energy errors."
+    "Predict primal-dual pairs in Crouzeix–Raviart/Raviart–Thomas finite element spaces with an edge-based graph neural network.",
+    "Enforce dual feasibility while preserving flux normal continuity.",
+    "Train without reference solutions by minimizing normalized primal-dual gaps, which equal summed primal and dual energy errors."
   ],
   "evidence_signal": "Including inference time, median paired Armijo-SSN speedups were 2.19–3.78× on jointly convergent instances; Chambolle–Pock median iteration counts increased at all three tested resolutions.",
-  "watch_item": "Small primal-dual gaps and initial SSN residuals do not guarantee that the first SSN update direction exists.",
+  "watch_item": "Small primal-dual gaps and SSN residuals do not guarantee that the first SSN update direction exists, as a two-triangle counterexample demonstrates.",
   "hashtags": [
-    "#TotalVariation",
+    "#ScientificMachineLearning",
     "#GraphNeuralNetworks",
-    "#WarmStarts",
+    "#TotalVariation",
     "#PrimalDualOptimization",
-    "#ScientificMachineLearning"
+    "#NeuralWarmStarts"
   ],
   "model": "gpt-6.1-sol",
   "service_tier": "ultrafast",
@@ -21,6 +21,6 @@
   "paper_title": "Duality-Based Neural Warm Starts for TV-Minimization",
   "paper_date": "2026-12-22",
   "paper_category": "Literature and Knowledge Mining",
-  "generated_at": "2026-12-23T19:51:17",
+  "generated_at": "2026-12-24T19:56:39",
   "generator": "openai"
 }

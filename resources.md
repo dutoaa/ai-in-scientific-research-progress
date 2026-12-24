@@ -1,6 +1,6 @@
 # AI Scientists and AI-for-Science Progress Public Resources
 
-Generated: 2026-12-23
+Generated: 2026-12-24
 Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 
 ## 1. Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning
