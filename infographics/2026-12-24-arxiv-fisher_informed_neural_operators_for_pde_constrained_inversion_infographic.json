@@ -1,13 +1,13 @@
 {
-  "key_insight": "Accurate forward predictions alone may yield poor inverse estimates; FINO targets derivative directions that matter for parameter recovery.",
-  "engineering_relevance": "FINO can improve neural-surrogate-based PDE inversion, with extra offline training costs amortized across repeated inversions.",
+  "key_insight": "Accurate forward predictions alone do not ensure accurate inversion; FINO supervises derivatives along informative Fisher directions to improve parameter recovery.",
+  "engineering_relevance": "FINO targets reliable gradient-based PDE inversion, with additional offline training costs amortizable across repeated inverse solves.",
   "method": [
-    "Train a neural operator with forward-model and directional-derivative supervision.",
-    "Select informative directions using leading eigenvectors of an amortized Fisher information matrix.",
-    "Use randomized SVD to compute a truncated set of supervision directions efficiently."
+    "Identify leading eigenvectors of an amortized Fisher information matrix using randomized SVD.",
+    "Train a neural operator with Jacobian supervision along directions relevant to maximum-likelihood optimization.",
+    "Use the trained surrogate for gradient-based parameter estimation."
   ],
-  "evidence_signal": "Across seven inverse problems, FINO was evaluated on Darcy flow, Navier–Stokes, Burgers, and seismic imaging; at Navier–Stokes Re=100, it reduced mean parameter RMSE by 42.8% versus L2-only FNO and outperformed all five baselines.",
-  "watch_item": "Benefits depend on inverse-problem sensitivity and retained Fisher directions, while derivative supervision and spectral estimation add offline cost.",
+  "evidence_signal": "Across seven inverse problems covering Darcy flow, Navier–Stokes, Burgers, and seismic imaging, FINO reduced mean parameter RMSE by 42.8% versus L2-only FNO on Navier–Stokes at Re=100 and outperformed all five baselines on that case.",
+  "watch_item": "Fisher-direction construction adds offline cost, while spectral truncation and inverse-problem conditioning affect recovery quality.",
   "hashtags": [
     "#ScientificMachineLearning",
     "#NeuralOperators",
@@ -21,6 +21,6 @@
   "paper_title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
   "paper_date": "2026-12-24",
   "paper_category": "Scientific Machine Learning",
-  "generated_at": "2026-12-25T19:39:17",
+  "generated_at": "2026-12-26T18:42:20",
   "generator": "openai"
 }
