@@ -1,0 +1,1080 @@
+[
+  {
+    "id": "2026-12-24-arxiv-nesterov_policy_optimization",
+    "arxiv_id": "2612.41057v1",
+    "date": "2026-12-24",
+    "title": "Nesterov Policy Optimization",
+    "authors": "Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu, Daixuan Cheng, Tengchao Lv",
+    "abstract": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-updated anchor policy. This anchor uses slow parameter averaging to damp short-term drift and lookahead to track the current policy. By regularizing updates toward this moving anchor, our ratio-free mirror-descent objective stabilizes learning from stale, mismatched rollouts. Across reasoning and multi-environment agentic RL benchmarks under FP4 asynchronous training, NPO prevents collapse, substantially improves task accuracy over strong off-policy baselines, and keeps general-text perplexity close to the base model, offering a simple, principled path to high-reward, low-forgetting LLM RL in realistic off-policy settings. Code is available at https://github.com/callsys/NPO.",
+    "category": "AI Scientists and Research Agents",
+    "source": "arXiv",
+    "published": "2026-12-24T14:32:00Z",
+    "updated": "2026-12-24T14:32:00Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41057v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41057v1"
+      }
+    ],
+    "score": 85,
+    "infographic": {
+      "key_insight": "Nesterov Policy Optimization (NPO) stabilizes off-policy LLM reinforcement learning while improving task accuracy and limiting general-capability forgetting.",
+      "engineering_relevance": "NPO targets realistic asynchronous training, where stale rollouts and training–inference mismatch can destabilize policy updates.",
+      "method": [
+        "Derive a ratio-free objective from Policy Mirror Descent.",
+        "Maintain a moving anchor policy using slow parameter averaging and Nesterov lookahead.",
+        "Regularize policy updates toward the anchor to stabilize learning from stale rollouts."
+      ],
+      "evidence_signal": "The abstract reports that, across reasoning and multi-environment agentic benchmarks under FP4 asynchronous training, NPO prevents collapse, outperforms strong off-policy baselines on task accuracy, and keeps general-text perplexity near the base model.",
+      "watch_item": "General-text perplexity is only a proxy for retained general capability; the abstract provides no numerical effect sizes or broader retention evaluations.",
+      "hashtags": [
+        "#NesterovPolicyOptimization",
+        "#ReinforcementLearning",
+        "#LLMTraining",
+        "#OffPolicyLearning",
+        "#AIEngineering"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-nesterov_policy_optimization",
+      "paper_title": "Nesterov Policy Optimization",
+      "paper_date": "2026-12-24",
+      "paper_category": "AI Scientists and Research Agents",
+      "generated_at": "2026-12-26T18:41:42",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-looped_weight_space_programming_llm_written_transformers_for_long_algorithmic_reasoning",
+    "arxiv_id": "2612.41432v1",
+    "date": "2026-12-24",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker, Fahad Khan, Salman Khan",
+    "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, where the written transformers reach 100% for only 1 to 37 US dollars in tokens each. We hope this work will encourage the use of written transformers as known solutions for testing optimization and interpretability methods. Code and weights are available at https://github.com/mbzuai-oryx/LoopedWSP.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-24T18:56:31Z",
+    "updated": "2026-12-24T18:56:31Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41432v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41432v1"
+      }
+    ],
+    "score": 81,
+    "infographic": {
+      "key_insight": "LLMs can write algorithmic steps directly into transformer weights, enabling a repeated block to execute long computations more reliably than text-based reasoning.",
+      "engineering_relevance": "Written transformers offer compact reference implementations for testing optimization and interpretability methods on algorithmic tasks.",
+      "method": [
+        "Ask an LLM to encode one algorithmic step into a transformer block’s weights.",
+        "Repeat the same block for as many steps as the input requires.",
+        "Evaluate task accuracy and generalization to larger inputs."
+      ],
+      "evidence_signal": "The abstract reports 100% Maze-Hard accuracy with 20K written weights versus 0% for gradient-trained counterparts, generalization up to 100,000 × 100,000 mazes, and 100% accuracy on eight additional benchmarks at $1–$37 in token costs each.",
+      "watch_item": "Success on structured algorithmic benchmarks does not establish general-purpose reasoning ability, and larger inputs may still require substantial execution time and memory.",
+      "hashtags": [
+        "#LoopedTransformers",
+        "#WeightSpaceProgramming",
+        "#AlgorithmicReasoning",
+        "#LLMGeneratedWeights",
+        "#MechanisticInterpretability"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-looped_weight_space_programming_llm_written_transformers_for_long_algorithmic_reasoning",
+      "paper_title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "paper_date": "2026-12-24",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2026-12-26T18:41:44",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-duetq_jointly_optimizing_codebooks_and_assignments_for_low_bit_post_training_quantization",
+    "arxiv_id": "2612.41241v1",
+    "date": "2026-12-24",
+    "title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
+    "authors": "Zhexuan Gu, Zonglin Yang, Guan Wang, Yancheng Yuan",
+    "abstract": "Post-training quantization (PTQ) substantially reduces the deployment costs of large language models (LLMs), yet preserving model quality remains challenging at extremely low bit widths. In this paper, we propose DuetQ, an efficient optimization framework that jointly optimizes the codebooks and assignments for PTQ. The key idea is to decouple continuous layer-wise reconstruction loss from discrete quantization by an equivalent reformulation. Importantly, the resulting quantization subproblems admit exact solutions for both affine quantizers and nonuniform scalar codebooks. We establish the convergence of the DuetQ method for PTQ. Moreover, we establish an asymptotic R-linear rate of the sequence generated by DuetQ, which justifies its efficiency for PTQ from the theoretical perspective. Extensive experiments across three LLMs with model parameters from 1B to 14B demonstrate that DuetQ consistently outperforms competing PTQ baselines in both perplexity and average zero-shot task accuracy. We also extend DuetQ to diffusion transformers, achieving superior fidelity to full-precision image generations under 4-bit weight quantization. We release quantized checkpoints for Mistral-7B and PixArt-$Σ$ at https://huggingface.co/Pi-y.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-24T16:45:16Z",
+    "updated": "2026-12-24T16:45:16Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41241v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41241v1"
+      }
+    ],
+    "score": 77,
+    "infographic": {
+      "key_insight": "DuetQ jointly optimizes quantization codebooks and assignments to preserve model quality at very low bit widths.",
+      "engineering_relevance": "The framework targets lower-cost deployment of LLMs and diffusion transformers while reducing quality loss from post-training quantization.",
+      "method": [
+        "Decouples continuous layer-wise reconstruction loss from discrete quantization through an equivalent reformulation.",
+        "Solves quantization subproblems exactly for affine quantizers and nonuniform scalar codebooks.",
+        "Establishes convergence and an asymptotic R-linear convergence rate."
+      ],
+      "evidence_signal": "Across three LLMs spanning 1B–14B parameters, DuetQ reports better perplexity and average zero-shot accuracy than competing PTQ baselines, plus improved fidelity to full-precision diffusion-transformer outputs with 4-bit weights.",
+      "watch_item": "The abstract does not quantify optimization overhead or hardware-level inference speedups, so deployment benefits require implementation-specific validation.",
+      "hashtags": [
+        "#DuetQ",
+        "#PostTrainingQuantization",
+        "#LowBitQuantization",
+        "#EfficientAI",
+        "#ModelCompression"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-duetq_jointly_optimizing_codebooks_and_assignments_for_low_bit_post_training_quantization",
+      "paper_title": "DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization",
+      "paper_date": "2026-12-24",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2026-12-26T18:41:46",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-leveraging_generative_uncertainty_modeling_for_distributionally_robust_offline_reinforceme",
+    "arxiv_id": "2612.41298v1",
+    "date": "2026-12-24",
+    "title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+    "authors": "Jiaqi Wen, Xi Chen, Laixi Shi, Jianyi Yang",
+    "abstract": "Distributionally robust offline RL addresses the challenge of distribution shift of deployment environment by optimizing policies against an uncertainty set of environment dynamics. The uncertainty-set design is critical: it should capture diverse distribution shifts for robustness while excluding unrealistic shifts that lead to overly pessimistic policies. Existing methods often assume rectangular uncertainty, which can combine locally worst-case transitions that cannot coexist in a single environment. Many also rely on standard distribution discrepancy measures:Φ-divergences ignore support-space geometry, while Wasserstein sets can be computationally challenging in high-dimensional continuous settings. To capture non-rectangular, diverse yet plausible shifts, we construct a generative uncertainty set using flow models which can generate diverse and plausible trajectories. The proposed set captures temporally coupled dynamics shifts through shared model parameters while maintaining consistency with offline data via a tractable flow-matching constraint that implies a Wasserstein bound. Building on this uncertainty model, we develop Generative Uncertainty-Augmented Robust Offline RL (GURO-RL), which addresses value evaluation and adversarial optimization under flow-based uncertainty and finite offline data. Experiments across multiple applications demonstrate that GURO-RL improves policy robustness under diverse distribution shifts.",
+    "category": "Modeling and Simulation",
+    "source": "arXiv",
+    "published": "2026-12-24T17:31:40Z",
+    "updated": "2026-12-24T17:31:40Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41298v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41298v1"
+      }
+    ],
+    "score": 73,
+    "infographic": {
+      "key_insight": "GURO-RL uses flow-based generative uncertainty to train offline policies against diverse, plausible, temporally coupled dynamics shifts rather than incompatible local worst cases.",
+      "engineering_relevance": "The approach targets more robust deployment when environment dynamics differ from those represented in offline training data.",
+      "method": [
+        "Construct a non-rectangular uncertainty set with flow models that generate diverse, plausible trajectories.",
+        "Use shared model parameters to couple dynamics shifts over time and a tractable flow-matching constraint to enforce data consistency with an implied Wasserstein bound.",
+        "Combine value evaluation and adversarial optimization under flow-based uncertainty and finite offline data."
+      ],
+      "evidence_signal": "The abstract reports improved policy robustness under diverse distribution shifts across multiple applications, but provides no benchmarks or quantitative results.",
+      "watch_item": "Robustness depends on whether the learned uncertainty set captures deployment shifts without admitting unrealistic dynamics.",
+      "hashtags": [
+        "#OfflineRL",
+        "#RobustRL",
+        "#GenerativeModeling",
+        "#DistributionShift",
+        "#FlowMatching"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-leveraging_generative_uncertainty_modeling_for_distributionally_robust_offline_reinforceme",
+      "paper_title": "Leveraging Generative Uncertainty Modeling for Distributionally Robust Offline Reinforcement Learning",
+      "paper_date": "2026-12-24",
+      "paper_category": "Modeling and Simulation",
+      "generated_at": "2026-12-26T18:41:49",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-beyond_target_score_optimization_safety_gated_recursive_self_improvement_of_clinical_ai_ag",
+    "arxiv_id": "2612.41292v1",
+    "date": "2026-12-24",
+    "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+    "authors": "Suyang Xi, Songtao Hu, Shansong Wang, Mojtaba Safari, Mingzhe Hu, Qiyi Xie",
+    "abstract": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Across 2,400 patients with acute abdominal conditions, ClinEvolve reduced treatment-guideline errors from 32.6% to 23.3%, with the proportion of patients given newly incorrect decisions (10.1%) close to the rerun variability of an unchanged agent (9.7%). Removing the safety gates and version archive yielded larger target gains but nearly doubled this proportion. After every evolved task program was deleted, the self-modified repairer still reduced treatment-guideline errors in a fresh agent by 10.5 percentage points, compared with 7.3 for the original repairer, and retained its advantage on a different model backbone. A repairer that improved itself using feedback from 64 patients also outperformed the original on diseases withheld from evolution. Lineage-guided search, which selects versions by their descendants' gains rather than their own scores, outperformed greedy search, and both repairers improved task success in an independent electronic health record environment. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone.",
+    "category": "AI scientific research",
+    "source": "arXiv",
+    "published": "2026-12-24T17:27:04Z",
+    "updated": "2026-12-24T17:27:04Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41292v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41292v1"
+      }
+    ],
+    "score": 73,
+    "infographic": {
+      "key_insight": "Clinical AI self-improvement should be judged by newly introduced errors and transferable gains in the repair process—not target-score gains alone.",
+      "engineering_relevance": "Sandboxed editing, held-out safety gates, and version archives offer a framework for controlling regressions in self-modifying clinical AI.",
+      "method": [
+        "A meta-agent repairs executable clinical decision programs and rewrites its own repair program.",
+        "Each change must pass prespecified safety gates on held-out patients.",
+        "Lineage-guided search selects versions by their descendants’ gains rather than their own scores."
+      ],
+      "evidence_signal": "Across 2,400 acute-abdominal-condition patients, treatment-guideline errors fell from 32.6% to 23.3%; after evolved task programs were deleted, the self-modified repairer reduced fresh-agent errors by 10.5 percentage points versus 7.3 for the original repairer.",
+      "watch_item": "Newly incorrect decisions still affected 10.1% of patients, close to unchanged-agent rerun variability of 9.7%; these evaluations do not establish clinical deployment safety.",
+      "hashtags": [
+        "#ClinicalAI",
+        "#RecursiveSelfImprovement",
+        "#AISafety",
+        "#AgentEvaluation",
+        "#SafetyGatedLearning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-beyond_target_score_optimization_safety_gated_recursive_self_improvement_of_clinical_ai_ag",
+      "paper_title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+      "paper_date": "2026-12-24",
+      "paper_category": "AI scientific research",
+      "generated_at": "2026-12-26T18:41:51",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-rua_r1_scaling_reinforcement_learning_across_heterogeneous_simulators_for_robot_use_agents",
+    "arxiv_id": "2612.41437v1",
+    "date": "2026-12-24",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, Changwei Peng, Hao Lin",
+    "abstract": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 percentage points over Qwen3.8-27B), achieving 89.0% on LIBERO and 88.3% on zero-shot LIBERO-PRO while preserving general multimodal, math, and coding capabilities. RUA-R1 transfers zero-shot to four single- and dual-arm physical robot platforms, matching GPT-6 Astra in paired trials with up to a 3.1x end-to-end speedup.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-24T18:58:11Z",
+    "updated": "2026-12-24T18:58:11Z",
+    "primary_category": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41437v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41437v1"
+      }
+    ],
+    "score": 72,
+    "infographic": {
+      "key_insight": "RUA-R1 reports that broader simulator diversity combined with frontier sampling sustains robot-policy generalization as training experience grows.",
+      "engineering_relevance": "Cross-simulator RL offers a path toward reusable manipulation agents, but requires shared action interfaces and infrastructure that handles heterogeneous rollout speeds.",
+      "method": [
+        "Train Qwen3.8-27B using online RL alone across 13,890 scenarios, seven simulators, five physics engines, and ten robot embodiments.",
+        "Use RUA-Harness for 3D geometric perception, action chunking, and a shared coordinate frame.",
+        "Combine asynchronous rollout infrastructure with DAGPO optimization and a progressive frontier curriculum."
+      ],
+      "evidence_signal": "The abstract reports 80.0% average success across four benchmarks, a 60.1-percentage-point gain over the base model, plus zero-shot transfer to four physical robot platforms.",
+      "watch_item": "Deployment confidence requires fuller details on physical-trial counts, uncertainty, and training compute, which the abstract does not provide.",
+      "hashtags": [
+        "#RobotLearning",
+        "#ReinforcementLearning",
+        "#SimToReal",
+        "#VisionLanguageModels",
+        "#Robotics"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-rua_r1_scaling_reinforcement_learning_across_heterogeneous_simulators_for_robot_use_agents",
+      "paper_title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "paper_date": "2026-12-24",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2026-12-26T18:41:52",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-mo_gepa_pareto_aware_multi_objective_search_in_reflective_text_evolution",
+    "arxiv_id": "2612.41428v1",
+    "date": "2026-12-24",
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "authors": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi",
+    "abstract": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures and propose prompt mutations. However, practical optimization often involves competing objectives, such as maximizing task accuracy while minimizing inference cost. We propose Multi-Objective GEPA (MO-GEPA), which extends GEPA's Pareto-based optimization with Pareto-aware candidate selection and a diversity-aware archive to discover and retain distinct accuracy--cost trade-offs. Unlike cost-aware methods such as MO-CAPO, which rely on template-based crossover and rephrasing, MO-GEPA generates mutations through reflection on execution feedback. Evaluations across three tasks and two open-weight models show that all three MO-GEPA variants achieve better noisy R2 (nR2) and optimistic and pessimistic hypervolume than MO-CAPO and NSGA-II-PO in five of six model--dataset settings. The diversity-aware archive retains 36% fewer prompts than the full candidate-pool front while preserving 99.2% of its training-set hypervolume on average. Its selected prompts also remain non-dominated on test data in 12 of 18 runs, compared with 7 for the Pareto-based variant. Furthermore, selecting the highest-accuracy prompt from each front achieves accuracy within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost. These results highlight the potential of reflective prompt evolution for multi-objective optimization and demonstrate the value of diversity preservation in producing compact, practical accuracy--cost trade-offs.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-24T18:55:17Z",
+    "updated": "2026-12-24T18:55:17Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41428v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41428v1"
+      }
+    ],
+    "score": 72,
+    "infographic": {
+      "key_insight": "MO-GEPA uses reflective prompt evolution to discover accuracy–cost trade-offs, with a diversity-aware archive retaining fewer prompts while preserving nearly all training-set hypervolume.",
+      "engineering_relevance": "Engineers can select prompts that balance task accuracy and inference cost rather than optimizing accuracy alone.",
+      "method": [
+        "Generate prompt mutations through natural-language reflection on execution feedback.",
+        "Use Pareto-aware candidate selection to explore competing accuracy and cost objectives.",
+        "Maintain a diversity-aware archive of distinct trade-offs."
+      ],
+      "evidence_signal": "Across three tasks and two open-weight models, all three MO-GEPA variants outperformed MO-CAPO and NSGA-II-PO on the reported trade-off metrics in five of six settings; the diversity-aware archive retained 36% fewer prompts while preserving 99.2% of training-set hypervolume on average.",
+      "watch_item": "Generalization is not guaranteed: archive-selected prompts remained non-dominated on test data in 12 of 18 runs.",
+      "hashtags": [
+        "#PromptOptimization",
+        "#MultiObjectiveOptimization",
+        "#ParetoOptimization",
+        "#LLMEfficiency",
+        "#ReflectiveAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-mo_gepa_pareto_aware_multi_objective_search_in_reflective_text_evolution",
+      "paper_title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "paper_date": "2026-12-24",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2026-12-26T18:41:54",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-memory_in_the_last_place_stored_records_for_coding_agents_with_a_bounded_net_loss",
+    "arxiv_id": "2612.41406v1",
+    "date": "2026-12-24",
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "authors": "Mehmet Iscan",
+    "abstract": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation or with high probability, not in every run. In this study, a last-place memory rule with a prepaid loss account is developed. The LLM first works without memory. Only when all its attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share an account, whose budget covers the cost and worst-case harm of each until a person or hidden tests assess it. The rule was evaluated offline on outputs of Qwen3.5-4B and Qwen2.5-1.5B for 274 faulty MBPP+ and 108 HumanEvalFix functions. To test the gain on MBPP+, the larger LLM was given constructed records with the repair. Over another retry, the last attempt gained a net 0.461 solved functions per failed one (95% CI 0.346 to 0.576). Records only describing the fault gave the smaller LLM no such significant gain. To test the harm, it was given incorrect patches that tests mostly rejected. Any loss against stopping was below 0.05, but against another retry it was 0.082. In 400 streams replayed from 16 HumanEvalFix functions with incorrect patches that pass tests, a budget of 5 held the maximum net loss of the larger LLM to 4.0 functions, against 30.8 without one. Three properties are proved for any record, if assessments are correct, cost and harm are bounded, and no issue affects another. A solution that passed the tests is never replaced. While the budget lasts, even an oracle selector of the same retry or last attempt gains at most the cost of one per failed issue over making both, apart from test errors. In every run, the net loss of last attempts stays within the budget. Memory can add solutions within a preset loss limit, without learning which records to trust.",
+    "category": "AI scientific research",
+    "source": "arXiv",
+    "published": "2026-12-24T18:43:14Z",
+    "updated": "2026-12-24T18:43:14Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41406v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41406v1"
+      }
+    ],
+    "score": 70,
+    "infographic": {
+      "key_insight": "Using memory only after memory-free attempts fail, with a prepaid loss budget, can add solutions while bounding net loss in every run under stated assumptions.",
+      "engineering_relevance": "Coding-agent pipelines can protect test-passing solutions and cap cumulative memory-related downside without learning which records to trust.",
+      "method": [
+        "Run memory-free attempts first; never replace a solution that passes tests.",
+        "After all attempts fail, try one stored record in a clean context and retain the result only if it passes.",
+        "Reserve budget for each memory attempt’s cost and worst-case harm until human or hidden-test assessment."
+      ],
+      "evidence_signal": "Offline evaluation covered 274 faulty MBPP+ and 108 HumanEvalFix functions: repair-containing records added 0.461 net solves per failed MBPP+ function over another retry, while 400 harmful-record replays capped maximum net loss at 4.0 functions with budget 5 versus 30.8 without a budget.",
+      "watch_item": "The per-run bound requires correct assessments, bounded costs and harm, and no cross-issue effects; passing visible tests alone does not establish correctness.",
+      "hashtags": [
+        "#CodingAgents",
+        "#LLMMemory",
+        "#BoundedLoss",
+        "#SoftwareRepair",
+        "#ReliableAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-memory_in_the_last_place_stored_records_for_coding_agents_with_a_bounded_net_loss",
+      "paper_title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "paper_date": "2026-12-24",
+      "paper_category": "AI scientific research",
+      "generated_at": "2026-12-26T18:41:57",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-when_can_a_disconnected_agent_act_budgeted_policy_leases_and_safe_abstention_under_stale_s",
+    "arxiv_id": "2612.41317v1",
+    "date": "2026-12-24",
+    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+    "authors": "Muralidhar Kurni, Ramesh Krishnamaneni",
+    "abstract": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation. For independent policy modules with tree-shaped task interactions, adaptive channel-factored inference (ACFI) computes exact messages while retaining feasible signature correlations. We establish exactness, structural complexity and certificate language boundaries. In nine synthetic configurations (108 timed runs), four exact solvers agree on root exact budget tables within each configuration. In one dense binary case semantic ACFI takes 50.25 ms versus 477.39 ms for explicit direct interface quotient (9.50-fold), but a matched factored kernel takes 30.84 ms. In a separate scripted-tool-proposal simulation (720 proposals across three episodes), budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations under enforced commitments. Stale-cache authorization returns 136 false allows under paired attempted updates; blanket fail-closed admits none. The deny weighted episode yields no certified allows, exposing the difference between certification and continuation. Leases block 13 of 78 attempted policy updates. These results characterize a conditional authorization gate, not endto-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated",
+    "category": "Scientific Machine Learning",
+    "source": "arXiv",
+    "published": "2026-12-24T17:45:44Z",
+    "updated": "2026-12-24T17:45:44Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41317v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41317v1"
+      }
+    ],
+    "score": 67,
+    "infographic": {
+      "key_insight": "Authority-enforced, time-bounded policy leases let disconnected agents certify ALLOW or DENY decisions despite stale state, but maximizing certification does not necessarily enable more actions.",
+      "engineering_relevance": "Policy leases offer a conditional authorization gate for offline agents, trading policy-update flexibility for sound decisions under enforced commitments.",
+      "method": [
+        "Commit to policy predicates for bounded periods rather than cache authorization verdicts.",
+        "Select leases under a budget to maximize weighted certifiable decisions while preserving a flexibility floor.",
+        "Use adaptive channel-factored inference for exact computation with independent policy modules and tree-shaped task interactions."
+      ],
+      "evidence_signal": "Across 108 synthetic timed runs, four exact solvers agreed; in a separate 720-proposal simulation, leases certified 92 ALLOW and 183 DENY decisions with zero false authorizations, versus 136 false allows from stale caching.",
+      "watch_item": "Soundness depends on enforced commitments, which blocked 13 of 78 attempted policy updates; evaluation included no LLM, production agent, or real tool execution.",
+      "hashtags": [
+        "#AIAgents",
+        "#PolicyLeases",
+        "#Authorization",
+        "#ExactInference",
+        "#SafeAbstention"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-when_can_a_disconnected_agent_act_budgeted_policy_leases_and_safe_abstention_under_stale_s",
+      "paper_title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+      "paper_date": "2026-12-24",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2026-12-26T18:41:59",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-audit_starvation_when_budget_constrained_oversight_of_llm_agents_neglects_violation_types",
+    "arxiv_id": "2612.41276v1",
+    "date": "2026-12-24",
+    "title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+    "authors": "Aymen Fakhreddine",
+    "abstract": "We investigate how budget-constrained oversight of agents built on large language models (LLMs) distributes human audits across kinds of instruction violations. Such oversight rests on imperfect monitors and a small audit budget, usually spent on the actions the monitors score as most suspicious. Ranking by the true likelihood ratio of the monitor scores maximizes overall violation recall at a fixed budget under the assumed deployment distribution, but overall recall averages over violation types. Using three agentic environments, two worker models, and 10,800 labeled decisions, we observe: two cheap monitors (semantic entropy and an LLM judge) have complementary blind spots; auditing by a fitted approximation of the likelihood-ratio ranking catches the type the judge misses less often than random auditing would, at every budget we test; and aggregate metrics do not reveal this. A judge ablation shows that one blind spot comes largely from missing information: revealed the principal's true requirement, the judge ranks those violations about as well as the others. Repairing it, however, can move the starvation to the type the remaining monitor misses, and for a worker whose violations are dominated by one type, score-ranked auditing misses whole types even with the informed monitor (an observational finding). We evaluate remedies as a multi-objective problem, trading overall recall against worst-type recall. In pooled evaluation with full calibration labels, a robust linear program over monitor-score strata recovers the starved type in all environments, but its advantage over the best mixture of ranking and random audits is significant only in configurations with severe starvation; selection rules do not improve on a fixed policy. Analyses of the expanded errands dataset followed a plan frozen before three new seeds were collected, including a prospective evaluation on those seeds.",
+    "category": "AI Scientists and Research Agents",
+    "source": "arXiv",
+    "published": "2026-12-24T17:13:00Z",
+    "updated": "2026-12-24T17:13:00Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41276v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41276v1"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "Aggregate recall can conceal audit starvation: score-ranked oversight catches some violation types less often than random auditing.",
+      "engineering_relevance": "Design audit allocation around both overall and worst-type recall, rather than relying on suspiciousness rankings alone.",
+      "method": [
+        "Combine semantic-entropy and LLM-judge monitors with fitted likelihood-ratio ranking.",
+        "Reveal the principal’s true requirement to the judge to test information-driven blind spots.",
+        "Compare robust linear-program allocation across score strata against mixtures of ranked and random audits."
+      ],
+      "evidence_signal": "Across three environments, two worker models, and 10,800 labeled decisions, fitted ranking caught the judge-missed violation type less often than random auditing at every tested budget.",
+      "watch_item": "The robust allocation evaluation used full calibration labels, and its advantage over the best ranked/random mixture was significant only under severe starvation.",
+      "hashtags": [
+        "#AIAgents",
+        "#AISafety",
+        "#HumanOversight",
+        "#AuditAllocation",
+        "#RobustOptimization"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-audit_starvation_when_budget_constrained_oversight_of_llm_agents_neglects_violation_types",
+      "paper_title": "Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It",
+      "paper_date": "2026-12-24",
+      "paper_category": "AI Scientists and Research Agents",
+      "generated_at": "2026-12-26T18:42:02",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-dual_contrastive_sparse_autoencoders_reveal_features_of_musical_interpretation",
+    "arxiv_id": "2612.41246v1",
+    "date": "2026-12-24",
+    "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+    "authors": "Jan Chen, Manuel Cherep, Pattie Maes, Nikhil Singh",
+    "abstract": "For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted. Computational evidence has been hard to assemble: audio embedding models conflate work identity with performance style, and existing interpretability tools for music generators recover flat dictionaries that mix the two. We address this gap with the dual-contrastive sparse autoencoder (DC-SAE), a two-branch sparse autoencoder that uses coarse work-level metadata to factor a frozen music transformer's residual stream into work-identity and performance-variation subspaces. Across jazz-standard, classical-work, and pop-cover corpora of Western art and popular music, and two generative music transformers (MusicGen and Magenta RealTime 2), the resulting decomposition is supported by probes and a feature gallery that surfaces musically interpretable concepts. Without performer supervision, the variation branch predicts performer labels, which on these corpora entangle musicianship with instrumentation, venue, and production. Steering generation along single variation-branch features shifts outputs toward the features' descriptions, which listeners rate as a better fit than alternatives. Together, these results indicate that generative music transformers contain a model-internal representation of musical interpretation that can be recovered, interpreted, and steered.",
+    "category": "AI scientific research",
+    "source": "arXiv",
+    "published": "2026-12-24T16:51:11Z",
+    "updated": "2026-12-24T16:51:11Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41246v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41246v1"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "Dual-contrastive sparse autoencoders recover separate work-identity and performance-variation features from music transformers, enabling interpretable control of generated performances.",
+      "engineering_relevance": "The approach offers a route to inspect and steer musical interpretation in pretrained generators using work-level metadata without performer supervision.",
+      "method": [
+        "Analyze the residual stream of a frozen music transformer.",
+        "Train a two-branch sparse autoencoder with dual-contrastive objectives and coarse work-level metadata.",
+        "Probe recovered features and steer generation along individual variation-branch features."
+      ],
+      "evidence_signal": "Across jazz-standard, classical-work, and pop-cover corpora and MusicGen and Magenta RealTime 2, probes and feature galleries support the decomposition, while listeners rate steered outputs as better matches to feature descriptions than alternatives.",
+      "watch_item": "Performer labels entangle musicianship with instrumentation, venue, and production, so performer prediction alone does not establish isolation of interpretive style.",
+      "hashtags": [
+        "#MusicAI",
+        "#SparseAutoencoders",
+        "#MechanisticInterpretability",
+        "#GenerativeAudio",
+        "#RepresentationLearning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-dual_contrastive_sparse_autoencoders_reveal_features_of_musical_interpretation",
+      "paper_title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+      "paper_date": "2026-12-24",
+      "paper_category": "AI scientific research",
+      "generated_at": "2026-12-26T18:42:04",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-turning_sampling_uncertainty_into_risk_guarantees_for_mllm_based_video_temporal_grounding",
+    "arxiv_id": "2612.41065v1",
+    "date": "2026-12-24",
+    "title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+    "authors": "Ao Li, Yongxin Ge, Huijun Liu, Shuanghong Huang, Heng Zhao, Joey Tianyi Zhou",
+    "abstract": "Multimodal large language models are now the prevailing approach to video temporal grounding, verbalizing the timestamps of a queried moment in a textual response. Such a response is equally fluent whether its timestamps are accurate or erroneous, providing no calibrated indication of how reliable the estimate is. In this paper, we formalize reliable temporal grounding as a risk control problem and turn the point estimate into an interval with a bound on the risk of missing the event. Making such intervals adapt to per-query difficulty requires estimating how far each boundary may deviate outward, typically by training an auxiliary regressor. We show that generative grounders already carry this signal. Sampling the same query multiple times produces a distribution over timestamps whose per-boundary spread estimates the required outward expansion. Building on this observation, we propose Conformal Temporal Grounding (ConfTG), a training-free framework with distribution-free, finite-sample risk guarantees. Specifically, ConfTG calibrates the expansion on calibration data via conformal risk control so that the expected recall exceeds a prescribed level. The validity of this guarantee rests entirely on the calibration step, and a poor spread estimate may widen the intervals but cannot compromise the bound. Experiments confirm that the realized risk matches every prescribed level within split-to-split variation and that the resulting intervals remain practically informative at modest overhead.",
+    "category": "AI scientific research",
+    "source": "arXiv",
+    "published": "2026-12-24T14:42:37Z",
+    "updated": "2026-12-24T14:42:37Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41065v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41065v1"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "Repeated timestamp samples from a video-grounding model enable training-free intervals with calibrated bounds on expected event-miss risk.",
+      "engineering_relevance": "ConfTG adds statistically controlled temporal uncertainty to existing generative video grounders without training an auxiliary predictor.",
+      "method": [
+        "Sample multiple timestamp predictions for the same video query.",
+        "Use per-boundary spread to adapt outward interval expansion to query difficulty.",
+        "Calibrate expansion using conformal risk control to guarantee a prescribed expected recall level."
+      ],
+      "evidence_signal": "The abstract reports that realized risk tracks every prescribed level within split-to-split variation, while intervals remain practically informative at modest overhead.",
+      "watch_item": "The guarantee depends on valid calibration conditions and concerns expected recall, not every individual query; poor spread estimates can widen intervals.",
+      "hashtags": [
+        "#VideoTemporalGrounding",
+        "#MultimodalLLMs",
+        "#ConformalRiskControl",
+        "#UncertaintyQuantification",
+        "#TrustworthyAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-turning_sampling_uncertainty_into_risk_guarantees_for_mllm_based_video_temporal_grounding",
+      "paper_title": "Turning Sampling Uncertainty into Risk Guarantees for MLLM-Based Video Temporal Grounding",
+      "paper_date": "2026-12-24",
+      "paper_category": "AI scientific research",
+      "generated_at": "2026-12-26T18:42:06",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-explaining_large_entities_in_entity_matching",
+    "arxiv_id": "2612.41038v1",
+    "date": "2026-12-24",
+    "title": "Explaining Large Entities in Entity Matching",
+    "authors": "Muhammed Abdul Majeed Ameen, Balaji Ganesan, Abhishek Seth, Devbrat Sharma, Avirup Saha, Somashekar Naganna",
+    "abstract": "Entity matching decides which records describe the same real-world entity. Matchers link records transitively, so one wrong link can merge two organisations into one large entity that a data steward must explain. We cast this as a counterfactual question, namely which small set of shared values would have to be absent for the entity to fall apart into consistent parts, and we check each explanation by hiding those values from the matcher. Our explainer, LEX-CF, reports the values on the weakest cut of the matcher's links, weighed by counting the fields two records agree on, by querying the matcher or by a graph neural network. On seeded copy errors, chained over-merges and the matcher's own over-merges, with a rule matcher and a learned matcher on synthetic and public data, counting is the most robust choice, querying costs far more without gains, and the graph neural network is the most accurate on synthetic data but transfers poorly. A strong LLM groups records better than either explainer but cites only part of the evidence, and our check makes the values it cites reproduce its split, at some cost in accuracy. The matcher's own over-merges, which mostly hide a single record, remain hard for every method we test.",
+    "category": "AI scientific research",
+    "source": "arXiv",
+    "published": "2026-12-24T14:17:34Z",
+    "updated": "2026-12-24T14:17:34Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41038v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41038v1"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "LEX-CF explains large entity matches by identifying shared values whose removal could split the entity, then checking that counterfactual with the matcher.",
+      "engineering_relevance": "Data stewards can use validated, value-level explanations to investigate accidental merges in record-linkage pipelines.",
+      "method": [
+        "Represent matched records and their links as a graph.",
+        "Find a weakest cut using link weights from field-agreement counts, matcher queries, or a graph neural network.",
+        "Report shared values across the cut and hide them from the matcher to test the proposed split."
+      ],
+      "evidence_signal": "Across synthetic and public data with rule-based and learned matchers, counting was most robust, matcher queries cost more without gains, and GNN accuracy transferred poorly beyond synthetic data.",
+      "watch_item": "The matchers' own over-merges remained difficult for every tested method, limiting confidence on naturally occurring errors.",
+      "hashtags": [
+        "#EntityMatching",
+        "#ExplainableAI",
+        "#CounterfactualExplanations",
+        "#DataQuality",
+        "#GraphMethods"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-explaining_large_entities_in_entity_matching",
+      "paper_title": "Explaining Large Entities in Entity Matching",
+      "paper_date": "2026-12-24",
+      "paper_category": "AI scientific research",
+      "generated_at": "2026-12-26T18:42:11",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-ramulus_a_multi_agent_system_for_sustained_research_from_first_idea_to_closure",
+    "arxiv_id": "2612.41435v1",
+    "date": "2026-12-24",
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "authors": "Guanlin Mo, Kangke Cheng, Hu Ding",
+    "abstract": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades. The best known bounds were 1.5932 from below and 1.5949 from above. Ramulus proved in two different ways that the value is exactly 1.5934986... The first proof took two campaigns: one found a candidate for the exact value, together with constructions that approach it from below, and the next started from its claims and proved the value. The second proof works directly on the triangulations, without the chains of disks through which the best bounds had been proved since 2011. We have checked both proofs, and their numerical steps are verified with interval arithmetic. Ramulus also starts lines of research. From one paragraph that describes a topic, it poses research questions and assesses the impact, novelty and feasibility of each question after a first attempt to answer it. A campaign on one of these questions produced a complete study that certifies, query by query, what a dense retrieval index cannot retrieve. Together, these results span every stage of a line of research, from the first idea to closure.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-24T18:57:07Z",
+    "updated": "2026-12-24T18:57:07Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41435v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41435v1"
+      }
+    ],
+    "score": 64,
+    "infographic": {
+      "key_insight": "Ramulus sustains research across agents and campaigns by storing progress in a program-maintained tree of claims.",
+      "engineering_relevance": "Persistent, structured research state offers a way to coordinate long-running AI investigations beyond individual session limits.",
+      "method": [
+        "Organize research into a tree of claims that persists across agents and campaigns.",
+        "Generate questions from a topic description and assess impact, novelty, and feasibility after initial investigation.",
+        "Build on accumulated claims to develop proofs and complete studies."
+      ],
+      "evidence_signal": "The authors report two checked proofs establishing the planar Delaunay worst-case stretch factor as exactly 1.5934986..., with numerical steps verified using interval arithmetic, plus a study of query-level dense-retrieval limitations.",
+      "watch_item": "The abstract highlights successful cases but does not quantify reliability, computational cost, or performance against baseline research workflows.",
+      "hashtags": [
+        "#MultiAgentSystems",
+        "#AIScientificDiscovery",
+        "#PersistentMemory",
+        "#ComputationalGeometry",
+        "#ResearchAutomation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-ramulus_a_multi_agent_system_for_sustained_research_from_first_idea_to_closure",
+      "paper_title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "paper_date": "2026-12-24",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2026-12-26T18:42:13",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-cross_conformal_gaussian_process_regression_with_locally_adaptive_prediction_intervals_for",
+    "arxiv_id": "2612.41079v1",
+    "date": "2026-12-24",
+    "title": "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design",
+    "authors": "Dimitrios Loukrezis",
+    "abstract": "Surrogate models replace expensive simulations in electric motor design, making their predictive uncertainty a reliability concern. This work combines Gaussian process (GP) regression with cross-conformal prediction based on the CV+ method, including its jackknife+ specialization, which guarantees distribution-free, finite-sample coverage while using all data for training and calibration. For locally adaptive intervals, nonconformity scores are normalized by either the GP predictive standard deviation or a learned scale function trained on nested cross-validation residuals. The coverage guarantee holds for hyperparameters estimated either independently of the training data, which enables closed-form fold-out expressions but reserves part of the data for tuning, or per fold, which is tractable only for CV+ with few folds. We prove that, for independently estimated hyperparameters and studentized residuals, jackknife+ coincides with full conformal prediction, improving its coverage guarantee. Applied to data-driven modeling and design screening of traction motors, cross-conformal intervals empirically attain the target coverage in both guarantee-preserving settings, whereas GP credible intervals undercover. Given a few hundred training designs and refitted hyperparameters, the learned scale function yields substantially more efficient intervals and improved local coverage. In design screening, it typically reduces either wrong admissions or undecided designs, compared with GP credible intervals and standard-deviation scaling.",
+    "category": "Scientific Machine Learning",
+    "source": "arXiv",
+    "published": "2026-12-24T14:50:08Z",
+    "updated": "2026-12-24T14:50:08Z",
+    "primary_category": "stat.ML",
+    "categories": [
+      "stat.ML",
+      "cs.CE",
+      "cs.LG",
+      "stat.AP",
+      "stat.CO"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41079v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41079v1"
+      }
+    ],
+    "score": 63,
+    "infographic": {
+      "key_insight": "Cross-conformal calibration gives Gaussian-process surrogates locally adaptive prediction intervals with distribution-free, finite-sample coverage guarantees.",
+      "engineering_relevance": "More reliable uncertainty estimates improve electric-motor design screening, reducing wrong admissions or undecided designs.",
+      "method": [
+        "Combine Gaussian-process regression with CV+ cross-conformal prediction, including jackknife+.",
+        "Scale residuals using GP predictive standard deviation or a learned function trained on nested cross-validation residuals.",
+        "Preserve guarantees through independently tuned hyperparameters or hyperparameter refitting within each fold."
+      ],
+      "evidence_signal": "Traction-motor evaluations showed target coverage where GP credible intervals undercovered; with a few hundred training designs and refitted hyperparameters, learned scaling improved interval efficiency and local coverage.",
+      "watch_item": "Guarantee-preserving hyperparameter estimation requires either reserving tuning data or computationally costly per-fold refitting, practical mainly with few folds.",
+      "hashtags": [
+        "#ScientificMachineLearning",
+        "#ConformalPrediction",
+        "#GaussianProcesses",
+        "#UncertaintyQuantification",
+        "#ElectricMotorDesign"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-cross_conformal_gaussian_process_regression_with_locally_adaptive_prediction_intervals_for",
+      "paper_title": "Cross-conformal Gaussian process regression with locally adaptive prediction intervals for reliable data-driven electric motor design",
+      "paper_date": "2026-12-24",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2026-12-26T18:42:16",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-numericbridge_mitigating_numerical_discrepancies_in_existing_gpu_and_npu_stacks_at_scale",
+    "arxiv_id": "2612.41334v1",
+    "date": "2026-12-24",
+    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "authors": "Xinyuan Xie, Zheng Yu, Ruijie Zhang, Yibo Feng, Peizheng Yuan, Yexing Zhang",
+    "abstract": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged.",
+    "category": "Autonomous Labs",
+    "source": "arXiv",
+    "published": "2026-12-24T17:56:57Z",
+    "updated": "2026-12-24T17:56:57Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41334v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41334v1"
+      }
+    ],
+    "score": 62,
+    "infographic": {
+      "key_insight": "NumericBridge uses autonomous agents and reusable community cases to diagnose and mitigate numerical discrepancies when moving language models between GPU and NPU stacks.",
+      "engineering_relevance": "It aims to reduce manual debugging across inference, supervised fine-tuning, and reinforcement learning, particularly for engineers with limited NPU experience.",
+      "method": [
+        "Start from a natural-language request and adapt both execution environments.",
+        "Run experiments, identify causes, implement fixes, and verify results.",
+        "Draft upstream contributions and reuse community measurements, tests, and repairs."
+      ],
+      "evidence_signal": "The abstract reports 1,109 documented cases, 677 issues, 279 validated repairs, and 45 upstream submissions across 21 projects by December 2026, with three merged.",
+      "watch_item": "Community activity counts do not establish repair success rates or generalization across hardware and software versions; the abstract provides no controlled benchmark.",
+      "hashtags": [
+        "#NumericBridge",
+        "#NumericalReproducibility",
+        "#GPU",
+        "#NPU",
+        "#AutonomousAgents"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-numericbridge_mitigating_numerical_discrepancies_in_existing_gpu_and_npu_stacks_at_scale",
+      "paper_title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "paper_date": "2026-12-24",
+      "paper_category": "Autonomous Labs",
+      "generated_at": "2026-12-26T18:42:18",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-fisher_informed_neural_operators_for_pde_constrained_inversion",
+    "arxiv_id": "2612.41307v1",
+    "date": "2026-12-24",
+    "title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+    "authors": "Jeongjin Park, Grant Bruer, Huseyin Tuna Erdinc, Richard Rex Arockiasamy, Nisha Chandramoorthy, Felix Herrmann",
+    "abstract": "Scientific inverse problems often require repeated evaluations of high-dimensional PDE forward models, motivating neural surrogates as efficient alternatives to accurate numerical solvers. However, even when a surrogate closely approximates a numerical solver in $L^2$, using it as the forward model can yield highly inaccurate parameter estimates. Here, we study gradient-based minimization of observation error for parameter inversion and propose training neural surrogates using the leading eigenvectors of an amortized Fisher information matrix. The resulting Fisher-informed Neural Operator (FINO) is a derivative-informed neural operator that learns the forward model Jacobian only along directions relevant to maximum likelihood optimization. For computational efficiency, FINO uses randomized SVD to obtain an amortized set of Fisher-information eigenvectors. Our theoretical analysis relates Fisher directions to maximum-likelihood estimate recovery and characterizes how the effective rank of the inverse problem Jacobian enters through spectral truncation and conditioning. We evaluate FINO across seven inverse problems spanning Darcy flow, Navier--Stokes at different Reynolds numbers, Burgers at multiple grid resolutions, and seismic imaging. The results highlight the value of derivative supervision at high effective Fisher rank, where inverse sensitivity spans many parameter directions. On Navier--Stokes at $Re=100$, FINO reduces mean parameter RMSE by $42.8\\%$ relative to FNO trained only with $L^2$ and achieves lower RMSE than all five baselines. Controlled spectral decay experiments support this mechanism, while training set sweeps show that informative supervision directions enable better recovery from fewer training examples. The additional offline cost can be spread across repeated inversions.",
+    "category": "Scientific Machine Learning",
+    "source": "arXiv",
+    "published": "2026-12-24T17:36:52Z",
+    "updated": "2026-12-24T17:36:52Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41307v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41307v1"
+      }
+    ],
+    "score": 61,
+    "infographic": {
+      "key_insight": "Accurate forward predictions alone do not ensure accurate inversion; FINO supervises derivatives along informative Fisher directions to improve parameter recovery.",
+      "engineering_relevance": "FINO targets reliable gradient-based PDE inversion, with additional offline training costs amortizable across repeated inverse solves.",
+      "method": [
+        "Identify leading eigenvectors of an amortized Fisher information matrix using randomized SVD.",
+        "Train a neural operator with Jacobian supervision along directions relevant to maximum-likelihood optimization.",
+        "Use the trained surrogate for gradient-based parameter estimation."
+      ],
+      "evidence_signal": "Across seven inverse problems covering Darcy flow, Navier–Stokes, Burgers, and seismic imaging, FINO reduced mean parameter RMSE by 42.8% versus L2-only FNO on Navier–Stokes at Re=100 and outperformed all five baselines on that case.",
+      "watch_item": "Fisher-direction construction adds offline cost, while spectral truncation and inverse-problem conditioning affect recovery quality.",
+      "hashtags": [
+        "#ScientificMachineLearning",
+        "#NeuralOperators",
+        "#InverseProblems",
+        "#FisherInformation",
+        "#PDEs"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-fisher_informed_neural_operators_for_pde_constrained_inversion",
+      "paper_title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
+      "paper_date": "2026-12-24",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2026-12-26T18:42:20",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-discovery_of_novel_second_order_nonlinear_optical_materials_via_ensemble_graph_neural_netw",
+    "arxiv_id": "2612.41232v1",
+    "date": "2026-12-24",
+    "title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+    "authors": "Yomn Alkabakibi, Abudukadi Tudi, Artem R. Oganov",
+    "abstract": "Functional second-order nonlinear optical (NLO) crystals require a delicate balance of multiple, often competing properties. While a large second-harmonic generation (SHG) coefficient and a wide band gap are fundamental requirements, practical NLO performance also depends critically on refractive index, birefringence and phase-matchability, as well as thermal stability. Achieving an optimal combination of these interdependent properties remains a significant challenge, further compounded by the computational cost of evaluating them from first principles. An eleven-member ensemble of Atomistic Line Graph Neural Network (ALIGNN) models, trained to predict the Kurtz-Perry (KP) coefficient, is used to screen the Alexandria database, and every prediction carries a confidence measure from the spread of the ensemble. The 67,619 stable non-centrosymmetric structures were divided into non-cubic and cubic subsets, and three ranks of Pareto fronts of predicted coefficient against band gap were built over the full and the high-confidence set of each. Crystal structures that overlap between the ensemble's training set and the fronts are reproduced to the ensemble's reported accuracy. Experimentally measured NLO crystals recovered by the fronts, including CdGeAs2, LiB3O5 and Ga4PbS7, are predicted close to their measured coefficients, and for materials whose SHG response had been computed before, such as LiHgPS4, Mg(AlTe2)2 and the nitride NaNbN2, the calculations add the HSE06 band gaps and birefringences that decide their usefulness. First-principles calculations confirm 23 front members never studied for SHG as promising infrared and ultraviolet NLO materials, among them the nitride Na2HfWN4 (HSE06 gap 3.79 eV, 0.76 x AgGaS2), Be(GaS2)2 (3.00 eV, 1.17 x AgGaS2), the tellurides In2HgTe4 and Cd(Ga3Te5)2 (1.39 and 1.31 eV, 11.9 and 8.6 x AgGaS2) and the oxyfluoride Na3NbOF6 (6.07 eV, 1.2 x KDP).",
+    "category": "Scientific Discovery",
+    "source": "arXiv",
+    "published": "2026-12-24T16:40:52Z",
+    "updated": "2026-12-24T16:40:52Z",
+    "primary_category": "cond-mat.mtrl-sci",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "physics.optics"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41232v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41232v1"
+      }
+    ],
+    "score": 61,
+    "infographic": {
+      "key_insight": "An ensemble of graph neural networks guided first-principles screening to identify 23 previously unstudied SHG candidates for infrared and ultraviolet nonlinear optics.",
+      "engineering_relevance": "The workflow helps prioritize optical crystal candidates by balancing nonlinear response with band gap, while evaluating properties important for practical device performance.",
+      "method": [
+        "Predict the Kurtz–Perry coefficient using 11 ALIGNN models, with ensemble spread indicating confidence.",
+        "Screen 67,619 stable non-centrosymmetric structures using three Pareto-front ranks of predicted coefficient versus band gap.",
+        "Evaluate selected candidates with first-principles calculations, including HSE06 band gaps and birefringence."
+      ],
+      "evidence_signal": "Calculations support 23 new SHG candidates, including Na3NbOF6 with a 6.07 eV gap and response of 1.2× KDP, and In2HgTe4 with a 1.39 eV gap and response of 11.9× AgGaS2.",
+      "watch_item": "Computational promise still requires experimental validation of crystal growth, optical performance, phase-matchability and thermal stability.",
+      "hashtags": [
+        "#AIForScience",
+        "#MaterialsDiscovery",
+        "#GraphNeuralNetworks",
+        "#NonlinearOptics",
+        "#FirstPrinciples"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-discovery_of_novel_second_order_nonlinear_optical_materials_via_ensemble_graph_neural_netw",
+      "paper_title": "Discovery of Novel Second-Order Nonlinear Optical Materials via Ensemble Graph Neural Networks and First-Principles Calculations",
+      "paper_date": "2026-12-24",
+      "paper_category": "Scientific Discovery",
+      "generated_at": "2026-12-26T18:42:23",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-societyfold_adaptive_multi_scale_simulation_with_a_social_world_model",
+    "arxiv_id": "2612.41259v1",
+    "date": "2026-12-24",
+    "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+    "authors": "Yuqi Chen, Sixuan Li, Qinglin He, Xueai Li, Henry Hengyuan Zhao, Arden Sun",
+    "abstract": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates individual actions into group and population counts. During top-down inference, collective forecasts guide selective reasoning about who acts. We build TRACE-TREE from public social media records, linking 10,000 information cascades to a network of 22.1 million accounts. Joint fine-tuning outperforms single-scale training at all three scales. Under individual inference, our trained model, SocietyFold-4B, reduces mean absolute error (MAE) in next-generation share counts by 29.4% relative to the best zero-shot result among nine general-purpose LLMs. Across all 11 topics and five language groups, SocietyFold achieves lower prediction error than two efficient simulation baselines using the same model. By switching from individual to adaptive inference, we reduce MAE in final cascade size by 61% and token consumption by 93.4%.",
+    "category": "Scientific Machine Learning",
+    "source": "arXiv",
+    "published": "2026-12-24T17:04:17Z",
+    "updated": "2026-12-24T17:04:17Z",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.SI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41259v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41259v1"
+      }
+    ],
+    "score": 60,
+    "infographic": {
+      "key_insight": "SocietyFold improves collective social forecasts by learning individual actions while adaptively choosing which individuals to reason about.",
+      "engineering_relevance": "Compared with individual inference, adaptive inference reduced final cascade-size MAE by 61% and token consumption by 93.4%, improving both accuracy and computational efficiency.",
+      "method": [
+        "Train a unified social world model across individual, group, and population scales.",
+        "Use Cross-Scale Social Reasoning to aggregate individual actions into collective counts during training.",
+        "At inference, use collective forecasts to guide selective individual-level reasoning."
+      ],
+      "evidence_signal": "On TRACE-TREE’s 10,000 cascades linked to 22.1 million accounts, SocietyFold-4B under individual inference reduced next-generation share-count MAE by 29.4% versus the best zero-shot result among nine general-purpose LLMs.",
+      "watch_item": "Evaluation centers on public social-media cascades; generalization to other social systems remains to be established.",
+      "hashtags": [
+        "#ScientificMachineLearning",
+        "#SocialSimulation",
+        "#WorldModels",
+        "#MultiScaleModeling",
+        "#EfficientAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-societyfold_adaptive_multi_scale_simulation_with_a_social_world_model",
+      "paper_title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+      "paper_date": "2026-12-24",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2026-12-26T18:42:26",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-24-arxiv-rsi_galaxy_evolve_scale_and_internalize_harness_for_general_agents",
+    "arxiv_id": "2612.41368v1",
+    "date": "2026-12-24",
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "authors": "Yingxin Li, Mingqiao Liu, Kaiyu Jiang, Yiyang Fan, Muxi Diao, Lele Yang",
+    "abstract": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate $\\to$ Analyze $\\to$ Evolve loop. Second, Scale aggregates 1,000+ open-source Model Context Protocol (MCP) services into the verifiable RSI-Task Galaxy (10,000+ tasks) and grows a combinatorially diverse RSI-Harness Galaxy. Third, Internalize performs train-time harness distillation, converting diverse, high-efficiency passing traces - including hard cases unreachable by static retries - into one general agent via supervised fine-tuning. At test time on DeepSeek-V4.1-Flash-1017, plug-and-play evolution atop ReAct lifts AutomationBench (+6.33 pp), MCPMark Verified (+5.51 pp), and SkillsBench (+4.79 pp), and reproduces gains on Codex (avg. +4.48 pp), concentrated on non-Easy tasks. At collection scale, bounded evolution lifts training-pool coverage from 52.4% at $h_0$ to 79.5% (+27.1 pp across $h_1$--$h_5$, vs. 47.8% for static harness pass@4; 65.4% on 0/4 hard cases), cutting median turns 1.67$\\times$ (40 $\\to$ 24) and SFT length (155.9k $\\to$ 126.6k). Internalized into Qwen3.6-27B, task-by-harness scaling beats Static Pass@4 across all three benchmarks - MCPMark 79.53 (vs. 73.23), AutomationBench 52.33 (vs. 47.17), and SkillsBench 62.92 (vs. 49.26; avg. 64.93 vs. 56.55) - under native harnesses.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-24T18:21:59Z",
+    "updated": "2026-12-24T18:21:59Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.41368v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.41368v1"
+      }
+    ],
+    "score": 59,
+    "infographic": {
+      "key_insight": "RSI-Galaxy improves tool-using agents by evolving task-specific harnesses, scaling verified tasks and harness variants, and distilling successful execution traces into a general agent.",
+      "engineering_relevance": "Engineers can adapt prompts, planning, tools, memory, and context compaction around a fixed execution loop, then use successful traces to improve performance under native harnesses.",
+      "method": [
+        "Evolve five selectable harness modules through a bounded Generate → Analyze → Evolve loop.",
+        "Scale task and harness diversity using 1,000+ MCP services and 10,000+ verifiable tasks.",
+        "Internalize efficient passing traces through supervised fine-tuning."
+      ],
+      "evidence_signal": "The abstract reports training-pool coverage rising from 52.4% to 79.5%, median turns falling from 40 to 24, and distilled Qwen3.6-27B averaging 64.93 versus 56.55 for Static Pass@4 across three benchmarks.",
+      "watch_item": "Deployment requires reliable task verification and MCP integration; the abstract does not establish total evolution and training costs or generalization beyond the evaluated benchmarks.",
+      "hashtags": [
+        "#LLMAgents",
+        "#AgentHarness",
+        "#ToolUse",
+        "#ModelContextProtocol",
+        "#SupervisedFineTuning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-24-arxiv-rsi_galaxy_evolve_scale_and_internalize_harness_for_general_agents",
+      "paper_title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "paper_date": "2026-12-24",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2026-12-26T18:42:28",
+      "generator": "openai"
+    }
+  }
+]

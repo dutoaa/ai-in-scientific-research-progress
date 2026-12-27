@@ -1,13 +1,13 @@
 {
-  "key_insight": "Accurate forward predictions alone do not ensure accurate inversion; FINO supervises derivatives along informative Fisher directions to improve parameter recovery.",
-  "engineering_relevance": "FINO targets reliable gradient-based PDE inversion, with additional offline training costs amortizable across repeated inverse solves.",
+  "key_insight": "Accurate forward predictions alone may not ensure accurate inversion; FINO trains neural operators to match derivatives along Fisher-informed directions relevant to parameter recovery.",
+  "engineering_relevance": "FINO can support repeated PDE-constrained inversions by amortizing derivative-supervision costs across many parameter-estimation runs.",
   "method": [
     "Identify leading eigenvectors of an amortized Fisher information matrix using randomized SVD.",
-    "Train a neural operator with Jacobian supervision along directions relevant to maximum-likelihood optimization.",
-    "Use the trained surrogate for gradient-based parameter estimation."
+    "Supervise forward-model Jacobians along these informative parameter directions.",
+    "Relate recovery accuracy to spectral truncation, conditioning, and effective inverse-problem rank."
   ],
-  "evidence_signal": "Across seven inverse problems covering Darcy flow, Navier–Stokes, Burgers, and seismic imaging, FINO reduced mean parameter RMSE by 42.8% versus L2-only FNO on Navier–Stokes at Re=100 and outperformed all five baselines on that case.",
-  "watch_item": "Fisher-direction construction adds offline cost, while spectral truncation and inverse-problem conditioning affect recovery quality.",
+  "evidence_signal": "Across seven inverse problems spanning four PDE application families, FINO reduced mean parameter RMSE by 42.8% versus L2-only FNO on Navier–Stokes at Re=100 and outperformed all five baselines on that case.",
+  "watch_item": "Fisher-direction construction adds offline cost, and spectral truncation must retain enough informative directions for reliable recovery.",
   "hashtags": [
     "#ScientificMachineLearning",
     "#NeuralOperators",
@@ -21,6 +21,6 @@
   "paper_title": "Fisher-Informed Neural Operators for PDE-Constrained Inversion",
   "paper_date": "2026-12-24",
   "paper_category": "Scientific Machine Learning",
-  "generated_at": "2026-12-26T18:42:20",
+  "generated_at": "2026-12-27T18:45:52",
   "generator": "openai"
 }

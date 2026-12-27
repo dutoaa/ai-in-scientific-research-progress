@@ -1,13 +1,13 @@
 {
-  "key_insight": "LEX-CF explains large entity matches by identifying shared values whose removal could split the entity, then checking that counterfactual with the matcher.",
-  "engineering_relevance": "Data stewards can use validated, value-level explanations to investigate accidental merges in record-linkage pipelines.",
+  "key_insight": "LEX-CF explains oversized matched entities by identifying shared values whose removal breaks erroneous record links into consistent groups.",
+  "engineering_relevance": "Data stewards can validate explanations by hiding the identified values and rerunning the matcher to check whether the entity splits as predicted.",
   "method": [
     "Represent matched records and their links as a graph.",
-    "Find a weakest cut using link weights from field-agreement counts, matcher queries, or a graph neural network.",
-    "Report shared values across the cut and hide them from the matcher to test the proposed split."
+    "Find a weakest cut using link weights from shared-field counts, matcher queries, or a graph neural network.",
+    "Report the cut’s shared values and test their removal as a counterfactual."
   ],
-  "evidence_signal": "Across synthetic and public data with rule-based and learned matchers, counting was most robust, matcher queries cost more without gains, and GNN accuracy transferred poorly beyond synthetic data.",
-  "watch_item": "The matchers' own over-merges remained difficult for every tested method, limiting confidence on naturally occurring errors.",
+  "evidence_signal": "Tests on synthetic and public data with rule-based and learned matchers found counting most robust, matcher queries costlier without gains, and graph neural networks most accurate on synthetic data but poor at transferring.",
+  "watch_item": "The matchers’ own over-merges, mostly involving a single hidden record, remained difficult for every tested method.",
   "hashtags": [
     "#EntityMatching",
     "#ExplainableAI",
@@ -21,6 +21,6 @@
   "paper_title": "Explaining Large Entities in Entity Matching",
   "paper_date": "2026-12-24",
   "paper_category": "AI scientific research",
-  "generated_at": "2026-12-26T18:42:11",
+  "generated_at": "2026-12-27T18:45:45",
   "generator": "openai"
 }

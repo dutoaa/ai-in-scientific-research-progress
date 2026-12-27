@@ -1,6 +1,6 @@
 # AI Scientists and AI-for-Science Progress Public Resources
 
-Generated: 2026-12-26
+Generated: 2026-12-27
 Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 
 ## 1. Nesterov Policy Optimization
@@ -59,21 +59,21 @@ Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 - PDF: https://arxiv.org/pdf/2612.41428v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-24-arxiv-mo_gepa_pareto_aware_multi_objective_search_in_reflective_text_evolution_infographic.json
 
-## 8. Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss
-
-- Date: 2026-12-24
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.41406v1
-- PDF: https://arxiv.org/pdf/2612.41406v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-24-arxiv-memory_in_the_last_place_stored_records_for_coding_agents_with_a_bounded_net_loss_infographic.json
-
-## 9. When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State
+## 8. When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State
 
 - Date: 2026-12-24
 - Category: Scientific Machine Learning
 - arXiv: https://arxiv.org/abs/2612.41317v1
 - PDF: https://arxiv.org/pdf/2612.41317v1
 - Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-24-arxiv-when_can_a_disconnected_agent_act_budgeted_policy_leases_and_safe_abstention_under_stale_s_infographic.json
+
+## 9. Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss
+
+- Date: 2026-12-24
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.41406v1
+- PDF: https://arxiv.org/pdf/2612.41406v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-24-arxiv-memory_in_the_last_place_stored_records_for_coding_agents_with_a_bounded_net_loss_infographic.json
 
 ## 10. Audit Starvation: When Budget-Constrained Oversight of LLM Agents Neglects Violation Types, and What Fixes It
 
