@@ -1,164 +1,164 @@
 # AI Scientists and AI-for-Science Progress Public Resources
 
-Generated: 2026-12-29
+Generated: 2026-12-30
 Public site: https://dutoaa.github.io/ai-in-scientific-research-progress/
 
-## 1. Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment
+## 1. A Deep Dive into Privileged Critics for Agentic RL
 
-- Date: 2026-12-28
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.45238v1
-- PDF: https://arxiv.org/pdf/2612.45238v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-reinforcement_learning_for_diffusion_llms_via_energy_based_gibbs_alignment_infographic.json
-
-## 2. SimProgrammer: Simulating Human Behaviors with LLM-generated Programs
-
-- Date: 2026-12-28
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.45002v1
-- PDF: https://arxiv.org/pdf/2612.45002v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-simprogrammer_simulating_human_behaviors_with_llm_generated_programs_infographic.json
-
-## 3. FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines
-
-- Date: 2026-12-28
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.45300v1
-- PDF: https://arxiv.org/pdf/2612.45300v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-fastrsi_technical_report_fast_non_intrusive_recursive_self_improvement_on_production_infer_infographic.json
-
-## 4. Generalization through Bayesian Prediction in Diffusion Models
-
-- Date: 2026-12-28
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.45077v1
-- PDF: https://arxiv.org/pdf/2612.45077v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-generalization_through_bayesian_prediction_in_diffusion_models_infographic.json
-
-## 5. ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus
-
-- Date: 2026-12-28
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.45062v1
-- PDF: https://arxiv.org/pdf/2612.45062v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-reascent_recursive_self_improvement_beyond_reinforcement_learning_plateaus_infographic.json
-
-## 6. Piece by Piece: Automatic Multimodal Registration of Unplaced Image Tiles
-
-- Date: 2026-12-28
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.45350v1
-- PDF: https://arxiv.org/pdf/2612.45350v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-piece_by_piece_automatic_multimodal_registration_of_unplaced_image_tiles_infographic.json
-
-## 7. There's Something Inside Me: Racing Through a Spiking Language Model
-
-- Date: 2026-12-28
-- Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.45098v1
-- PDF: https://arxiv.org/pdf/2612.45098v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-there_s_something_inside_me_racing_through_a_spiking_language_model_infographic.json
-
-## 8. Reelvolve: Recursively Self-Evolving Code-Video Agents
-
-- Date: 2026-12-28
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.45391v1
-- PDF: https://arxiv.org/pdf/2612.45391v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-reelvolve_recursively_self_evolving_code_video_agents_infographic.json
-
-## 9. RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded
-
-- Date: 2026-12-28
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.45376v1
-- PDF: https://arxiv.org/pdf/2612.45376v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-rl_can_be_unscrambled_llm_checkpoints_show_what_was_really_rewarded_infographic.json
-
-## 10. Nearly Minimax Optimal Reinforcement Learning for Two-Player Zero-Sum Linear Markov Games
-
-- Date: 2026-12-28
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.45316v1
-- PDF: https://arxiv.org/pdf/2612.45316v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-nearly_minimax_optimal_reinforcement_learning_for_two_player_zero_sum_linear_markov_games_infographic.json
-
-## 11. SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation
-
-- Date: 2026-12-28
-- Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.45237v1
-- PDF: https://arxiv.org/pdf/2612.45237v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-solidgeogen_advancing_multimodal_solid_geometry_and_spatial_reasoning_through_verifiable_s_infographic.json
-
-## 12. Separating Deterministic and Probabilistic Tool Calls: Enforced Controls for Agentic Systems in Model-Risk-Regulated Environments
-
-- Date: 2026-12-28
+- Date: 2026-12-29
 - Category: AI Scientists and Research Agents
-- arXiv: https://arxiv.org/abs/2612.45209v1
-- PDF: https://arxiv.org/pdf/2612.45209v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-separating_deterministic_and_probabilistic_tool_calls_enforced_controls_for_agentic_system_infographic.json
+- arXiv: https://arxiv.org/abs/2612.46772v1
+- PDF: https://arxiv.org/pdf/2612.46772v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-a_deep_dive_into_privileged_critics_for_agentic_rl_infographic.json
 
-## 13. LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming
+## 2. Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling
 
-- Date: 2026-12-28
-- Category: Autonomous Labs
-- arXiv: https://arxiv.org/abs/2612.45266v1
-- PDF: https://arxiv.org/pdf/2612.45266v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-large_tre_robot_task_planning_with_behavior_trees_through_large_language_model_fine_tuning_infographic.json
-
-## 14. HAREES: Harness Optimization for On-Device Reasoning Models
-
-- Date: 2026-12-28
+- Date: 2026-12-29
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.45020v1
-- PDF: https://arxiv.org/pdf/2612.45020v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-harees_harness_optimization_for_on_device_reasoning_models_infographic.json
+- arXiv: https://arxiv.org/abs/2612.46786v1
+- PDF: https://arxiv.org/pdf/2612.46786v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-step_opt_evolutionary_data_synthesis_and_solver_verified_learning_for_llm_based_optimizati_infographic.json
 
-## 15. Inverse Identification of the Deborah Number in Non-Isothermal Rolie-Poly Melt Spinning Using Physics-informed neural networks
+## 3. Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models
 
-- Date: 2026-12-28
+- Date: 2026-12-29
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.47121v1
+- PDF: https://arxiv.org/pdf/2612.47121v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-democratizing_ai_safety_training_a_framework_for_federated_inference_guardrail_deployed_on_infographic.json
+
+## 4. How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures
+
+- Date: 2026-12-29
+- Category: Biomedical and Physical Sciences
+- arXiv: https://arxiv.org/abs/2612.47067v1
+- PDF: https://arxiv.org/pdf/2612.47067v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-how_training_labels_and_physical_descriptors_shape_predictions_of_superconducting_transiti_infographic.json
+
+## 5. Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization
+
+- Date: 2026-12-29
+- Category: Literature and Knowledge Mining
+- arXiv: https://arxiv.org/abs/2612.46991v1
+- PDF: https://arxiv.org/pdf/2612.46991v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-neurodegenerative_medication_recommendation_via_knowledge_guided_stepwise_optimization_infographic.json
+
+## 6. Poisson Limits of Bernoulli Bandits
+
+- Date: 2026-12-29
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.47167v1
+- PDF: https://arxiv.org/pdf/2612.47167v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-poisson_limits_of_bernoulli_bandits_infographic.json
+
+## 7. Trojan Workers in Decentralized LLM Inference
+
+- Date: 2026-12-29
 - Category: Scientific Machine Learning
-- arXiv: https://arxiv.org/abs/2612.45200v1
-- PDF: https://arxiv.org/pdf/2612.45200v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-inverse_identification_of_the_deborah_number_in_non_isothermal_rolie_poly_melt_spinning_us_infographic.json
+- arXiv: https://arxiv.org/abs/2612.47153v1
+- PDF: https://arxiv.org/pdf/2612.47153v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-trojan_workers_in_decentralized_llm_inference_infographic.json
 
-## 16. Topological Precariousness Index: Identifying Structurally Fragile Architectures at Design Time Using May-Wigner Stability Theory
+## 8. Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective
 
-- Date: 2026-12-28
+- Date: 2026-12-29
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.46804v1
+- PDF: https://arxiv.org/pdf/2612.46804v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-understanding_and_predicting_majority_voting_scaling_dynamics_a_probabilistic_perspective_infographic.json
+
+## 9. LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery
+
+- Date: 2026-12-29
 - Category: Scientific Discovery
-- arXiv: https://arxiv.org/abs/2612.45235v1
-- PDF: https://arxiv.org/pdf/2612.45235v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-topological_precariousness_index_identifying_structurally_fragile_architectures_at_design_infographic.json
+- arXiv: https://arxiv.org/abs/2612.46862v1
+- PDF: https://arxiv.org/pdf/2612.46862v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-llms_propose_data_decide_separating_language_guided_proposal_from_data_grounded_verificati_infographic.json
 
-## 17. Guaranteed Adaptive-K in Recommendations
+## 10. Self-improving AI successfully performs spine interventions
 
-- Date: 2026-12-28
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.45122v1
-- PDF: https://arxiv.org/pdf/2612.45122v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-guaranteed_adaptive_k_in_recommendations_infographic.json
+- Date: 2026-12-29
+- Category: AI Scientists and Research Agents
+- arXiv: https://arxiv.org/abs/2612.46970v1
+- PDF: https://arxiv.org/pdf/2612.46970v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-self_improving_ai_successfully_performs_spine_interventions_infographic.json
 
-## 18. SWWC-BNF: A Computable Six-Writings Formalism for Chinese Word-Level Morphology, from In-Context Learning to Fine-Tuned Internalization in LLMs
+## 11. AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs
 
-- Date: 2026-12-28
-- Category: AI scientific research
-- arXiv: https://arxiv.org/abs/2612.45349v1
-- PDF: https://arxiv.org/pdf/2612.45349v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-swwc_bnf_a_computable_six_writings_formalism_for_chinese_word_level_morphology_from_in_con_infographic.json
+- Date: 2026-12-29
+- Category: Scientific Discovery
+- arXiv: https://arxiv.org/abs/2612.46789v1
+- PDF: https://arxiv.org/pdf/2612.46789v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-aog_uncertainty_guided_adaptive_reasoning_over_knowledge_graphs_infographic.json
 
-## 19. Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions
+## 12. Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems
 
-- Date: 2026-12-28
+- Date: 2026-12-29
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.47113v1
+- PDF: https://arxiv.org/pdf/2612.47113v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-stochastic_geometric_based_modeling_for_partial_offloading_task_computing_in_edge_ai_syste_infographic.json
+
+## 13. Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems
+
+- Date: 2026-12-29
+- Category: AI Scientists and Research Agents
+- arXiv: https://arxiv.org/abs/2612.46899v1
+- PDF: https://arxiv.org/pdf/2612.46899v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-safe_in_words_not_in_deeds_measuring_the_stated_to_enacted_safety_gap_in_agentic_systems_infographic.json
+
+## 14. PixelWorld: Physically Consistent Video Generation with Pixel Programming
+
+- Date: 2026-12-29
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.47147v1
+- PDF: https://arxiv.org/pdf/2612.47147v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-pixelworld_physically_consistent_video_generation_with_pixel_programming_infographic.json
+
+## 15. Discovering Efficient Formulas from Code World Models
+
+- Date: 2026-12-29
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.47064v1
+- PDF: https://arxiv.org/pdf/2612.47064v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-discovering_efficient_formulas_from_code_world_models_infographic.json
+
+## 16. Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles
+
+- Date: 2026-12-29
+- Category: Scientific Machine Learning
+- arXiv: https://arxiv.org/abs/2612.47032v1
+- PDF: https://arxiv.org/pdf/2612.47032v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-obstacle_aware_quadruped_dribbling_with_timed_path_planning_among_moving_obstacles_infographic.json
+
+## 17. Minimax-Optimal Average-Reward RL via $λ$-Targeted Q-Learning
+
+- Date: 2026-12-29
 - Category: Literature and Knowledge Mining
-- arXiv: https://arxiv.org/abs/2612.45306v1
-- PDF: https://arxiv.org/pdf/2612.45306v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-don_t_let_the_agent_choose_the_evidence_agentbounds_for_preventing_out_of_scope_actions_infographic.json
+- arXiv: https://arxiv.org/abs/2612.46828v1
+- PDF: https://arxiv.org/pdf/2612.46828v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-minimax_optimal_average_reward_rl_via_targeted_q_learning_infographic.json
 
-## 20. Q-PAIR: Questions as Predictions for Acquiring and Integrating Relational Evidence in Symbolic World Models
+## 18. RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents
 
-- Date: 2026-12-28
-- Category: Scientific Discovery
-- arXiv: https://arxiv.org/abs/2612.45303v1
-- PDF: https://arxiv.org/pdf/2612.45303v1
-- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-28-arxiv-q_pair_questions_as_predictions_for_acquiring_and_integrating_relational_evidence_in_symbo_infographic.json
+- Date: 2026-12-29
+- Category: AI scientific research
+- arXiv: https://arxiv.org/abs/2612.46910v1
+- PDF: https://arxiv.org/pdf/2612.46910v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-robox_scaffolding_end_to_end_training_for_robot_manipulation_agents_infographic.json
+
+## 19. Discovering explicit mechanics formulations with agentic AI
+
+- Date: 2026-12-29
+- Category: AI Scientists and Research Agents
+- arXiv: https://arxiv.org/abs/2612.46805v1
+- PDF: https://arxiv.org/pdf/2612.46805v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-discovering_explicit_mechanics_formulations_with_agentic_ai_infographic.json
+
+## 20. Bridging Perceptual and Analytic Dynamics via Function Alignment
+
+- Date: 2026-12-29
+- Category: Modeling and Simulation
+- arXiv: https://arxiv.org/abs/2612.47187v1
+- PDF: https://arxiv.org/pdf/2612.47187v1
+- Infographic JSON: https://dutoaa.github.io/ai-in-scientific-research-progress/infographics/2026-12-29-arxiv-bridging_perceptual_and_analytic_dynamics_via_function_alignment_infographic.json
