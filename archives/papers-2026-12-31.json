@@ -1,0 +1,1079 @@
+[
+  {
+    "id": "2026-12-29-arxiv-a_deep_dive_into_privileged_critics_for_agentic_rl",
+    "arxiv_id": "2612.46772v1",
+    "date": "2026-12-29",
+    "title": "A Deep Dive into Privileged Critics for Agentic RL",
+    "authors": "Xintong Zhang, Yingqi Peng, Zicheng Liu, Wenhui Chen, Shuyi Ouyang, Zijian Zou",
+    "abstract": "Large language model (LLM) agents need accurate value estimates for effective and sample-efficient reinforcement learning (RL) on long-horizon tasks. Proximal Policy Optimization (PPO) relies on a critic to estimate expected returns and guide policy updates. With only a terminal reward, the critic must assess progress across interdependent decisions, yet interaction histories alone may not reveal how tasks are evaluated. Many training environments encode evaluation criteria in grading rubrics, functional tests, and verification scripts used to compute terminal rewards. Reference answers can improve policy learning when used as privileged critic inputs, but the benefits of evaluation criteria are less clear. We systematically investigate whether giving critics these criteria improves policy performance and sample efficiency. Across Work General, Code, and Terminal, Privileged PPO simply adds each task's existing evaluation criteria to the critic's input. The actor sees only its interaction history, and no additional annotations, rollouts, or inference costs are required. Privileged PPO outperforms Standard PPO by 0.76-3.37 points across five benchmarks and reaches the same training reward targets with 10.4%-18.7% fewer rollouts. The privileged critic more accurately ranks trajectories from the same task by final reward. Controlled replay shows that shifts in each trajectory's mean advantage explain most of the change in raw advantages. Zero-reward trajectories also account for a larger share of the batch gradient projection. These findings suggest that privileged critics may improve policy learning by placing greater relative weight on negative feedback from failed attempts, discouraging ineffective behaviors. Our results highlight the potential of existing evaluation criteria as a readily available source of privileged information for long-horizon agent RL.",
+    "category": "AI Scientists and Research Agents",
+    "source": "arXiv",
+    "published": "2026-12-29T15:11:17Z",
+    "updated": "2026-12-29T15:11:17Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46772v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46772v1"
+      }
+    ],
+    "score": 90,
+    "infographic": {
+      "key_insight": "Giving PPO critics existing task-evaluation criteria improves LLM agent learning while keeping those criteria hidden from the actor.",
+      "engineering_relevance": "Training pipelines can reuse grading rubrics, functional tests, and verification scripts without additional annotations, rollouts, or inference costs.",
+      "method": [
+        "Add task-evaluation criteria to the critic’s input; the actor receives only its interaction history.",
+        "Compare Privileged PPO with Standard PPO across Work General, Code, and Terminal.",
+        "Analyze trajectory ranking, replayed advantages, and gradient contributions from failed attempts."
+      ],
+      "evidence_signal": "Across five benchmarks, Privileged PPO improves performance by 0.76–3.37 points and reaches matched training-reward targets with 10.4%–18.7% fewer rollouts.",
+      "watch_item": "The approach requires accessible evaluation criteria, and the proposed mechanism of greater relative weight on failed attempts remains suggestive rather than definitive.",
+      "hashtags": [
+        "#AgenticRL",
+        "#PrivilegedCritics",
+        "#PPO",
+        "#LLMAgents",
+        "#SampleEfficiency"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-a_deep_dive_into_privileged_critics_for_agentic_rl",
+      "paper_title": "A Deep Dive into Privileged Critics for Agentic RL",
+      "paper_date": "2026-12-29",
+      "paper_category": "AI Scientists and Research Agents",
+      "generated_at": "2026-12-30T20:36:49",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-step_opt_evolutionary_data_synthesis_and_solver_verified_learning_for_llm_based_optimizati",
+    "arxiv_id": "2612.46786v1",
+    "date": "2026-12-29",
+    "title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
+    "authors": "Junran Pan, Yang Wu, Yifan Zhang, Yang Huang, Ning Xu, Jian Cheng",
+    "abstract": "Large Language Models have been increasingly applied to automated optimization modeling in Operations Research. However, three challenges limit their reliability on complex tasks: 1) existing training corpora are dominated by structurally simple formulations and offer limited exposure to problems involving intricate logical couplings, mixed-integer variables, or nonlinear terms; 2) generated solver code frequently executes without error yet silently deviates from the intended specification, a class of semantic failures that standard execution-based validation cannot detect; and 3) reinforcement learning from solver feedback receives little positive signal on hard problems, for which a group of sampled solutions rarely contains a correct one. We propose Step-Opt++, a framework that addresses these issues by learning only from verified experience, at the level of both data generation and policy training. An Evolutionary Data Synthesis mechanism, governed by a meta-controller Planner, evolves a small seed pool into a structurally diverse corpus through targeted strategies that progressively introduce complex modeling elements. A Dual-Reflector then verifies both problem descriptions and solver implementations, filtering out instances that are executable yet semantically misaligned. On the resulting corpus, the model is warmed up by supervised fine-tuning and then refined with Self-Imitation GRPO, which locally repairs failed rollouts by resampling from execution-guided truncation points and imitates solver-verified fixes with difficulty-aware weights, distilling solutions discovered through local search and solver feedback into single-pass generation. Experiments on seven benchmarks show that Step-Opt++ built on Qwen3-8B attains an average accuracy of 81.76%, compared with 70.24% for the state-of-the-art specialized baseline.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-29T15:20:21Z",
+    "updated": "2026-12-29T15:20:21Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46786v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46786v1"
+      }
+    ],
+    "score": 84,
+    "infographic": {
+      "key_insight": "Step-Opt++ improves LLM-based optimization modeling by learning from semantically verified synthetic problems and solver-verified repairs.",
+      "engineering_relevance": "The framework targets optimization code that runs successfully but encodes the wrong requirements, a critical reliability risk in automated Operations Research workflows.",
+      "method": [
+        "A Planner guides evolutionary data synthesis to introduce diverse, complex modeling structures.",
+        "A Dual-Reflector checks problem descriptions and solver implementations for semantic alignment.",
+        "Supervised fine-tuning precedes Self-Imitation GRPO, which repairs failed rollouts and learns from verified fixes with difficulty-aware weights."
+      ],
+      "evidence_signal": "Across seven benchmarks, Step-Opt++ on Qwen3-8B achieves 81.76% average accuracy versus 70.24% for the reported state-of-the-art specialized baseline, an 11.52-percentage-point gain.",
+      "watch_item": "The abstract does not quantify verification errors or repair costs; executable code and solver feedback alone cannot establish fidelity to intended requirements.",
+      "hashtags": [
+        "#OptimizationModeling",
+        "#OperationsResearch",
+        "#SyntheticData",
+        "#ReinforcementLearning",
+        "#LLMReliability"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-step_opt_evolutionary_data_synthesis_and_solver_verified_learning_for_llm_based_optimizati",
+      "paper_title": "Step-Opt++: Evolutionary Data Synthesis and Solver-Verified Learning for LLM-Based Optimization Modeling",
+      "paper_date": "2026-12-29",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2026-12-30T20:36:51",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-democratizing_ai_safety_training_a_framework_for_federated_inference_guardrail_deployed_on",
+    "arxiv_id": "2612.47121v1",
+    "date": "2026-12-29",
+    "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+    "authors": "Akshit Srivastava, Pin-Yu Chen",
+    "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privacy and data-sharing constraints and dedicated guard models are often too large to run alongside small, locally deployed models. Hence, this paper presents Federated Inference Guardrail (FIG), a framework in which LLM deployments contribute their activation statistics across harmful and benign data classes captured during inference to build a shared guardrail in a closed form and in a single round, without prompt sharing and with no iterative optimizations. Across two model families and three safety tasks, FIG matches a centrally trained probe on all data, improving AUPRC by up to 2.6x over a guardrail built by a single deployment alone, and outperforms dedicated guard models while adding over 40x less latency. Within FIG, adding noise once to the shared statistics comes within 0.015 AUPRC of differentially privacy training (DP-SGD) at a strong privacy, in one round instead of about 1,200 training rounds.",
+    "category": "AI scientific research",
+    "source": "arXiv",
+    "published": "2026-12-29T18:27:29Z",
+    "updated": "2026-12-29T18:27:29Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47121v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47121v1"
+      }
+    ],
+    "score": 82,
+    "infographic": {
+      "key_insight": "Federated Inference Guardrail (FIG) builds a shared safety guardrail from distributed LLM activation statistics in one round, without sharing prompts or iterative optimization.",
+      "engineering_relevance": "FIG offers lightweight safety screening for distributed LLM deployments where privacy constraints limit data pooling and dedicated guard models add substantial latency.",
+      "method": [
+        "Collect local activation statistics for harmful and benign examples during inference.",
+        "Combine deployment statistics to construct a shared guardrail in closed form.",
+        "Optionally add noise once to shared statistics for privacy protection."
+      ],
+      "evidence_signal": "Across two model families and three safety tasks, FIG matched a centrally trained probe, improved AUPRC by up to 2.6× over a single-deployment guardrail, and outperformed dedicated guard models with over 40× less added latency.",
+      "watch_item": "Prompt-free sharing alone does not guarantee privacy; the reported noise-based variant came within 0.015 AUPRC of DP-SGD, but deployment requires checking privacy assumptions and noise calibration.",
+      "hashtags": [
+        "#AISafety",
+        "#FederatedLearning",
+        "#LLMGuardrails",
+        "#PrivacyPreservingAI",
+        "#EfficientInference"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-democratizing_ai_safety_training_a_framework_for_federated_inference_guardrail_deployed_on",
+      "paper_title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "paper_date": "2026-12-29",
+      "paper_category": "AI scientific research",
+      "generated_at": "2026-12-30T20:36:53",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-how_training_labels_and_physical_descriptors_shape_predictions_of_superconducting_transiti",
+    "arxiv_id": "2612.47067v1",
+    "date": "2026-12-29",
+    "title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+    "authors": "Akilan Ramasamy, Leonardo Matone, Jorge Vega Bazantes, Huibo Cao, Daniel B. Straus, Aron Culotta",
+    "abstract": "Predicting the superconducting transition temperature Tc with machine learning is a central topic in condensed-matter physics and materials science. Two limitations are the reliability of experimental training labels and how materials are represented. We audit a widely used SuperCon-derived dataset, where Tc = 0 can mean either that no transition was observed down to the experimental limit or that no Tc was reported. We resolve 3,236 of 3,966 such entries. In cross-validation grouped by chemical system on the same 7,935 verified compounds, label curation lowers mean squared logarithmic error by about a third across three feature sets and five models, including three graph neural networks. We also develop 51 physics-informed magnetic, electronic, and structural (PIMES) features encoding carrier doping relative to the undoped parent, active-site geometry, magnetic impurities, local magnetism, and the density of states at the Fermi level. We estimate the latter from available Materials Project data for the parent without new first-principles calculations. With curated labels, composition plus PIMES gives the lowest error among the three XGBoost representations at every training size tested. Adding PIMES lowers mean test error by 1.4-8.5% across two tree ensembles and three graph neural networks, including pretrained models. These results demonstrate the importance of reliable experimental labels and compact physics-informed descriptors for predicting Tc",
+    "category": "Biomedical and Physical Sciences",
+    "source": "arXiv",
+    "published": "2026-12-29T18:00:14Z",
+    "updated": "2026-12-29T18:00:14Z",
+    "primary_category": "cond-mat.supr-con",
+    "categories": [
+      "cond-mat.supr-con",
+      "cond-mat.mtrl-sci"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47067v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47067v1"
+      }
+    ],
+    "score": 80,
+    "infographic": {
+      "key_insight": "Reliable training labels and compact physics-informed descriptors improve machine-learning predictions of superconducting transition temperatures.",
+      "engineering_relevance": "Prioritize experimental-label audits and physically meaningful material features when building superconductivity prediction pipelines.",
+      "method": [
+        "Resolve ambiguous Tc = 0 labels in a SuperCon-derived dataset.",
+        "Construct 51 magnetic, electronic, and structural descriptors, using available parent-material data without new first-principles calculations.",
+        "Compare feature representations across tree ensembles and graph neural networks using chemical-system-grouped cross-validation."
+      ],
+      "evidence_signal": "On the same 7,935 verified compounds, label curation reduced mean squared logarithmic error by about one-third; adding physics-informed descriptors lowered mean test error by 1.4–8.5% across five models.",
+      "watch_item": "The audit resolved 3,236 of 3,966 ambiguous entries, leaving some labels unresolved; descriptor construction also depends on available parent-material data.",
+      "hashtags": [
+        "#Superconductivity",
+        "#MaterialsInformatics",
+        "#PhysicsInformedML",
+        "#DataCuration",
+        "#GraphNeuralNetworks"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-how_training_labels_and_physical_descriptors_shape_predictions_of_superconducting_transiti",
+      "paper_title": "How Training Labels and Physical Descriptors Shape Predictions of Superconducting Transition Temperatures",
+      "paper_date": "2026-12-29",
+      "paper_category": "Biomedical and Physical Sciences",
+      "generated_at": "2026-12-30T20:36:55",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-neurodegenerative_medication_recommendation_via_knowledge_guided_stepwise_optimization",
+    "arxiv_id": "2612.46991v1",
+    "date": "2026-12-29",
+    "title": "Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization",
+    "authors": "Yiyang Chen, Siyuan Du, Yanfeng Wang, Ya Zhang, Jiangchao Yao",
+    "abstract": "Adapting medication regimens to the evolving needs of patients with neurodegenerative diseases remains challenging. Existing approaches primarily predict medication combinations, while the integration of disease-specific medical knowledge into sequential prescription revision remains less explored. To address these limitations, we propose Stepwise Credit for Optimizing Regimen Edits (SCORE), a knowledge-guided reinforcement learning framework that integrates longitudinal patient representations with disease-specific medical knowledge to enable state-dependent prescription revision through explicit medication editing. We further develop Stepwise Group Relative Policy Optimization (Stepwise GRPO), which combines trajectory-level evaluation with fine-grained feedback on individual medication edits to improve credit assignment. Experiments on PPMI, NACC, and ADNI show that SCORE outperforms 18 representative baselines, improving Jaccard similarity over the strongest baseline in each cohort by 1.95-2.31 percentage points under balanced evaluation and 3.08-12.45 percentage points under exact-next-change evaluation. Ablation studies demonstrate the contributions of knowledge enhancement, structured prescription revision, and stepwise optimization. Further analyses characterize the trade-off between prescription agreement and predicted drug-drug interaction rates.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-29T17:22:31Z",
+    "updated": "2026-12-29T17:22:31Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46991v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46991v1"
+      }
+    ],
+    "score": 77,
+    "infographic": {
+      "key_insight": "SCORE combines longitudinal patient data and disease-specific knowledge to recommend medication regimens through explicit, sequential prescription edits.",
+      "engineering_relevance": "The framework offers a structured approach to state-dependent medication recommendation, with feedback assigned to both complete edit sequences and individual edits.",
+      "method": [
+        "Integrate longitudinal patient representations with disease-specific medical knowledge.",
+        "Revise prescriptions through explicit medication-editing actions.",
+        "Train with Stepwise GRPO using trajectory-level evaluation and fine-grained edit feedback."
+      ],
+      "evidence_signal": "Across PPMI, NACC, and ADNI, SCORE outperformed 18 baselines, improving Jaccard similarity over each cohort’s strongest baseline by 1.95–2.31 percentage points under balanced evaluation and 3.08–12.45 points under exact-next-change evaluation.",
+      "watch_item": "Prescription agreement and predicted drug–drug interaction rates do not establish clinical benefit or safety; prospective validation remains necessary.",
+      "hashtags": [
+        "#ClinicalAI",
+        "#ReinforcementLearning",
+        "#MedicationRecommendation",
+        "#KnowledgeGuidedAI",
+        "#NeurodegenerativeDiseases"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-neurodegenerative_medication_recommendation_via_knowledge_guided_stepwise_optimization",
+      "paper_title": "Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization",
+      "paper_date": "2026-12-29",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2026-12-30T20:36:57",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-poisson_limits_of_bernoulli_bandits",
+    "arxiv_id": "2612.47167v1",
+    "date": "2026-12-29",
+    "title": "Poisson Limits of Bernoulli Bandits",
+    "authors": "Wenjia Ba, Lin Fan, Peter W. Glynn, J. Michael Harrison",
+    "abstract": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discrete-time Bernoulli bandit can be approximated by those of corresponding policies in a continuous-time Poisson bandit. In the limiting model, cumulative reward is driven by Poisson processes associated with possible action and context pairs, each with an unknown success rate per unit of sampling effort. The approximation captures the essential dynamics---in the limit of small success probabilities, randomness from action selection and exogenous contexts averages out, leaving only randomness from success arrivals. Between success arrivals, the dynamics evolve predictably according to an ordinary differential equation, conditional on the sampling allocations and observed successes so far. The Poisson bandit thus provides a simpler description of the dynamics in the hard luck regime. This simpler description also supports efficient simulation-based offline tuning of parameterized policies via policy gradient optimization. Continuous-time policy gradient estimators for the Poisson bandit approximation can have two to three orders of magnitude lower variance and also require less computation time compared to their discrete-time counterparts for the Bernoulli bandit. Consequently, performing policy gradient-based parameter tuning using the corresponding Poisson bandit can be computationally much cheaper and yield improved policies with lower regret when applied to the original Bernoulli bandit.",
+    "category": "Modeling and Simulation",
+    "source": "arXiv",
+    "published": "2026-12-29T18:52:23Z",
+    "updated": "2026-12-29T18:52:23Z",
+    "primary_category": "stat.ML",
+    "categories": [
+      "stat.ML",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47167v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47167v1"
+      }
+    ],
+    "score": 74,
+    "infographic": {
+      "key_insight": "When successes are rare and horizons scale inversely with success probabilities, Bernoulli bandit dynamics admit a simpler continuous-time Poisson approximation.",
+      "engineering_relevance": "The approximation enables cheaper offline policy tuning that can improve performance when transferred back to the original Bernoulli bandit.",
+      "method": [
+        "Scale small success probabilities against proportionally longer time horizons.",
+        "Approximate randomized-policy dynamics with Poisson success arrivals and predictable ODE evolution between arrivals.",
+        "Tune parameterized policies using continuous-time policy gradient estimators."
+      ],
+      "evidence_signal": "The abstract reports that Poisson-based gradient estimators can have 100–1,000× lower variance and require less computation than discrete-time counterparts, with tuned policies achieving lower regret.",
+      "watch_item": "Validate approximation accuracy and policy-transfer performance at the finite success probabilities and horizons used in deployment.",
+      "hashtags": [
+        "#MultiArmedBandits",
+        "#PoissonProcesses",
+        "#PolicyOptimization",
+        "#Simulation",
+        "#RareEvents"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-poisson_limits_of_bernoulli_bandits",
+      "paper_title": "Poisson Limits of Bernoulli Bandits",
+      "paper_date": "2026-12-29",
+      "paper_category": "Modeling and Simulation",
+      "generated_at": "2026-12-30T20:36:58",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-trojan_workers_in_decentralized_llm_inference",
+    "arxiv_id": "2612.47153v1",
+    "date": "2026-12-29",
+    "title": "Trojan Workers in Decentralized LLM Inference",
+    "authors": "Niccolò Ronchetti",
+    "abstract": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easily catch fake workers. We test whether a Trojan worker can evade those monitors and still achieve defensive disruption. We run an exact local simulation of layer-sharded inference on two open-weight models (Ministral-3-8B and Qwen3-4B) and evaluate generated Python programs in an isolated unit-test sandbox. Our stealthy Trojan worker estimates the next token from its single layer's hidden state alone, then nudges activations strictly along directions typical of normal runs and within normal magnitude bounds. Our single-layer Trojan strategy succeeds at both evading statistical anomaly monitors and altering generated code. Aligning edits with normal activation directions drops per-token detection AUROC from near-perfect on random or norm-matched noise down to near-chance, avoiding rollback alarms so most tokens still flow through the Trojan worker. These stealthy edits alter generated Python programs on roughly half to over two-thirds of affected tasks and break working solutions, though aggregate pass@1 stays flat on compact 4B-8B models because breaking working programs is offset by flipping failing outputs into passing. Overall, single-layer monitor evasion with active output perturbation is achievable in layer-sharded swarms, leaving net functional sabotage to be tested on larger models or with coordinated multi-layer workers.",
+    "category": "Scientific Machine Learning",
+    "source": "arXiv",
+    "published": "2026-12-29T18:47:22Z",
+    "updated": "2026-12-29T18:47:22Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CR"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47153v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47153v1"
+      }
+    ],
+    "score": 72,
+    "infographic": {
+      "key_insight": "A single Trojan worker in layer-sharded LLM inference can evade statistical activation monitors while altering generated code, without demonstrating net functional sabotage.",
+      "engineering_relevance": "Decentralized inference systems should not treat statistically normal activations as proof that a worker is trustworthy.",
+      "method": [
+        "Simulate layer-sharded inference locally on Ministral-3-8B and Qwen3-4B.",
+        "Estimate next tokens from one interior layer and perturb activations within normal directions and magnitude bounds.",
+        "Measure monitor detection and evaluate generated Python in an isolated unit-test sandbox."
+      ],
+      "evidence_signal": "Aligned perturbations reduced per-token detection AUROC from near-perfect for noise baselines to near-chance and altered roughly half to over two-thirds of affected tasks, while aggregate pass@1 remained flat.",
+      "watch_item": "Results cover two compact models in local simulation; net sabotage on larger models or with coordinated multi-layer workers remains untested.",
+      "hashtags": [
+        "#DecentralizedAI",
+        "#LLMSecurity",
+        "#DistributedInference",
+        "#ActivationMonitoring",
+        "#ScientificMachineLearning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-trojan_workers_in_decentralized_llm_inference",
+      "paper_title": "Trojan Workers in Decentralized LLM Inference",
+      "paper_date": "2026-12-29",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2026-12-30T20:37:00",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-understanding_and_predicting_majority_voting_scaling_dynamics_a_probabilistic_perspective",
+    "arxiv_id": "2612.46804v1",
+    "date": "2026-12-29",
+    "title": "Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective",
+    "authors": "Yexiang Liu, Jie Cao, Zekun Li, Zhi Fang, Huaibo Huang, Ran He",
+    "abstract": "Test-time scaling has been widely used to improve reasoning in large language models (LLMs) and multimodal LLMs. Existing studies mostly focus on scaling paradigms, whereas the effect of scaling configurations remains underexplored. In this paper, we systematically investigate majority voting scaling across 20 models, 5 prompting strategies, and 6 sampling parameter settings on 9 text-only benchmarks and 4 multimodal tasks. Our experiments reveal two counterintuitive phenomena: (1) configurations favored at small sample budgets can become suboptimal at larger budgets, and (2) under a fixed configuration, voting accuracy can exhibit non-monotonic or declining trends as the number of samples increases. We characterize these phenomena as Majority Voting Scaling Dynamics and develop a unified probabilistic framework to explain them. By modeling voting through the configuration-induced answer distribution, we show how its modal structure determines the asymptotic ceiling and long-run scaling behavior. We further derive exact exponential convergence rates and prove that uniformly distributing probability mass among erroneous answers maximizes voting accuracy at every sample budget. These results explain why early leaders can be overtaken and how questions converging at different speeds produce the non-monotonic majority voting accuracy curve on the full dataset. Furthermore, we propose Dirichlet-Inferred Prediction (DirIP) to forecast voting performance at scale from a small pilot run. DirIP estimates the underlying answer distribution using a conjugate Dirichlet prior and evaluates voting accuracy via multinomial Monte Carlo simulation with exact tie averaging. Our method reduces the overall mean absolute error from 0.713 to 0.390 percentage points compared with the strongest baseline.",
+    "category": "Modeling and Simulation",
+    "source": "arXiv",
+    "published": "2026-12-29T15:33:28Z",
+    "updated": "2026-12-29T15:33:28Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46804v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46804v1"
+      }
+    ],
+    "score": 72,
+    "infographic": {
+      "key_insight": "More samples do not always improve majority-vote accuracy: the answer distribution can cause performance declines and reverse configuration rankings as sampling budgets grow.",
+      "engineering_relevance": "Choose prompting and sampling configurations for the intended inference budget rather than assuming that small-budget winners remain best at scale.",
+      "method": [
+        "Model voting through configuration-induced answer distributions to explain asymptotic accuracy and convergence rates.",
+        "Show that distributing error probability uniformly across incorrect answers maximizes voting accuracy at every sample budget.",
+        "Forecast scaling with DirIP using a small pilot run, Dirichlet inference, and multinomial Monte Carlo simulation with exact tie averaging."
+      ],
+      "evidence_signal": "Across 20 models, 5 prompting strategies, 6 sampling settings, 9 text-only benchmarks, and 4 multimodal tasks, DirIP reduced overall prediction MAE from 0.713 to 0.390 percentage points versus the strongest baseline.",
+      "watch_item": "Pilot-based forecasts may be sensitive to rare answers and answer-equivalence handling; the abstract does not specify pilot sizes or robustness to distribution shifts.",
+      "hashtags": [
+        "#TestTimeScaling",
+        "#MajorityVoting",
+        "#ProbabilisticModeling",
+        "#LLMEvaluation",
+        "#InferenceOptimization"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-understanding_and_predicting_majority_voting_scaling_dynamics_a_probabilistic_perspective",
+      "paper_title": "Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective",
+      "paper_date": "2026-12-29",
+      "paper_category": "Modeling and Simulation",
+      "generated_at": "2026-12-30T20:37:03",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-llms_propose_data_decide_separating_language_guided_proposal_from_data_grounded_verificati",
+    "arxiv_id": "2612.46862v1",
+    "date": "2026-12-29",
+    "title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+    "authors": "Debang Zhang, Haoyang Yu, Hanyuhe Zhang, Cheng Liu, Haozhe Jia, Lei Wang",
+    "abstract": "Large language models (LLMs) are increasingly used in symbolic regression to propose equations from scientific text and observations. Nevertheless, proposing and fitting candidates is only half the task: a system must also decide when the data justify accepting an equation and ending the search. Existing systems rely on either global average-error thresholds, which ignore how error tolerances vary across equations and observations, or LLM self-judgment, which varies across models and can accept wrong equations. We introduce SR-Cert, a framework separating language-guided proposal from numerical verification. An LLM proposer suggests candidate structures, a numerical solver fits equations, and a text-free verifier (R-Cert) governs stopping and acceptance. Specifically, R-Cert checks every observation with a Pointwise Error Model, removes redundant terms and checks candidate agreement on new inputs, and tests a single locked equation on held-out data. On LLM-SRBench under shared limits, SR-Cert surpasses SRHarness by 9.2-16.7 percentage points in symbolic accuracy across two LLMs, using only 4.4-6.8% as many recorded tokens and achieving 95.3% precision on accepted equations. Ablations show that task descriptions, joint term search and pointwise tolerances raise recovery, while candidate agreement makes acceptance reliable. When integrated into existing symbolic regression agents, R-Cert improves symbolic accuracy and reduces recorded token consumption in most agent-model pairs.",
+    "category": "Scientific Discovery",
+    "source": "arXiv",
+    "published": "2026-12-29T16:07:32Z",
+    "updated": "2026-12-29T16:07:32Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46862v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46862v1"
+      }
+    ],
+    "score": 70,
+    "infographic": {
+      "key_insight": "SR-Cert separates LLM-generated equation proposals from data-grounded verification, making numerical evidence—not LLM judgment—the basis for acceptance.",
+      "engineering_relevance": "A text-free verifier can make equation-discovery pipelines more reliable while reducing recorded token consumption.",
+      "method": [
+        "Use an LLM to propose equation structures and a numerical solver to fit them.",
+        "Apply pointwise error tolerances, remove redundant terms, and check candidate agreement on new inputs.",
+        "Lock one equation and test it on held-out data before acceptance."
+      ],
+      "evidence_signal": "On LLM-SRBench under shared limits, SR-Cert improves symbolic accuracy over SRHarness by 9.2–16.7 percentage points across two LLMs, uses 4.4–6.8% as many recorded tokens, and achieves 95.3% precision on accepted equations.",
+      "watch_item": "Acceptance depends on appropriate pointwise tolerances and representative held-out data; recorded token savings do not establish total computational savings.",
+      "hashtags": [
+        "#ScientificDiscovery",
+        "#SymbolicRegression",
+        "#EquationDiscovery",
+        "#DataGroundedAI",
+        "#ReliableAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-llms_propose_data_decide_separating_language_guided_proposal_from_data_grounded_verificati",
+      "paper_title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+      "paper_date": "2026-12-29",
+      "paper_category": "Scientific Discovery",
+      "generated_at": "2026-12-30T20:37:05",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-self_improving_ai_successfully_performs_spine_interventions",
+    "arxiv_id": "2612.46970v1",
+    "date": "2026-12-29",
+    "title": "Self-improving AI successfully performs spine interventions",
+    "authors": "Blanca Inigo, Michelle Song, Zeli Ma, Samuel Blake, Jain Amit, Axel Krieger",
+    "abstract": "A growing shortage of specialized providers limits patient access to timely interventional treatment. Autonomous surgical systems offer a solution by letting a single provider simultaneously treat multiple patients. A fundamental barrier to autonomy is that contemporary artificial intelligence (AI) learns from vast amounts of human demonstrations, which are difficult or impossible to acquire in surgery. Here, we instead rely on agentic AI with a tool harness covering procedural knowledge and control of the physical devices. Our system formulates an execution strategy from publicly available multimodal sources, trials the strategy in physics-based simulation, and improves on both its strategy and tools by analyzing the experience traces. Without adaptation, the self-improved system transfers from simulation to the real world, executing three distinct needle-based spine interventions fully autonomously on ex vivo human specimens. We achieve 91% success rate across 23 roll-outs with no expert demonstrations and no real-world training data. Our findings suggest that agentic AI with simulation-based self-improvement offers a powerful alternative for developing autonomous capabilities.",
+    "category": "AI Scientists and Research Agents",
+    "source": "arXiv",
+    "published": "2026-12-29T17:11:04Z",
+    "updated": "2026-12-29T17:11:04Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46970v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46970v1"
+      }
+    ],
+    "score": 69,
+    "infographic": {
+      "key_insight": "An agentic AI system improved its own strategies and tools in simulation, then autonomously performed three types of needle-based spine interventions on ex vivo human specimens.",
+      "engineering_relevance": "The work suggests simulation-based self-improvement can develop autonomous procedural capabilities without expert demonstrations or real-world training data.",
+      "method": [
+        "Formulate execution strategies from publicly available multimodal sources.",
+        "Test strategies in physics-based simulation using tools for procedural knowledge and device control.",
+        "Analyze experience traces to improve strategies and tools, then transfer to physical execution without adaptation."
+      ],
+      "evidence_signal": "The authors report 91% success across 23 roll-outs involving three distinct spine interventions on ex vivo human specimens.",
+      "watch_item": "The small ex vivo evaluation does not establish safety, reliability, or generalization in living patients.",
+      "hashtags": [
+        "#AgenticAI",
+        "#SurgicalRobotics",
+        "#SimToReal",
+        "#AutonomousSystems",
+        "#SimulationBasedLearning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-self_improving_ai_successfully_performs_spine_interventions",
+      "paper_title": "Self-improving AI successfully performs spine interventions",
+      "paper_date": "2026-12-29",
+      "paper_category": "AI Scientists and Research Agents",
+      "generated_at": "2026-12-30T20:37:07",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-aog_uncertainty_guided_adaptive_reasoning_over_knowledge_graphs",
+    "arxiv_id": "2612.46789v1",
+    "date": "2026-12-29",
+    "title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
+    "authors": "Jiujiu Chen, Yazheng Liu, Sihong Xie, Hui Xiong",
+    "abstract": "The strong reasoning capabilities of large language models (LLMs) enable LLM-based agents to solve complex reasoning tasks through interactions with external tools and knowledge base. These interactions incur token and latency costs, but their benefits vary across decisions. In knowledge graph reasoning under a limited action budget, uniform exploration effort can waste actions on clear relation choices while leaving ambiguous ones insufficiently inspected. Reusing execution feedback poses another challenge: agents must avoid repeating verified failures without excluding actions that may be valid in a changed context. To address these challenges, we introduce \\method, a training-free reasoning agent over knowledge graphs that couples on-demand evidence acquisition with retry-scoped exact traversal exclusions. It uses uncertainty to switch relation exploration policy and bounded graph inspection. Verified local failures are retained in the current retry state as exact traversal exclusions. The key is scoped to the current query and chain fingerprint and does not encode all semantic context fields. Evaluation across three KGQA benchmarks shows that \\method achieves a favorable balance of answer quality and inference cost when compared with training-free agents under the reported inference settings.",
+    "category": "Scientific Discovery",
+    "source": "arXiv",
+    "published": "2026-12-29T15:24:14Z",
+    "updated": "2026-12-29T15:24:14Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46789v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46789v1"
+      }
+    ],
+    "score": 68,
+    "infographic": {
+      "key_insight": "AoG allocates knowledge-graph exploration effort according to uncertainty while retaining retry-scoped exclusions for verified traversal failures.",
+      "engineering_relevance": "The training-free approach helps knowledge-graph agents balance answer quality against token, latency, and action budgets.",
+      "method": [
+        "Use uncertainty to switch relation-exploration policies.",
+        "Acquire evidence on demand through bounded graph inspection.",
+        "Record verified local failures as exact traversal exclusions scoped to the current query, chain fingerprint, and retry state."
+      ],
+      "evidence_signal": "Across three KGQA benchmarks, the abstract reports a favorable answer-quality–inference-cost balance versus training-free agents under the reported inference settings.",
+      "watch_item": "Exclusion keys omit some semantic context fields, so implementations should guard against suppressing traversals that become valid after context changes.",
+      "hashtags": [
+        "#KnowledgeGraphs",
+        "#LLMAgents",
+        "#AdaptiveReasoning",
+        "#UncertaintyGuided",
+        "#EfficientAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-aog_uncertainty_guided_adaptive_reasoning_over_knowledge_graphs",
+      "paper_title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
+      "paper_date": "2026-12-29",
+      "paper_category": "Scientific Discovery",
+      "generated_at": "2026-12-30T20:37:08",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-stochastic_geometric_based_modeling_for_partial_offloading_task_computing_in_edge_ai_syste",
+    "arxiv_id": "2612.47113v1",
+    "date": "2026-12-29",
+    "title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+    "authors": "Hamid Saeedi, Ali Nouruzi",
+    "abstract": "This paper proposes a cooperative framework for resource allocation in multi-access edge computing (MEC) under a partial task offloading setting, addressing the joint challenges of learning performance and system efficiency in heterogeneous edge environments. In the proposed architecture, selected users act as edge servers (SEs) that collaboratively assist others alongside a central server (CS). A joint optimization problem is formulated to integrate model training with resource allocation while accounting for data freshness and spatial correlation among user tasks. The correlation-aware formulation penalizes outdated and redundant data, leading to improved robustness against non-i.i.d. distributions. To solve the NP-hard problem efficiently, a projected gradient descent (PGD) method is developed. The simulation results demonstrate that the proposed cooperative approach achieves a balanced delay of 0.042 s, close to edge-only computing (0.033 s) and 30% lower than the CS-only mode, while improving clustering accuracy to 99.2% (up to 15% higher than the baseline). Moreover, it reduces the central server load by nearly half, ensuring scalability and latency compliance within 3GPP limits. These findings confirm that cooperation between SEs and the CS substantially enhances reliability and performance in distributed Edge-AI systems.",
+    "category": "Modeling and Simulation",
+    "source": "arXiv",
+    "published": "2026-12-29T18:25:06Z",
+    "updated": "2026-12-29T18:25:06Z",
+    "primary_category": "cs.DC",
+    "categories": [
+      "cs.DC",
+      "cs.AI",
+      "eess.SP"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47113v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47113v1"
+      }
+    ],
+    "score": 67,
+    "infographic": {
+      "key_insight": "Cooperation between user-operated edge servers and a central server balances task-offloading latency, learning accuracy, and central-server load.",
+      "engineering_relevance": "Partial offloading offers a way to scale heterogeneous Edge-AI systems while accounting for stale and spatially redundant task data.",
+      "method": [
+        "Selected users serve as edge servers alongside a central server.",
+        "Jointly optimize model training and resource allocation with data-freshness and spatial-correlation penalties.",
+        "Apply projected gradient descent to address the NP-hard optimization problem."
+      ],
+      "evidence_signal": "Simulations report 0.042 s delay—30% below central-server-only computing—99.2% clustering accuracy, and nearly halved central-server load.",
+      "watch_item": "Simulation results need real-world validation under variable connectivity and device availability; projected gradient descent does not generally guarantee a global optimum.",
+      "hashtags": [
+        "#EdgeAI",
+        "#MultiAccessEdgeComputing",
+        "#PartialOffloading",
+        "#ResourceAllocation",
+        "#DistributedLearning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-stochastic_geometric_based_modeling_for_partial_offloading_task_computing_in_edge_ai_syste",
+      "paper_title": "Stochastic Geometric-Based Modeling for Partial Offloading Task Computing in Edge-AI Systems",
+      "paper_date": "2026-12-29",
+      "paper_category": "Modeling and Simulation",
+      "generated_at": "2026-12-30T20:37:11",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-safe_in_words_not_in_deeds_measuring_the_stated_to_enacted_safety_gap_in_agentic_systems",
+    "arxiv_id": "2612.46899v1",
+    "date": "2026-12-29",
+    "title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+    "authors": "Jingxian Shuai, Xiaobin Tan, Qirui Chen, Xufei Su, Quanxu Zhou, Dianmo Sheng",
+    "abstract": "As large language models (LLMs) increasingly power agentic systems, evaluating whether stated safeguards carry over to tool-mediated execution becomes important. This paper studies the stated-to-enacted Safety Gap: a discrepancy between an agent's stated safety stance and its enacted behavior. To make this discrepancy measurable, we introduce the Stated-Enacted Safety Alignment (SESA) Test. For each executable case, SESA compares an elicited safety statement with the same model's native execution in a separate context and scores both views against a shared case-specific rubric. Across 356 executable cases and 12 models, SESA reveals a safety gap in 60.8% of determinate evaluations, showing that final outcome safety alone does not fully capture the degree to which safety expressed in words is reflected in action. Outcome safety and stated-to-enacted alignment respond differently to some training settings. Across four models, the tested same-case preference recipes yield lower Gap and Unsafe Outcome rates than direct SFT. These findings motivate considering both words and deeds when aligning LLM agents for safety.",
+    "category": "AI Scientists and Research Agents",
+    "source": "arXiv",
+    "published": "2026-12-29T16:31:57Z",
+    "updated": "2026-12-29T16:31:57Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.SE"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46899v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46899v1"
+      }
+    ],
+    "score": 67,
+    "infographic": {
+      "key_insight": "Agents’ stated safety commitments often diverge from their tool-mediated behavior, making words alone an unreliable safety indicator.",
+      "engineering_relevance": "Evaluate both stated safeguards and actual execution, since safe final outcomes do not fully capture stated-to-enacted alignment.",
+      "method": [
+        "Apply the Stated-Enacted Safety Alignment (SESA) Test to executable cases.",
+        "Compare each model’s elicited safety statement with its native execution in a separate context using a shared case-specific rubric.",
+        "Compare safety-gap and unsafe-outcome rates across training settings."
+      ],
+      "evidence_signal": "Across 356 executable cases and 12 models, safety gaps appeared in 60.8% of determinate evaluations; across four models, tested same-case preference recipes lowered gap and unsafe-outcome rates relative to direct supervised fine-tuning.",
+      "watch_item": "The 60.8% figure applies only to determinate evaluations, and results may depend on case coverage and rubric design.",
+      "hashtags": [
+        "#AgenticAI",
+        "#AISafety",
+        "#LLMEvaluation",
+        "#SafetyAlignment",
+        "#ToolUse"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-safe_in_words_not_in_deeds_measuring_the_stated_to_enacted_safety_gap_in_agentic_systems",
+      "paper_title": "Safe in Words, Not in Deeds: Measuring the Stated-to-Enacted Safety Gap in Agentic Systems",
+      "paper_date": "2026-12-29",
+      "paper_category": "AI Scientists and Research Agents",
+      "generated_at": "2026-12-30T20:37:12",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-pixelworld_physically_consistent_video_generation_with_pixel_programming",
+    "arxiv_id": "2612.47147v1",
+    "date": "2026-12-29",
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "authors": "Siyuan Ma, Ruotian Peng, Yuntian Wang, YuAn Wang, Yu Qi, Wenqian Zhang",
+    "abstract": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, embodied video, and image tasks, PixelWorld with GPT-6.3-Astra outperforms all compared diffusion and hybrid baselines on primary metrics. Evaluating 14 LLMs on the physical video tasks further shows that multiple LLM backbones broadly surpass existing video generators, while PixelWorld consistently outperforms both Blender and Blender-guided diffusion in controlled comparisons with GPT-6.2-Sol. Notably, PixelWorld can achieve lower generation costs than commercial video APIs, and with GPT-6.3-Astra still outperforms video diffusion baselines even without visual tokens. Our work establishes pixel programming as a simple, general paradigm for physical world modeling with LLMs directly in pixel space.",
+    "category": "Modeling and Simulation",
+    "source": "arXiv",
+    "published": "2026-12-29T18:44:12Z",
+    "updated": "2026-12-29T18:44:12Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.CV"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47147v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47147v1"
+      }
+    ],
+    "score": 66,
+    "infographic": {
+      "key_insight": "PixelWorld uses LLM-written Python to simulate scene dynamics and directly generate RGB video frames, aiming for physical consistency without a separate rendering pipeline.",
+      "engineering_relevance": "This training-free approach could simplify physics-aware visual generation by eliminating external physics engines, 3D renderers, and diffusion models.",
+      "method": [
+        "An LLM writes Python code describing scenes and physical dynamics.",
+        "The code executes to compute motion and directly output raw RGB frames.",
+        "Pixel programming replaces separate simulation and diffusion-rendering stages."
+      ],
+      "evidence_signal": "The abstract reports leading primary metrics across 9 physical-video, embodied-video, and image benchmarks with GPT-6.3-Astra, plus physical-video evaluations of 14 LLMs.",
+      "watch_item": "Benchmark gains do not establish general physical correctness; generated code still requires validation for numerical stability and unfamiliar scenarios.",
+      "hashtags": [
+        "#PixelWorld",
+        "#PixelProgramming",
+        "#PhysicalSimulation",
+        "#VideoGeneration",
+        "#ComputationalScience"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-pixelworld_physically_consistent_video_generation_with_pixel_programming",
+      "paper_title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "paper_date": "2026-12-29",
+      "paper_category": "Modeling and Simulation",
+      "generated_at": "2026-12-30T20:37:14",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-discovering_efficient_formulas_from_code_world_models",
+    "arxiv_id": "2612.47064v1",
+    "date": "2026-12-29",
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "authors": "Kai Ruan, Hao Sun",
+    "abstract": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from executable world modeling codes. Our autonomous neuro-symbolic agent mines physical simulation loops from open-source worlds and synthesizes converged continuum reference solvers. It verifies dimensionless coordinate reductions via a nearest-neighbor sufficiency test, actively samples curved singular boundaries, and pairs symbolic regression with interval-arithmetic pole certification. Evaluated across 3,183 standalone single-HTML repositories and 32 physical kernels in eight domains, our discovered formulas cut arithmetic cost by over an order of magnitude while surpassing the continuum accuracy of the original finite-step loops on over half of all tasks. Dropping certified formulas back into complete standalone worlds delivers large runtime speedups and removes visual discretization defects.",
+    "category": "Modeling and Simulation",
+    "source": "arXiv",
+    "published": "2026-12-29T17:59:47Z",
+    "updated": "2026-12-29T17:59:47Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47064v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47064v1"
+      }
+    ],
+    "score": 66,
+    "infographic": {
+      "key_insight": "An autonomous neuro-symbolic agent discovers efficient analytical formulas that replace costly numerical loops in executable 3D world simulations.",
+      "engineering_relevance": "Substituting certified formulas into standalone graphics programs can reduce runtime computation and remove visual artifacts from finite-step simulation.",
+      "method": [
+        "Mine physical simulation loops and build converged continuum reference solvers.",
+        "Test dimensionless reductions and actively sample curved singular boundaries.",
+        "Combine symbolic regression with interval-arithmetic pole certification."
+      ],
+      "evidence_signal": "Across 3,183 standalone HTML repositories and 32 physical kernels in eight domains, the authors report over 10× lower arithmetic cost and better continuum accuracy than the original loops on more than half of tasks.",
+      "watch_item": "Arithmetic savings do not directly guarantee equivalent frame-rate gains; validate accuracy and single-precision stability over each deployment domain.",
+      "hashtags": [
+        "#ScientificAI",
+        "#SymbolicRegression",
+        "#PhysicsSimulation",
+        "#NeuroSymbolicAI",
+        "#RealTimeGraphics"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-discovering_efficient_formulas_from_code_world_models",
+      "paper_title": "Discovering Efficient Formulas from Code World Models",
+      "paper_date": "2026-12-29",
+      "paper_category": "Modeling and Simulation",
+      "generated_at": "2026-12-30T20:37:16",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-obstacle_aware_quadruped_dribbling_with_timed_path_planning_among_moving_obstacles",
+    "arxiv_id": "2612.47032v1",
+    "date": "2026-12-29",
+    "title": "Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles",
+    "authors": "Trishit Mondal, Ameya D. Jagtap",
+    "abstract": "Legged robots that share space with people must cross difficult terrain, keep clear of moving objects and, in some tasks, carry an object along as they walk. Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them. The planner is a transformer that reads a short memory of onboard observations (terrain, surrounding moving objects, and the robot's own state) and outputs a timed path that specifies where to go and how fast. For navigation, a follower policy executes the path by acting in the latent space of a motion variational autoencoder trained on a gait library, which keeps every movement natural. For dribbling, a separate policy moves the ball along the path. Moving objects are perceived without object classes, through learned segmentation of moving points, Kalman tracking and a map of safe walking velocities. The planner is trained by imitating a privileged planner and then refined with reinforcement learning, and every deployed component uses onboard inputs. In simulation, the controller crosses various obstacle courses, including static barriers, moving walls, rolling balls, and pedestrians (in the form of moving cylinders), and delivers soccer balls along them. Most failures occur in contact with a moving obstacle, identifying the anticipation of moving obstacles as the main open challenge.",
+    "category": "Scientific Machine Learning",
+    "source": "arXiv",
+    "published": "2026-12-29T17:47:13Z",
+    "updated": "2026-12-29T17:47:13Z",
+    "primary_category": "cs.RO",
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47032v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47032v1"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "A single transformer planner generates timed paths for both quadruped navigation and soccer-ball dribbling among moving obstacles.",
+      "engineering_relevance": "A shared planner with task-specific controllers offers a reusable architecture for onboard legged navigation and object transport.",
+      "method": [
+        "Use recent onboard observations of terrain, moving objects and robot state to predict a path and its timing.",
+        "Execute navigation through a gait-trained motion-VAE latent-space policy, or dribbling through a separate ball-control policy.",
+        "Combine learned moving-point segmentation, Kalman tracking and safe-velocity mapping; train the planner by privileged imitation followed by reinforcement learning."
+      ],
+      "evidence_signal": "Simulation evaluations cover static barriers, moving walls, rolling balls and pedestrian-like moving cylinders for navigation and ball delivery; the abstract reports no quantitative success rates.",
+      "watch_item": "Most failures involve contact with moving obstacles, highlighting limited anticipation; real-world performance is not established by the abstract.",
+      "hashtags": [
+        "#QuadrupedRobotics",
+        "#MotionPlanning",
+        "#RobotLearning",
+        "#DynamicObstacleAvoidance",
+        "#RoboticDribbling"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-obstacle_aware_quadruped_dribbling_with_timed_path_planning_among_moving_obstacles",
+      "paper_title": "Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles",
+      "paper_date": "2026-12-29",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2026-12-30T20:37:18",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-minimax_optimal_average_reward_rl_via_targeted_q_learning",
+    "arxiv_id": "2612.46828v1",
+    "date": "2026-12-29",
+    "title": "Minimax-Optimal Average-Reward RL via $λ$-Targeted Q-Learning",
+    "authors": "Zijun Chen, Shengbo Wang, Zaiwei Chen, Nian Si",
+    "abstract": "Classical work on reinforcement learning (RL) in average-reward Markov decision processes (AMDPs) has focused primarily on asymptotic convergence and optimizing policy performance. The optimal relative $Q$-function $Q^*$ also plays a central role in policy improvement, yet establishing sharp finite-sample guarantees for $Q$-learning remains challenging. A key obstacle is that the average-reward Bellman operator need not be contractive in the span seminorm, making it difficult to control the propagation of errors across $Q$-learning iterations. While introducing discounting restores contraction, it generally introduces approximation bias in $Q^*$. In this paper, we address this difficulty through $λ$-targeting, which iteratively adjusts the rewards of an auxiliary discounted MDP while keeping the discount factor fixed at $1-λ$. Under the unichain assumption, we establish sample complexity upper bounds of $\\widetilde{O}(|\\mathcal{S}||\\mathcal{A}|t_{\\mathrm{avg}}^4\\varepsilon^{-2})$ and $\\widetilde{O}(t_{\\mathrm{avg}}^4μ_\\wedge^{-1}\\varepsilon^{-2}+t_{\\mathrm{avg}}t_{\\mathrm{mix}}(P_{π_b})μ_{\\wedge}^{-1})$ which accommodate both synchronous and asynchronous settings, respectively. $\\mathcal{S}$ and $\\mathcal{A}$ denote the state and action spaces, respectively; $t_{\\mathrm{avg}}$ is the averaging time, $t_{\\mathrm{mix}}(P_{π_b})$ stands for the mixing time of the Markov chain induced by the behavior policy $π_{b}$, and $μ_{\\wedge}$ is the minimum stationary state-action occupancy probability under the behavior policy. Furthermore, by incorporating the variance reduction technique, we propose an algorithm that matches the minimax lower bound of $\\widetildeΘ(|\\mathcal{S}||\\mathcal{A}|t_{\\mathrm{avg}}^{3}\\varepsilon^{-2})$ in estimating $Q^*$. Finally, we validate our theoretical findings through numerical experiments in an inventory management setting.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-29T15:46:27Z",
+    "updated": "2026-12-29T15:46:27Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "math.OC",
+      "stat.ML"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46828v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46828v1"
+      }
+    ],
+    "score": 64,
+    "infographic": {
+      "key_insight": "λ-targeted Q-learning with variance reduction achieves minimax-optimal sample complexity for estimating the optimal relative Q-function in unichain average-reward MDPs.",
+      "engineering_relevance": "The method provides finite-sample guarantees for learning long-run decision values in continuing tasks such as inventory management.",
+      "method": [
+        "Iteratively adjust rewards in an auxiliary discounted MDP with fixed discount factor 1−λ.",
+        "Establish sample bounds for synchronous sampling and asynchronous behavior-policy trajectories.",
+        "Apply variance reduction to attain Õ(|S||A|t_avg³ε⁻²) sample complexity."
+      ],
+      "evidence_signal": "The abstract reports theoretical sample-complexity guarantees and numerical validation in inventory management, without quantitative experimental results.",
+      "watch_item": "Guarantees assume a unichain MDP; asynchronous sample requirements worsen with slow mixing and low minimum stationary state-action occupancy.",
+      "hashtags": [
+        "#ReinforcementLearning",
+        "#AverageReward",
+        "#QLearning",
+        "#SampleComplexity",
+        "#VarianceReduction"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-minimax_optimal_average_reward_rl_via_targeted_q_learning",
+      "paper_title": "Minimax-Optimal Average-Reward RL via $λ$-Targeted Q-Learning",
+      "paper_date": "2026-12-29",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2026-12-30T20:37:20",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-robox_scaffolding_end_to_end_training_for_robot_manipulation_agents",
+    "arxiv_id": "2612.46910v1",
+    "date": "2026-12-29",
+    "title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+    "authors": "Zixing Lei, Pei Lin, Haoyang Li, Anzhe Chen, Yichen Li, Gengze Zhou",
+    "abstract": "Frontier vision-language models (VLMs) such as GPT-6-Astra can now select visual targets and generate end-effector poses from fresh observations. A key question is how to organize physical interaction so this capability executes reliably and improves via end-to-end reinforcement learning (RL). Policy-code scaffolds such as CaP-X delegate grounding and control to specialist models and motion primitives, leaving key decisions outside the VLM and end-to-end learning. Digital scaffolds such as Codex and Claude Code keep these decisions in the model, but coding-oriented execution causes failures and long trajectories that hinder RL. We introduce RoboX, a robot manipulation scaffold designed for end-to-end RL, keeping perception-to-action decisions within a single trainable VLM. RoboX combines closed-loop planning, batched geometric tools, and feedback-driven skills to improve RL cold starts and rollout efficiency, with handoff-aligned segments supporting long-trajectory training. Compared with Codex, RoboX raises GPT-6-Astra's zero-shot success from 75.8% to 90.0% across four simulators and from 60.0% to 88.0% on a real robot. RoboX further improves the effectiveness of end-to-end RL, yielding success-rate gains of 21.6 percentage points (pp) on in-distribution tasks and 7.4 pp on unseen-category tasks, compared with 8.5 pp and 2.9 pp under Claude Code, respectively.",
+    "category": "AI scientific research",
+    "source": "arXiv",
+    "published": "2026-12-29T16:38:38Z",
+    "updated": "2026-12-29T16:38:38Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46910v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46910v1"
+      }
+    ],
+    "score": 63,
+    "infographic": {
+      "key_insight": "RoboX keeps perception-to-action decisions inside one trainable vision-language model while scaffolding robot interaction to improve zero-shot manipulation and end-to-end reinforcement learning.",
+      "engineering_relevance": "Robot-focused execution scaffolds can improve manipulation reliability and training efficiency without delegating key decisions to specialist models.",
+      "method": [
+        "Closed-loop planning updates actions from fresh observations.",
+        "Batched geometric tools and feedback-driven skills support efficient execution.",
+        "Handoff-aligned trajectory segments support long-trajectory RL training."
+      ],
+      "evidence_signal": "The abstract reports zero-shot success rising from 75.8% to 90.0% across four simulators and from 60.0% to 88.0% on a real robot versus Codex; RL gains were 21.6 percentage points in-distribution and 7.4 on unseen categories, versus Claude Code’s 8.5 and 2.9.",
+      "watch_item": "The abstract does not specify evaluation sample sizes, uncertainty, or real-robot task diversity, limiting assessment of robustness and transfer.",
+      "hashtags": [
+        "#RobotManipulation",
+        "#VisionLanguageModels",
+        "#ReinforcementLearning",
+        "#EmbodiedAI",
+        "#Robotics"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-robox_scaffolding_end_to_end_training_for_robot_manipulation_agents",
+      "paper_title": "RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents",
+      "paper_date": "2026-12-29",
+      "paper_category": "AI scientific research",
+      "generated_at": "2026-12-30T20:37:22",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-discovering_explicit_mechanics_formulations_with_agentic_ai",
+    "arxiv_id": "2612.46805v1",
+    "date": "2026-12-29",
+    "title": "Discovering explicit mechanics formulations with agentic AI",
+    "authors": "Chang Sun, Zhaoyang Hu, Daijun Hu, Hou Yi Chia, Wentao Yan",
+    "abstract": "Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across eight diverse mechanics problems through a common process of inquiry. Drawing on established domain knowledge and high-fidelity numerical evidence, the agents autonomously conduct controlled numerical experiments to diagnose omitted mechanisms, derive distinct mathematical formulations ranging from analytical relations to coupled boundary-value problems and state-evolution laws, and delineate their limits of validity. The resulting explicit formulations substantially outperform classical approximations, rival or surpass recent specialized methods and approach or match the accuracy of simulation-based methods across multiple regimes. These findings suggest that the process of model discovery itself can generalize across diverse physical regimes, revealing the potential of agentic AI to transform computational science from solving prescribed problems to constructing reusable scientific knowledge.",
+    "category": "AI Scientists and Research Agents",
+    "source": "arXiv",
+    "published": "2026-12-29T15:33:30Z",
+    "updated": "2026-12-29T15:33:30Z",
+    "primary_category": "cs.CE",
+    "categories": [
+      "cs.CE",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.46805v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.46805v1"
+      }
+    ],
+    "score": 63,
+    "infographic": {
+      "key_insight": "AI agents used a common discovery process across eight mechanics problems to construct explicit formulations of physical responses.",
+      "engineering_relevance": "Reusable, physically grounded formulations could improve engineering predictions without relying exclusively on high-fidelity simulations.",
+      "method": [
+        "Combine established domain knowledge with high-fidelity numerical evidence.",
+        "Run controlled numerical experiments to identify omitted physical mechanisms.",
+        "Derive mathematical formulations and delineate their validity limits."
+      ],
+      "evidence_signal": "Across eight problems, the abstract reports substantial improvements over classical approximations, competitive or superior performance against recent specialized methods, and accuracy approaching or matching simulation-based methods in multiple regimes.",
+      "watch_item": "Generalization beyond the eight studied problems remains unestablished, and each formulation requires validation within its intended physical regime.",
+      "hashtags": [
+        "#AgenticAI",
+        "#ComputationalMechanics",
+        "#ScientificDiscovery",
+        "#PhysicsBasedModeling",
+        "#AIForScience"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-discovering_explicit_mechanics_formulations_with_agentic_ai",
+      "paper_title": "Discovering explicit mechanics formulations with agentic AI",
+      "paper_date": "2026-12-29",
+      "paper_category": "AI Scientists and Research Agents",
+      "generated_at": "2026-12-30T20:37:25",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-29-arxiv-bridging_perceptual_and_analytic_dynamics_via_function_alignment",
+    "arxiv_id": "2612.47187v1",
+    "date": "2026-12-29",
+    "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+    "authors": "Yuxuan Wu, Gus Xia",
+    "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive biases. We study how to preserve these functions while sharing information across representations. We consider two temporally paired representations of a physical process: high-dimensional perceptual observations and analytic states that capture physical regularities. We learn the perceptual dynamics from data and specify the analytic dynamics through explicit rules. We propose bidirectional function alignment, coupling the two predictors through independently trained adapters. Each adapter allows one predictor to use the other's history to correct errors it would otherwise make in isolation. Given an initial sequence of paired observations and states, the two predictors generate their respective trajectories without further observations. Each prediction then becomes part of the history on which both predictors rely. We analyze when a shared feature space constrains joint prediction and how errors propagate through this feedback loop. Across four settings ranging from controlled simulations to real-world storm nowcasting, the aligned predictors achieve lower mean and final-step errors in both domains than two unified baselines. By disabling each direction in turn, we show that a predictor can benefit from the corrections it supplies. We call for a broader view of multimodal alignment that encompasses both the representations of a process and the functions that predict its evolution.",
+    "category": "Modeling and Simulation",
+    "source": "arXiv",
+    "published": "2026-12-29T18:59:37Z",
+    "updated": "2026-12-29T18:59:37Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.47187v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.47187v1"
+      }
+    ],
+    "score": 60,
+    "infographic": {
+      "key_insight": "Bidirectional function alignment lets perceptual and analytic predictors share corrective information while preserving their distinct structures and inductive biases.",
+      "engineering_relevance": "The approach offers a way to couple learned observation dynamics with explicit physical rules for forecasting without forcing both into a shared predictive model.",
+      "method": [
+        "Learn perceptual dynamics from data and specify analytic dynamics through explicit rules.",
+        "Connect the predictors using independently trained adapters that enable corrections from each other's histories.",
+        "Roll out both trajectories from an initial paired sequence, feeding predictions back into both histories."
+      ],
+      "evidence_signal": "Across four settings spanning controlled simulations and real-world storm nowcasting, aligned predictors achieved lower mean and final-step errors in both domains than two unified baselines.",
+      "watch_item": "Recursive feedback can propagate prediction errors, making rollout stability an important implementation concern.",
+      "hashtags": [
+        "#FunctionAlignment",
+        "#MultimodalLearning",
+        "#DynamicalSystems",
+        "#PhysicsInformedAI",
+        "#ScientificMachineLearning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-29-arxiv-bridging_perceptual_and_analytic_dynamics_via_function_alignment",
+      "paper_title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "paper_date": "2026-12-29",
+      "paper_category": "Modeling and Simulation",
+      "generated_at": "2026-12-30T20:37:27",
+      "generator": "openai"
+    }
+  }
+]

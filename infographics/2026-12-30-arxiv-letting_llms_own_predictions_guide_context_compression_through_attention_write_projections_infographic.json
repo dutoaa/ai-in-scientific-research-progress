@@ -1,0 +1,26 @@
+{
+  "key_insight": "Context compression improves when sentence importance reflects how attention writes align with the model’s own predicted next token, rather than attention strength alone.",
+  "engineering_relevance": "WriteAlign offers training-free context compression that can reduce time to first token while preserving task-relevant information.",
+  "method": [
+    "Project attention writes onto the gradient of the most likely next token’s log probability with respect to the LM-head input.",
+    "Sum absolute projections across heads and layers to retain evidence of either sign without cancellation.",
+    "Score using one prefill per context window, without backpropagation or decoding."
+  ],
+  "evidence_signal": "At a 1,500-token budget, WriteAlign-4B ranks first on LongBench with two of three readers; with Qwen2.5-7B-Instruct on 4K–32K inputs, it reduces mean end-to-end TTFT by 15% and scores 37.23 versus 36.61 for full context.",
+  "watch_item": "The reported gains depend on reader and evaluation setting; validate compression quality and end-to-end latency on the intended workload.",
+  "hashtags": [
+    "#ContextCompression",
+    "#LLMInference",
+    "#WriteAlign",
+    "#LongContext",
+    "#EfficientAI"
+  ],
+  "model": "gpt-6.1-sol",
+  "service_tier": "ultrafast",
+  "paper_id": "2026-12-30-arxiv-letting_llms_own_predictions_guide_context_compression_through_attention_write_projections",
+  "paper_title": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
+  "paper_date": "2026-12-30",
+  "paper_category": "AI scientific research",
+  "generated_at": "2026-12-31T20:49:41",
+  "generator": "openai"
+}
