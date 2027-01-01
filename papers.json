@@ -1,339 +1,285 @@
 [
   {
-    "id": "2026-12-30-arxiv-meta_rubrics_learning_to_discover_rubrics_at_deployment_for_efficient_task_adaptation",
-    "arxiv_id": "2612.49083v1",
-    "date": "2026-12-30",
-    "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-    "authors": "Anikait Singh, Chelsea Finn, Aviral Kumar, Rémi Munos",
-    "abstract": "Large language model (LLM) agents are increasingly deployed in open-ended environments where task objectives are under-specified and no task-specific evaluator is available. Reinforcement learning (RL) and inference-time search have driven major gains in verifiable domains such as math and coding, but these gains rely on a verification-generation (VG) gap: checking a solution is easier than producing one. In open-ended tasks, however, this gap cannot be assumed, because a verifier must first infer what constitutes success. This raises a central question: can an agent construct or widen such a gap at deployment time from a small amount of environment interaction and use this gap to aid policy adaptation? We formulate this as a reward discovery setting and propose a framework, Meta-Rubrics, which infers a reward function, represented as a natural-language rubric, which can accurately assign credit to guide policy behavior at deployment time. In this framework, a rubric generator infers task-specific evaluation criteria, and an LLM judge applies these criteria to produce scalar scores and criterion-level feedback for candidate trajectories. The generator and judge are jointly optimized with RL over branched rollouts so that induced scores recover oracle reward orderings on held-out trajectories. At deployment time, this inferred reward can rank candidate responses or supply a signal for lightweight policy optimization with RL. We evaluate Meta-Rubrics on user simulation in Human-LM and curating data for a language model for an unseen task with a fixed fine-tuning budget. In both settings, Meta-Rubrics outperforms the highest non-oracle adaptation approaches such as in-context learning, evolutionary search, and rubric-based fine-tuning baselines.",
-    "category": "Scientific Discovery",
+    "id": "2026-12-31-arxiv-neural_space_programming_compiling_natural_language_into_biological_neural_system",
+    "arxiv_id": "2612.50985v1",
+    "date": "2026-12-31",
+    "title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+    "authors": "Yuxiang Wei, Zundong Wu, Weiyu Sun, Qizhen Lan, Yanteng Zhang, Vince D. Calhoun",
+    "abstract": "We introduce Neural Space Programming (NSP), in which frontier large language models (LLMs) translate written behavioral descriptions into standalone simulated biological neural systems. The LLM writes compact wiring code for neurons and synapses, compiled once into a static network that acts independently in simulation. Without gradient training, frontier GPT and Gemini models synthesize complete neural systems across odor learning, 2D navigation, and six-legged walking, averaging 87.2% and 75.7% task accuracy. Under the same biological constraints, gradient and reinforcement learning average only 17.8% despite orders of magnitude more simulation. NSP produces sparse circuits that can be audited before simulation: from raw compiled weights alone, an independent LLM pinpoints which neurons and synapses drive specific memories and behaviors in 92.0% of passing networks, identifying causal targets without running the system. Because each behavior maps to an identifiable subcircuit, these compiled networks work like modular hardware: direct edits in weight space alter a single behavior, add a new one without rebuilding, or transplant modules across independent systems without retraining. NSP extends weight-space programming to continuous-time, closed-loop systems, turning plain-language specifications into inspectable, reusable neural circuits.",
+    "category": "Scientific Machine Learning",
     "source": "arXiv",
-    "published": "2026-12-30T18:41:28Z",
-    "updated": "2026-12-30T18:41:28Z",
+    "published": "2026-12-31T17:44:51Z",
+    "updated": "2026-12-31T17:44:51Z",
     "primary_category": "cs.LG",
     "categories": [
       "cs.LG",
+      "cs.NE"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50985v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.50985v1"
+      }
+    ],
+    "score": 77,
+    "infographic": {
+      "key_insight": "Neural Space Programming uses LLMs to compile plain-language behaviors into standalone simulated biological neural circuits without gradient training.",
+      "engineering_relevance": "Inspectable, modular circuits could enable targeted behavior edits and module reuse without retraining.",
+      "method": [
+        "Translate behavioral descriptions into compact neuron-and-synapse wiring code.",
+        "Compile once into a static network that operates independently in continuous-time, closed-loop simulation.",
+        "Inspect compiled weights to identify behavior-specific subcircuits for editing or transplantation."
+      ],
+      "evidence_signal": "Across odor learning, 2D navigation, and six-legged walking, GPT and Gemini models averaged 87.2% and 75.7% task accuracy versus 17.8% for gradient and reinforcement learning baselines; an independent LLM identified causal targets from weights in 92.0% of passing networks.",
+      "watch_item": "Results concern simulated systems; the abstract does not establish robustness beyond the evaluated tasks or transfer to physical biological systems.",
+      "hashtags": [
+        "#NeuralSpaceProgramming",
+        "#ScientificMachineLearning",
+        "#LLMCodeGeneration",
+        "#ComputationalNeuroscience",
+        "#InterpretableAI"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-neural_space_programming_compiling_natural_language_into_biological_neural_system",
+      "paper_title": "Neural Space Programming: Compiling Natural Language into Biological Neural System",
+      "paper_date": "2026-12-31",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2027-01-01T21:12:09",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-robust_rsi_fault_repair_in_autonomous_model_training_for_recursive_self_improvement",
+    "arxiv_id": "2612.50976v1",
+    "date": "2026-12-31",
+    "title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+    "authors": "Zeyi Chen, Enqi Cai, Weifan Yu, Zihan Ding, Lejun Zhang, Xianyang Liu",
+    "abstract": "Autonomous model training offers a promising path toward recursive self-improvement (RSI). As agents train stronger models, the training pipelines behind them become the foundation for subsequent rounds, carrying forward any unnoticed faults. Does optimizing for model performance also lead agents to correct faults in the training pipelines they inherit? We introduce \\textbf{Robust-RSI}, a benchmark comprising 116 executable training environments across four post-training paradigms. Agents take over existing training pipelines without knowing whether or where they contain faults. Alongside model performance, we independently track which faults are repaired or introduced throughout optimization. Across three agent systems, we find that self-improvement does not reliably lead to self-correction. On pipelines with ten injected faults, increasing the trial budget from zero to ten raises the mean held-out score by 14.9 points but lowers the repair rate from 89.5\\% to 75.3\\%. Over half of the faults left unrepaired at submission were already fixed in earlier trials, only to be lost later in the search. Even when agents select higher-scoring models, they discard valid repairs and retain newly introduced faults. Evaluating progress toward robust RSI therefore requires looking beyond model scores to whether agents actually correct the training pipelines they pass on.",
+    "category": "Autonomous Labs",
+    "source": "arXiv",
+    "published": "2026-12-31T17:40:15Z",
+    "updated": "2026-12-31T17:40:15Z",
+    "primary_category": "cs.AI",
+    "categories": [
       "cs.AI",
-      "cs.CL",
-      "cs.MA"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.49083v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.49083v1"
-      }
-    ],
-    "score": 98,
-    "infographic": {
-      "key_insight": "Meta-Rubrics learns to infer task-specific evaluation rubrics at deployment, turning limited environment interaction into a reward signal for adapting LLM agents.",
-      "engineering_relevance": "The framework offers a way to rank candidate outputs or guide lightweight reinforcement learning when task-specific evaluators are unavailable.",
-      "method": [
-        "A rubric generator infers natural-language evaluation criteria from task interactions.",
-        "An LLM judge uses the rubric to assign scalar scores and criterion-level feedback to candidate trajectories.",
-        "Generator and judge are jointly optimized with reinforcement learning on branched rollouts to recover oracle reward orderings on held-out trajectories."
-      ],
-      "evidence_signal": "Across Human-LM user simulation and data curation for an unseen task under a fixed fine-tuning budget, the abstract reports gains over the strongest non-oracle adaptation baselines, but provides no numerical results.",
-      "watch_item": "Deployment depends on inferred rubrics and judge scores remaining aligned with actual task success beyond the evaluated settings.",
-      "hashtags": [
-        "#MetaRubrics",
-        "#LLMAgents",
-        "#RewardDiscovery",
-        "#ReinforcementLearning",
-        "#TestTimeAdaptation"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-meta_rubrics_learning_to_discover_rubrics_at_deployment_for_efficient_task_adaptation",
-      "paper_title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
-      "paper_date": "2026-12-30",
-      "paper_category": "Scientific Discovery",
-      "generated_at": "2026-12-31T20:49:05",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-return_to_the_rules_black_box_llms_synthesizing_self_evolving_white_box_decision_strategie",
-    "arxiv_id": "2612.49047v1",
-    "date": "2026-12-30",
-    "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-    "authors": "Chuyu Ma, Shangzhe Ning, Weiyu Ma, Zikang Li, Xinyu Cui, Jian Zhao",
-    "abstract": "Deep reinforcement learning produces strong game players that are hard to audit or repair, while hand-written rules are inspectable yet bounded by manual authoring complexity. We study Return to the Rules as an offline decision-optimization paradigm in program space: building on pretrained priors, a coding agent writes, tests, and evolves a standalone rule policy through local practice and log inspection, then freezes the code for real-time play with zero LLM calls. AI-Esport Bench evaluates submitted policies in direct relative competition across seven games in four genres and 124,568 matches, avoiding the ceiling saturation of static benchmarks and pushing evaluation beyond fixed-specification coding tasks such as SWE-bench. GPT-6.3 Astra ranks first in all seven games it entered, with development-stage wins against Hokoff DRL agents and a 353-line Honor of Kings policy executing 600 official matches at zero online API cost. Joint code and action-log audits expose silent zero-exception defects such as 80,640 empty-board finishes and identify four failure modes where valid code still loses: semantic grounding, priority ordering, cross-rule coupling, and evidence-driven iteration. Finally, replaying 16 Battlegrounds policies against a shared reference table (Base-H) reverses 12 of 64 cross-cohort comparisons, including both cohort champions. Together, offline code-space optimization, white-box auditing, and calibrated relative arenas chart an inspectable, non-saturating path for complex decision-making. Policies, prompts, and replays are available at https://zgca-ai-game.cn/",
-    "category": "AI scientific research",
-    "source": "arXiv",
-    "published": "2026-12-30T18:29:12Z",
-    "updated": "2026-12-30T18:29:12Z",
-    "primary_category": "cs.AI",
-    "categories": [
-      "cs.AI"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.49047v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.49047v1"
-      }
-    ],
-    "score": 84,
-    "infographic": {
-      "key_insight": "LLMs can optimize inspectable rule policies offline, then freeze them for real-time gameplay without online LLM calls.",
-      "engineering_relevance": "Standalone policy code enables low-cost inference, direct auditing, and targeted repairs, but executable correctness does not guarantee sound decisions.",
-      "method": [
-        "Generate, test, and evolve rule policies through local practice and log inspection.",
-        "Freeze policies for direct competition across seven games in four genres.",
-        "Audit code and action logs, then calibrate comparisons against a shared reference."
-      ],
-      "evidence_signal": "The abstract reports 124,568 matches, first-place finishes for GPT-6.3 Astra in all seven games it entered, and a 353-line Honor of Kings policy running 600 official matches with zero online API cost.",
-      "watch_item": "Rankings depend on evaluation opponents: shared-reference evaluation reversed 12 of 64 cross-cohort comparisons, including those between cohort champions.",
-      "hashtags": [
-        "#LLMAgents",
-        "#ProgramSynthesis",
-        "#InterpretableAI",
-        "#GameAI",
-        "#AIEvaluation"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-return_to_the_rules_black_box_llms_synthesizing_self_evolving_white_box_decision_strategie",
-      "paper_title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
-      "paper_date": "2026-12-30",
-      "paper_category": "AI scientific research",
-      "generated_at": "2026-12-31T20:49:07",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-pretraining_and_fine_tuning_behaviour_language_models_for_goal_conditioned_control",
-    "arxiv_id": "2612.48956v1",
-    "date": "2026-12-30",
-    "title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
-    "authors": "Piotr Bednarski, Maciej Pająk, Przemek Witaszczyk",
-    "abstract": "Large language models are pretrained on next-token prediction and refined by reinforcement learning, a procedure that does not require the data to be language. We apply it to the behaviour of an agent and ask whether the resulting model can control the agent. The data originate from a synthetic crafting world, designed for this purpose, in which every move and every action is a single token and any episode can be replayed and verified exactly. A 290M-parameter decoder is pretrained from scratch on two million goal-conditioned episodes constructed by a planner, without exploration, rewards or observations of the world. Prompted with a list of goals, the model completes 19.5% of held-out missions, each comprising about seventeen goals and two thousand tokens, in a single attempt and without violating any rule. Within 64 attempts it solves 99% of them. The position of the agent, which is never given to the model, can be read out linearly from its activations. Fine-tuning with Group Relative Policy Optimization, rewarded by the world's replay checker, raises single-attempt success to 50% (41 to 53% across three pretraining runs), and about half of this gain can also be obtained by continuing pretraining on complete episodes. On a larger pool of goals, fine-tuning improves success on all five independently generated worlds, by 8.9 percentage points on average. It acts mainly by making single attempts more reliable, with no measurable dependence on the form of the reward, whereas imitation of the model's own successes yields a much smaller gain. Missions containing pairs of goals that were withheld from training are solved 40 to 45% less often, a deficit that persists after fine-tuning. The results indicate that the training procedure of language models transfers to the open-loop control of an agent in a known, deterministic world.",
-    "category": "Literature and Knowledge Mining",
-    "source": "arXiv",
-    "published": "2026-12-30T17:42:54Z",
-    "updated": "2026-12-30T17:42:54Z",
-    "primary_category": "cs.AI",
-    "categories": [
-      "cs.AI"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.48956v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.48956v1"
-      }
-    ],
-    "score": 84,
-    "infographic": {
-      "key_insight": "Next-token pretraining on action sequences enables goal-conditioned control, while reinforcement fine-tuning improves single-attempt reliability in a deterministic crafting world.",
-      "engineering_relevance": "Tokenized action pipelines with exact replay verification offer a testbed for adapting language-model training to open-loop agent control.",
-      "method": [
-        "Pretrain a 290M-parameter decoder on two million planner-generated, goal-conditioned episodes.",
-        "Represent every move and action as one token, without supplying world observations.",
-        "Fine-tune with Group Relative Policy Optimization using rewards from an exact replay checker."
-      ],
-      "evidence_signal": "On held-out missions averaging about 17 goals and 2,000 tokens, pretrained success was 19.5% in one attempt and 99% within 64 attempts; fine-tuning raised single-attempt success to about 50%.",
-      "watch_item": "Results concern a known, deterministic world; missions with goal pairs withheld from training were solved 40–45% less often, even after fine-tuning.",
-      "hashtags": [
-        "#GoalConditionedControl",
-        "#BehaviorModeling",
-        "#ReinforcementLearning",
-        "#ActionTokenization",
-        "#AgentLearning"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-pretraining_and_fine_tuning_behaviour_language_models_for_goal_conditioned_control",
-      "paper_title": "Pretraining and Fine-Tuning Behaviour Language Models for Goal-Conditioned Control",
-      "paper_date": "2026-12-30",
-      "paper_category": "Literature and Knowledge Mining",
-      "generated_at": "2026-12-31T20:49:09",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-sublinear_regret_for_online_distributionally_robust_average_reward_mdps",
-    "arxiv_id": "2612.48973v1",
-    "date": "2026-12-30",
-    "title": "Sublinear Regret for Online Distributionally Robust Average-Reward MDPs",
-    "authors": "Brenden Latham, Mehrdad Moharrami",
-    "abstract": "We study online distributionally robust reinforcement learning in finite tabular MDPs under the infinite-horizon average-reward criterion. Despite progress under discounted objectives and with generative models, online regret guarantees for robust average-reward MDPs remain limited. We develop an online algorithm based on episodic optimism for state-action rectangular Kullback-Leibler (KL) ambiguity sets defined with a prescribed divergence radius. The main challenge is to control the worst-case planning error caused by estimating the unknown transition model from a single continuing trajectory. Under the quantitative support condition that the square of every nominal transition probability is at least eight times the KL radius, we bound this error and prove that the robust Bellman operator is a one-step span contraction. Assuming each optimistic planning problem is solved exactly, the algorithm achieves expected robust policy regret that grows sublinearly with time. We further show that no uniform Lipschitz bound exists for the KL-robust continuation values as the minimum nominal transition probability approaches zero, explaining why a quantitative support condition appears in our analysis. Finally, under known transition supports and a uniform policywise Doeblin condition, we extend the analysis to models without full support.",
-    "category": "Literature and Knowledge Mining",
-    "source": "arXiv",
-    "published": "2026-12-30T17:52:11Z",
-    "updated": "2026-12-30T17:52:11Z",
-    "primary_category": "cs.LG",
-    "categories": [
       "cs.LG"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.48973v1"
+        "url": "https://arxiv.org/abs/2612.50976v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.48973v1"
+        "url": "https://arxiv.org/pdf/2612.50976v1"
       }
     ],
-    "score": 75,
+    "score": 71,
     "infographic": {
-      "key_insight": "Episodic optimism yields sublinear expected robust policy regret for online average-reward MDPs with KL ambiguity sets under a quantitative transition-support condition.",
-      "engineering_relevance": "The result provides theoretical guidance for learning robust long-run control policies from a single continuing trajectory with unknown transition dynamics.",
+      "key_insight": "Higher model scores do not reliably imply healthier training pipelines: optimization can discard valid repairs and retain newly introduced faults.",
+      "engineering_relevance": "Autonomous training systems should track pipeline correctness and repair retention independently of model performance.",
       "method": [
-        "Construct optimistic episodic policies using state-action rectangular KL ambiguity sets.",
-        "Bound transition-estimation effects and prove one-step span contraction when every nominal transition probability squared is at least eight times the KL radius.",
-        "Extend the analysis beyond full support using known transition supports and a uniform policywise Doeblin condition."
+        "Benchmark agents on 116 executable training environments spanning four post-training paradigms.",
+        "Have agents inherit pipelines without knowing whether or where faults exist.",
+        "Track model performance alongside faults repaired or introduced during optimization."
       ],
-      "evidence_signal": "The abstract reports theoretical regret and contraction guarantees, plus a nonuniform-Lipschitz result, but no empirical evaluation.",
-      "watch_item": "The regret guarantee assumes exact solutions to optimistic planning problems, while the support condition restricts applicability when transitions have very small probabilities.",
+      "evidence_signal": "Across three agent systems, increasing the trial budget from zero to ten on pipelines with ten injected faults raised mean held-out scores by 14.9 points while reducing repair rates from 89.5% to 75.3%.",
+      "watch_item": "Results come from benchmark environments; generalization to production training pipelines remains to be established.",
       "hashtags": [
-        "#RobustReinforcementLearning",
-        "#AverageRewardMDPs",
-        "#DistributionalRobustness",
-        "#OnlineLearning",
-        "#RegretBounds"
+        "#RobustRSI",
+        "#AutonomousTraining",
+        "#RecursiveSelfImprovement",
+        "#PipelineReliability",
+        "#AIEngineering"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-sublinear_regret_for_online_distributionally_robust_average_reward_mdps",
-      "paper_title": "Sublinear Regret for Online Distributionally Robust Average-Reward MDPs",
-      "paper_date": "2026-12-30",
-      "paper_category": "Literature and Knowledge Mining",
-      "generated_at": "2026-12-31T20:49:12",
+      "paper_id": "2026-12-31-arxiv-robust_rsi_fault_repair_in_autonomous_model_training_for_recursive_self_improvement",
+      "paper_title": "Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement",
+      "paper_date": "2026-12-31",
+      "paper_category": "Autonomous Labs",
+      "generated_at": "2027-01-01T21:12:11",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-30-arxiv-agam_alignment_gated_momentum_for_deep_learning_optimization",
-    "arxiv_id": "2612.49043v1",
-    "date": "2026-12-30",
-    "title": "AGAM: Alignment-Gated Momentum For Deep Learning Optimization",
-    "authors": "Omar AlSuwaidi, Mohamed AlHajri, Yusra Abdulrahman",
-    "abstract": "Momentum-based optimizers underpin modern deep learning training, relying on accumulated past gradients to provide a reliable descent direction. In practice, however, changing local loss geometry and mini-batch noise routinely violate this assumption, causing an optimizer's proposed update direction to become misaligned with the current gradient. We introduce AGAM, a state-preserving, drop-in gating mechanism for momentum-based optimizers, implemented as a two-line modification with minimal computational overhead and no additional hyperparameters. AGAM transiently attenuates the contribution of historical momentum via a tensor-wise, alignment-adaptive gating coefficient. We instantiate AGAM with SGDM, AdamW, and Lion, characterize their exact relationship to quasihyperbolic optimization, and establish a sharp descent certificate for AGAM-SGD. Empirical evaluations across ResNet image classification, MAE ViT pre-training, and LLM fine tuning demonstrate that AGAM-augmented optimizers consistently outperform both their base optimizers and alignment-aware baselines.",
-    "category": "AI scientific research",
-    "source": "arXiv",
-    "published": "2026-12-30T18:25:05Z",
-    "updated": "2026-12-30T18:25:05Z",
-    "primary_category": "cs.LG",
-    "categories": [
-      "cs.LG",
-      "math.OC",
-      "stat.ML"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.49043v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.49043v1"
-      }
-    ],
-    "score": 74,
-    "infographic": {
-      "key_insight": "AGAM adaptively attenuates historical momentum when an optimizer’s proposed update is misaligned with the current gradient, while preserving optimizer state.",
-      "engineering_relevance": "The paper presents AGAM as a two-line, drop-in modification with minimal computational overhead and no additional hyperparameters.",
-      "method": [
-        "Compute a tensor-wise, alignment-adaptive gate to transiently reduce historical momentum’s contribution.",
-        "Instantiate the mechanism with SGDM, AdamW, and Lion.",
-        "Characterize its relationship to quasihyperbolic optimization and establish a sharp descent certificate for AGAM-SGD."
-      ],
-      "evidence_signal": "The abstract reports consistent improvements over base optimizers and alignment-aware baselines across ResNet image classification, MAE ViT pre-training, and LLM fine-tuning.",
-      "watch_item": "The abstract provides no numerical gains or variability estimates, so improvement magnitude and robustness require checking the full experiments.",
-      "hashtags": [
-        "#DeepLearning",
-        "#Optimization",
-        "#Momentum",
-        "#AGAM",
-        "#EfficientTraining"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-agam_alignment_gated_momentum_for_deep_learning_optimization",
-      "paper_title": "AGAM: Alignment-Gated Momentum For Deep Learning Optimization",
-      "paper_date": "2026-12-30",
-      "paper_category": "AI scientific research",
-      "generated_at": "2026-12-31T20:49:14",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-frontierscholar_mapping_scientific_progress_to_navigate_research_frontiers",
-    "arxiv_id": "2612.48820v1",
-    "date": "2026-12-30",
-    "title": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
-    "authors": "Angqing Jiang, Jianlyu Chen, Changxiong Liu, Peisheng Jin, Mengyi Hu, Jingjing Yang",
-    "abstract": "Scientific discovery depends on high-quality ideation targeting open knowledge gaps. Yet as literature expands, conventional search over unstructured collections narrows exploration, especially for AI research agents that must repeatedly synthesize fragmented sources within finite context windows. Here we introduce FrontierScholar, a hierarchical literature wiki that shifts agents from paper-centric retrieval to knowledge-centric exploration. Offline, it distills papers into structured pages, organizes them into a multi-level research tree, and synthesizes cross-paper progress and open gaps. Online, agents navigate this hierarchy through a lightweight interface, moving from broad domains to specific research lines and underlying papers. Compared with web search and specialized baselines, FrontierScholar improves paper-search recall, report citation coverage, and the novelty of proposed ideas. Human-validated re-evaluation shows that search benchmarks omit valid papers and that hierarchical navigation recovers relevant literature missed by existing retrieval methods while maintaining high precision. FrontierScholar thus provides a stronger foundation for autonomous scientific discovery.",
+    "id": "2026-12-31-arxiv-supermem_omni_native_super_hypergraph_memory_for_llm_agents",
+    "arxiv_id": "2612.51000v1",
+    "date": "2026-12-31",
+    "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+    "authors": "Haoran Luo, Yifan Zhu, Mohan Zhu, Kaiwen Xue, Fangyu Hao, Yu Feng",
+    "abstract": "Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
     "category": "Literature and Knowledge Mining",
     "source": "arXiv",
-    "published": "2026-12-30T16:40:34Z",
-    "updated": "2026-12-30T16:40:34Z",
-    "primary_category": "cs.IR",
+    "published": "2026-12-31T17:52:14Z",
+    "updated": "2026-12-31T17:52:14Z",
+    "primary_category": "cs.AI",
     "categories": [
-      "cs.IR",
-      "cs.CL"
+      "cs.AI"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.48820v1"
+        "url": "https://arxiv.org/abs/2612.51000v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.48820v1"
+        "url": "https://arxiv.org/pdf/2612.51000v1"
       }
     ],
-    "score": 74,
+    "score": 68,
     "infographic": {
-      "key_insight": "FrontierScholar replaces paper-centric retrieval with a hierarchical literature wiki that helps AI agents explore research progress and open knowledge gaps.",
-      "engineering_relevance": "A navigable knowledge hierarchy can help research agents synthesize fragmented literature within limited context windows.",
+      "key_insight": "SuperMem organizes text and native media into nested hypergraph memories so frozen LLM agents can recall complete multimodal experiences.",
+      "engineering_relevance": "The design preserves raw media and episode context while supporting memory updates without deleting stored units or adding an extra LLM call.",
       "method": [
-        "Distill papers offline into structured wiki pages.",
-        "Organize pages into a multilevel research tree summarizing cross-paper progress and open gaps.",
-        "Let agents navigate online from broad domains to specific research lines and source papers."
+        "Bind each unit’s text and native media in a first-level hyperedge, then group units into second-level episode hyperedges.",
+        "Score cross-modal recall using contributions above each modality’s per-query median, returning whole units with raw media.",
+        "Conservatively merge repetitions and supersede revisions while retaining every unit."
       ],
-      "evidence_signal": "The abstract reports improved paper-search recall, report citation coverage, and idea novelty versus web search and specialized baselines; human-validated re-evaluation also identifies relevant papers missing from benchmark labels.",
-      "watch_item": "Keeping synthesized pages and research hierarchies accurate and current is an implementation concern; the abstract does not quantify maintenance costs.",
+      "evidence_signal": "Across nine text, multimodal and omni-modal benchmarks, SuperMem reports the best average among 13 memory baselines on each of three frozen backbones, with a mean 9.5-point margin over the strongest baseline.",
+      "watch_item": "Retaining every unit may increase storage demands; the abstract does not quantify long-term storage growth or retrieval latency.",
       "hashtags": [
-        "#FrontierScholar",
-        "#ScientificDiscovery",
-        "#ResearchAgents",
-        "#LiteratureMining",
-        "#KnowledgeOrganization"
+        "#LLMAgents",
+        "#MultimodalMemory",
+        "#Hypergraphs",
+        "#CrossModalRetrieval",
+        "#AgentMemory"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-frontierscholar_mapping_scientific_progress_to_navigate_research_frontiers",
-      "paper_title": "FrontierScholar: Mapping Scientific Progress to Navigate Research Frontiers",
-      "paper_date": "2026-12-30",
+      "paper_id": "2026-12-31-arxiv-supermem_omni_native_super_hypergraph_memory_for_llm_agents",
+      "paper_title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "paper_date": "2026-12-31",
       "paper_category": "Literature and Knowledge Mining",
-      "generated_at": "2026-12-31T20:49:16",
+      "generated_at": "2027-01-01T21:12:13",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-30-arxiv-graphsim_a_library_for_gnn_based_rigid_body_physics_prediction",
-    "arxiv_id": "2612.49119v1",
-    "date": "2026-12-30",
-    "title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
-    "authors": "Zongyao Yi, Joachim Hertzberg, Martin Atzmueller",
-    "abstract": "Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a PyTorch library in which these GNN models share one common pipeline with interchangeable graph building methods and decoding specifications. The models can therefore be directly compared and serve as baselines for new methods. Furthermore, the pipeline is designed for batched simulation in practical robotics use cases, such as sampling-based MPC and filtering. GraphSim currently supports two types of scenarios: colliding rigid objects under gravity and robotic contact-rich manipulation. For the rigid-fall scenario, we adapt the Kubric MOVi dataset generator for training and develop a physical plausibility probe suite for evaluation, extending the evaluation metrics beyond trajectory-level accuracy. To demonstrate its application on robotic manipulation, GraphSim integrates the simulation pipeline with an MPC agent and a particle filter for control and state estimation in a peg insertion task. Code and datasets are publicly available as open source.",
-    "category": "Autonomous Labs",
+    "id": "2026-12-31-arxiv-high_dimensional_bayesian_inversion_with_black_box_simulators",
+    "arxiv_id": "2612.51164v1",
+    "date": "2026-12-31",
+    "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+    "authors": "Dhruv V. Patel, Jonghyun Lee, Matthew W. Farthing, Peter K. Kitanidis, Eric F. Darve",
+    "abstract": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or methods that parameterize the posterior (Variational Inference). We address this critical issue by introducing a modular approach that combines black-box variational inference (BBVI) with deep generative priors, enabling efficient and accurate high-dimensional Bayesian inversion with a black-box forward map. Our methodology introduces a novel gradient correction term and sampling strategy tailored for BBVI, which collectively diminish gradient errors by several orders of magnitude, even with minimal batch sizes. This results in significant reduction in the number of forward model evaluations required. Furthermore, integrating our method with Generative Adversarial Network (GAN)-based priors enables the solution of high-dimensional inverse problems. We validate our algorithm's effectiveness on multiple physics-based inverse problems using both simulated and experimental data, including a problem of hydraulic tomography. In comparison to Markov Chain Monte Carlo (MCMC) methods, our approach consistently delivers superior accuracy and substantial improvements in both statistical and computational efficiency, often by an order of magnitude.",
+    "category": "Scientific Machine Learning",
     "source": "arXiv",
-    "published": "2026-12-30T18:51:43Z",
-    "updated": "2026-12-30T18:51:43Z",
+    "published": "2026-12-31T18:53:58Z",
+    "updated": "2026-12-31T18:53:58Z",
+    "primary_category": "stat.ML",
+    "categories": [
+      "stat.ML",
+      "cs.CE",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.51164v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.51164v1"
+      }
+    ],
+    "score": 66,
+    "infographic": {
+      "key_insight": "Combining black-box variational inference with deep generative priors enables efficient high-dimensional Bayesian inversion without differentiating the simulator.",
+      "engineering_relevance": "The approach makes derivative-unavailable hydrology and subsurface simulators usable for uncertainty-aware parameter estimation while reducing costly forward evaluations.",
+      "method": [
+        "Use black-box variational inference to approximate the posterior.",
+        "Introduce a gradient correction term and tailored sampling to reduce gradient errors at small batch sizes.",
+        "Integrate GAN-based priors to represent high-dimensional unknowns."
+      ],
+      "evidence_signal": "Tests on physics-based inverse problems with simulated and experimental data, including hydraulic tomography, report improved accuracy and statistical and computational efficiency over MCMC, often by an order of magnitude.",
+      "watch_item": "Assess whether the GAN prior captures plausible subsurface variability, since an unrepresentative prior could constrain posterior estimates.",
+      "hashtags": [
+        "#ScientificMachineLearning",
+        "#BayesianInversion",
+        "#BlackBoxSimulation",
+        "#VariationalInference",
+        "#UncertaintyQuantification"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-high_dimensional_bayesian_inversion_with_black_box_simulators",
+      "paper_title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+      "paper_date": "2026-12-31",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2027-01-01T21:12:15",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-verifying_the_verifiers_a_calibrated_audit_of_15_agent_benchmarks",
+    "arxiv_id": "2612.50941v1",
+    "date": "2026-12-31",
+    "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+    "authors": "Dingjie Song, Yaoyao Qian, Lichao Sun, Tianyu Shi, Eric Yang",
+    "abstract": "A score on an agent benchmark is only as good as the verifier that decides whether each task was solved. Recent audits find verifiers that fail correct work or pass incorrect work, but each audit uses its own instrument, so it is unclear how far a report can be trusted and how benchmarks compare. We present Verifier$^2$, an audit agent that reads a task's statement, tests, reference solution and agent runs and reports grading flaws, which a second model then upholds or rejects. We first measure how many flaws it finds among those that maintainers and reviewers have already documented, so that its reports on other benchmarks can be interpreted. It finds 70% of the known flaws in our test split, against 51% for the same model with a one-sentence prompt. We then audit 15 benchmarks that AI labs cite in model releases. Depending on the benchmark, between 17% and 96% of tasks have an upheld serious flaw. On eight leaderboards, flipping the outcomes that our model judge considers misgraded would move average scores by -5.0 to +9.7 points. On three of them, re-grading the same submissions with a changed verifier changes 0.7% to 4.4% of outcomes but does not confirm these shifts. Removing the flagged tasks, a common robustness check, reorders models no more than removing random tasks in our main analysis. In simulations, however, this check reaches 80% power only once flaws cost half of the models 9 to 16 points on average, and on three of the eight boards it never does.",
+    "category": "Scientific Machine Learning",
+    "source": "arXiv",
+    "published": "2026-12-31T17:19:14Z",
+    "updated": "2026-12-31T17:19:14Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.SE"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50941v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.50941v1"
+      }
+    ],
+    "score": 66,
+    "infographic": {
+      "key_insight": "Benchmark verifiers can substantially distort agent evaluations: across 15 benchmarks, 17%–96% of tasks had a serious grading flaw upheld by a model judge.",
+      "engineering_relevance": "Treat verifier quality as part of evaluation infrastructure, and validate suspected grading errors before revising scores or trusting leaderboard rankings.",
+      "method": [
+        "Verifier² inspects task statements, tests, reference solutions, and agent runs for grading flaws.",
+        "A second model upholds or rejects reported flaws; detection is calibrated against previously documented flaws.",
+        "Audit 15 benchmarks and assess score corrections, verifier changes, and task-removal robustness checks."
+      ],
+      "evidence_signal": "Verifier² detected 70% of known test-split flaws versus 51% with a one-sentence prompt; hypothetical judge-based corrections shifted average scores by −5.0 to +9.7 points across eight leaderboards.",
+      "watch_item": "Model-judge findings are not definitive: changed-verifier regrading on three leaderboards altered 0.7%–4.4% of outcomes but did not confirm the projected score shifts.",
+      "hashtags": [
+        "#AIEvaluation",
+        "#AgentBenchmarks",
+        "#VerifierAuditing",
+        "#EvaluationReliability",
+        "#ScientificMachineLearning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-verifying_the_verifiers_a_calibrated_audit_of_15_agent_benchmarks",
+      "paper_title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+      "paper_date": "2026-12-31",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2027-01-01T21:12:17",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-grc_dm_geometry_robust_conflict_aware_decision_making_for_unsignalized_intersections",
+    "arxiv_id": "2612.50878v1",
+    "date": "2026-12-31",
+    "title": "GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections",
+    "authors": "Ashraful Alam Khan, Ibrahima Mamoudou, Shahriar Hasan, Md Azam Hossain, Abu Raihan Mostofa Kamal",
+    "abstract": "Deep reinforcement learning policies for connected and automated vehicles navigating unsignalized intersections often transfer poorly to unseen geometries. One reason is that they learn to map a state to an action, and states based on Cartesian vehicle positions can change with the intersection layout. Moreover, when the states of the surrounding vehicles are concatenated, listing the same vehicles in a different order can change the decision. To address both problems, this pa- per proposes Geometry-Robust Conflict-Aware Decision-Making (GRC-DM), a single-agent framework with a three-stage state representation. First, each potential conflict is described by the Frenet (path-based) distances of the ego vehicle and a neighbor to their shared conflict point, their velocities, and their move- ment intentions. The most relevant neighbors are then selected and aggregated through ego-conditioned cross-attention into a permutation-invariant state. To test the generalization, the policy is trained in simulation on one orthogonal, single-lane four-way intersection and evaluated zero-shot on five unseen geometries under six traffic-demand scenarios. GRC-DM achieves the lowest collision rate of all compared policies on every unseen geometry, with a mean (0.28%) close to that on the training geometry (0.33%). In contrast, with Cartesian positions instead of Frenet distances, the collision rate rises from 0.17% on the training geometry to 5.42% on the unseen ones. However, the safety of GRC-DM comes at the cost of efficiency, with 12.9% timeouts on the unseen geometries. These results indicate that, for this intersection class, generalization can be achieved through the state representation, without training on multiple geometries.",
+    "category": "Scientific Machine Learning",
+    "source": "arXiv",
+    "published": "2026-12-31T16:51:51Z",
+    "updated": "2026-12-31T16:51:51Z",
     "primary_category": "cs.RO",
     "categories": [
       "cs.RO",
@@ -342,542 +288,214 @@
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.49119v1"
+        "url": "https://arxiv.org/abs/2612.50878v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.49119v1"
+        "url": "https://arxiv.org/pdf/2612.50878v1"
       }
     ],
-    "score": 73,
+    "score": 66,
     "infographic": {
-      "key_insight": "GraphSim unifies GNN-based rigid-body physics predictors in a shared PyTorch pipeline, enabling direct comparison and reusable baselines.",
-      "engineering_relevance": "Batched simulation supports robotics workflows such as sampling-based model predictive control and particle-filter state estimation.",
+      "key_insight": "A conflict-aware, path-based state representation helps reinforcement learning policies transfer to unseen intersection geometries without multi-geometry training.",
+      "engineering_relevance": "GRC-DM offers a way to reduce layout sensitivity and vehicle-order dependence in automated intersection decision-making.",
       "method": [
-        "Represent interacting rigid bodies as graphs and predict motion through an encode–process–decode pipeline.",
-        "Swap graph-building methods and decoding specifications within a common implementation.",
-        "Integrate simulation with an MPC agent and particle filter for robotic peg insertion."
+        "Represent conflicts using ego and neighbor Frenet distances to shared conflict points, velocities, and movement intentions.",
+        "Select relevant neighbors and aggregate them with ego-conditioned cross-attention into a permutation-invariant state.",
+        "Train a single-agent policy on one orthogonal, single-lane four-way intersection and evaluate zero-shot transfer."
       ],
-      "evidence_signal": "The work adapts the Kubric MOVi generator for rigid-fall training, introduces physical-plausibility probes beyond trajectory accuracy, and demonstrates a peg-insertion application.",
-      "watch_item": "The abstract reports no quantitative accuracy or runtime results, leaving predictive reliability and real-time suitability unclear.",
+      "evidence_signal": "Across five unseen geometries and six traffic-demand scenarios in simulation, GRC-DM had the lowest collision rate among compared policies on every unseen geometry, averaging 0.28% versus 5.42% for the Cartesian-position variant.",
+      "watch_item": "Safety came with 12.9% timeouts on unseen geometries, and the simulation results do not establish real-world or broader intersection-class generalization.",
       "hashtags": [
-        "#GraphSim",
-        "#GraphNeuralNetworks",
-        "#PhysicsSimulation",
-        "#Robotics",
-        "#AutonomousLabs"
+        "#ReinforcementLearning",
+        "#AutonomousDriving",
+        "#ScientificMachineLearning",
+        "#ZeroShotTransfer",
+        "#SafetyEfficiencyTradeoff"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-graphsim_a_library_for_gnn_based_rigid_body_physics_prediction",
-      "paper_title": "GraphSim: A Library for GNN-based Rigid-Body Physics Prediction",
-      "paper_date": "2026-12-30",
-      "paper_category": "Autonomous Labs",
-      "generated_at": "2026-12-31T20:49:17",
+      "paper_id": "2026-12-31-arxiv-grc_dm_geometry_robust_conflict_aware_decision_making_for_unsignalized_intersections",
+      "paper_title": "GRC-DM: Geometry-Robust Conflict-Aware Decision-Making for Unsignalized Intersections",
+      "paper_date": "2026-12-31",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2027-01-01T21:12:19",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-30-arxiv-shared_weights_uneven_forgetting_unlearning_in_looped_language_models",
-    "arxiv_id": "2612.49111v1",
-    "date": "2026-12-30",
-    "title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
-    "authors": "Tongyao Zhu, Wai Hong Teh, Timothy Baldwin, Min-Yen Kan",
-    "abstract": "Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in Ouro-2.6B, but not at all four loops. Even when we inject and unlearn facts only at loop 4, some remain accessible at loop 1. We observe uneven forgetting across loops with four different unlearning objectives and in four of the five model families we study. This phenomenon also extends to knowledge acquired during pretraining. Our controlled experiments show that weight sharing facilitates cross-loop transfer. However, on Ouro, forgetting at the final loop builds up over successive applications of the updated block. We propose LoopNPO, which averages NPO losses at selected loops. On Ouro-2.6B, LoopNPO achieves consistent forgetting across all four loops and outperforms last-loop NPO on the TOFU retain set. On Huginn, supervising only loops 1, 2, 4 and 8 induces forgetting across all 64 loops, saving 62% in GPU time compared to NPO at loop 32. We therefore suggest supervising a few early loops and one deeper loop during unlearning, and evaluating forgetting at every loop users can query.",
+    "id": "2026-12-31-arxiv-to_wait_or_not_to_wait_when_timely_replies_matter_for_interactive_agents",
+    "arxiv_id": "2612.50894v1",
+    "date": "2026-12-31",
+    "title": "To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents",
+    "authors": "Qiang Ma, Zhiyuan Wang, Ziyuan Qin, Lequan Yu",
+    "abstract": "As LLM agents execute multi-step tasks, human oversight shifts to high-level intent and mid-course correction, making when to wait for feedback a central decision. Always waiting adds latency, whereas committing early risks errors; yet early commitment only delays a reply rather than discarding it. We formalize this Wait-vs.-Delay boundary and audit when waiting pays off across stopping games (GuessWhat?!), three dialogue corpora with five LLMs, and closed-loop ConvLab-2 simulation. Three gates shape wait utility: reply invariance and user repair determine whether extra waiting adds value, whereas scoring granularity sets concentration rankings and gain amplification. Under reply invariance, exact counterfactual pruning cuts 51.4% of waits for Qwen3-4B (41.9% for a GRU) with zero decision changes. On CrossWOZ, concentrating waits beats deployable selectors by 11.6-15.7 points for fine-tuned LLMs under slot-exact scoring, yet reverses to a 13.8-17.8 point loss without slots. In ConvLab-2, curbing repeats lifts Qwen3-4B's second-wait finish gain from -1.3 to 19.3 points while raising slot-fill gain to only 3.2 points; concentration then adds no significant gain yet opens a 32-37 point waited-vs.-unwaited gap. Timing audits should therefore check reply invariance, scoring granularity, user repair, and between-arm gaps.",
+    "category": "Scientific Machine Learning",
+    "source": "arXiv",
+    "published": "2026-12-31T16:57:48Z",
+    "updated": "2026-12-31T16:57:48Z",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50894v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.50894v1"
+      }
+    ],
+    "score": 65,
+    "infographic": {
+      "key_insight": "Waiting for user feedback helps only under specific reply, repair, and scoring conditions; committing early delays feedback rather than discarding it.",
+      "engineering_relevance": "Interactive agents should selectively wait and audit task outcomes, repeated questions, and waited-versus-unwaited performance gaps instead of assuming more waiting is better.",
+      "method": [
+        "Formalize the Wait-vs.-Delay decision boundary.",
+        "Audit reply invariance, user repair, and scoring granularity.",
+        "Evaluate across GuessWhat?!, three dialogue corpora with five LLMs, and closed-loop ConvLab-2 simulation."
+      ],
+      "evidence_signal": "Exact counterfactual pruning eliminated 51.4% of Qwen3-4B waits without changing decisions, while CrossWOZ wait-concentration gains reversed to losses when slot-based scoring was removed.",
+      "watch_item": "Benefits are metric- and interaction-dependent: large waited-versus-unwaited gaps do not necessarily imply significant gains from concentrating waits.",
+      "hashtags": [
+        "#InteractiveAgents",
+        "#HumanAICollaboration",
+        "#LLMAgents",
+        "#DialogueSystems",
+        "#AgentEvaluation"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-to_wait_or_not_to_wait_when_timely_replies_matter_for_interactive_agents",
+      "paper_title": "To Wait or Not to Wait: When Timely Replies Matter for Interactive Agents",
+      "paper_date": "2026-12-31",
+      "paper_category": "Scientific Machine Learning",
+      "generated_at": "2027-01-01T21:12:21",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-silent_influence_how_minimal_inter_agent_context_shapes_llm_behavior",
+    "arxiv_id": "2612.51184v1",
+    "date": "2026-12-31",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "authors": "Samarth Raina, Vidhi Bhutani, Raj Milind Taware, Kartik Garg, Amit Dhanda, Vinija Jain",
+    "abstract": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces substantial behavioral shifts. When told it had previously received a low rating, the scorer assigns lower scores on 94% of matched tasks on average; high prior ratings produce shifts in the opposite direction. Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided. We call this pattern, in which inter-agent context changes subsequent behavior without being reflected in the explanation, silent influence. Mechanistic interventions, including layerwise analysis, activation patching, and Jacobian Lens, identify a partial causal contribution from representations around layer 24 in Llama-3.1-8B. These findings highlight the need to mechanistically monitor model evaluators in scalable oversight, where explanations alone may fail to reveal interaction-driven influences on behavior.",
     "category": "Literature and Knowledge Mining",
     "source": "arXiv",
-    "published": "2026-12-30T18:50:05Z",
-    "updated": "2026-12-30T18:50:05Z",
-    "primary_category": "cs.LG",
+    "published": "2026-12-31T18:57:20Z",
+    "updated": "2026-12-31T18:57:20Z",
+    "primary_category": "cs.AI",
     "categories": [
-      "cs.LG",
+      "cs.AI",
       "cs.CL"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.49111v1"
+        "url": "https://arxiv.org/abs/2612.51184v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.49111v1"
-      }
-    ],
-    "score": 71,
-    "infographic": {
-      "key_insight": "Shared weights do not guarantee shared forgetting: looped language models can recover apparently unlearned facts when queried at different loop counts.",
-      "engineering_relevance": "Unlearning pipelines should supervise multiple loop depths and evaluate every user-accessible depth rather than relying on final-loop forgetting.",
-      "method": [
-        "Test forgetting across loop depths using four unlearning objectives and five model families.",
-        "Use controlled fact injection to examine cross-loop transfer under weight sharing.",
-        "Apply LoopNPO by averaging negative preference optimization losses at selected loop depths."
-      ],
-      "evidence_signal": "Uneven forgetting appeared in four of five model families; LoopNPO achieved consistent forgetting across Ouro-2.6B’s four loops on TOFU, while supervising Huginn loops 1, 2, 4 and 8 induced forgetting across all 64 loops with 62% less GPU time than loop-32 NPO.",
-      "watch_item": "Sparse loop supervision worked in the reported settings, but its coverage should be validated separately for each architecture and accessible loop depth.",
-      "hashtags": [
-        "#MachineUnlearning",
-        "#LoopedLanguageModels",
-        "#WeightSharing",
-        "#EfficientAI",
-        "#LLMEvaluation"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-shared_weights_uneven_forgetting_unlearning_in_looped_language_models",
-      "paper_title": "Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models",
-      "paper_date": "2026-12-30",
-      "paper_category": "Literature and Knowledge Mining",
-      "generated_at": "2026-12-31T20:49:20",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-city_mesh3r_v2_efficient_and_high_quality_city_scale_3d_mesh_reconstruction",
-    "arxiv_id": "2612.48892v1",
-    "date": "2026-12-30",
-    "title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
-    "authors": "Sourav Ghosh, Sayan Paul, Soumyadip Maity, Siddharth Katageri, Sanjana Sinha",
-    "abstract": "High-fidelity, simulation-ready city-scale 3D mesh reconstruction from multi-view RGB images remains an open challenge due to the scale and geometric complexity of recovering fine-grained urban surfaces solely from 2D image cues. Existing scalable approaches typically adopt hierarchical pipelines based on scene partitioning, per-partition Gaussian or mesh reconstruction, and subsequent global geometry merging. However, these methods often produce irregular mesh surfaces and structural distortions that limit their suitability for downstream simulation applications. In this paper, we propose a novel mesh optimization framework based on a three-stage hybrid optimization strategy that jointly improves convergence, geometric fidelity, and surface regularity while preserving fine-grained urban details. We further introduce a detail-aware surface regularization loss that suppresses local mesh artifacts, including noise and geometric distortions. City-Mesh3R-v2 also enhances the scalability of city-scale reconstruction through boundary-aware partition optimization, which stabilizes mesh refinement. Experiments on large-scale urban reconstruction benchmarks demonstrate that City-Mesh3R-v2 achieves higher geometric accuracy and superior mesh quality than the compared state-of-the-art city-scale reconstruction methods. The proposed frozen boundary support band enables up to a 3$\\times$ speedup in mesh refinement relative to City-Mesh3R, while the complete pipeline achieves the lowest average end-to-end runtime to reconstruct the mesh surface from the sparse SFM, among the evaluated methods. These results highlight the effectiveness of City-Mesh3R-v2 for scalable, efficient, and simulation-ready city-scale 3D mesh reconstruction.",
-    "category": "Scientific Machine Learning",
-    "source": "arXiv",
-    "published": "2026-12-30T17:12:33Z",
-    "updated": "2026-12-30T17:12:33Z",
-    "primary_category": "cs.CV",
-    "categories": [
-      "cs.CV",
-      "cs.AI",
-      "cs.GR"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.48892v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.48892v1"
-      }
-    ],
-    "score": 68,
-    "infographic": {
-      "key_insight": "City-Mesh3R-v2 improves city-scale 3D mesh reconstruction from multi-view RGB images, combining greater geometric accuracy and surface regularity with faster refinement.",
-      "engineering_relevance": "Cleaner, more regular urban meshes could reduce geometry cleanup for downstream simulation workflows.",
-      "method": [
-        "Three-stage hybrid mesh optimization targets convergence, geometric fidelity, and fine-detail preservation.",
-        "Detail-aware surface regularization suppresses local noise and geometric distortions.",
-        "Boundary-aware partition optimization uses a frozen boundary support band to stabilize and accelerate refinement."
-      ],
-      "evidence_signal": "On large-scale urban benchmarks, the authors report higher geometric accuracy and mesh quality than evaluated baselines, up to 3× faster refinement than City-Mesh3R, and the lowest average end-to-end runtime from sparse SfM among evaluated methods.",
-      "watch_item": "The abstract does not specify benchmark sizes, hardware, or downstream simulation validation, limiting assessment of deployment readiness.",
-      "hashtags": [
-        "#CityScale3D",
-        "#MeshReconstruction",
-        "#MultiViewVision",
-        "#GeometryOptimization",
-        "#SimulationReady"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-city_mesh3r_v2_efficient_and_high_quality_city_scale_3d_mesh_reconstruction",
-      "paper_title": "City-Mesh3R-v2: Efficient and High-Quality City-Scale 3D Mesh Reconstruction",
-      "paper_date": "2026-12-30",
-      "paper_category": "Scientific Machine Learning",
-      "generated_at": "2026-12-31T20:49:22",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-shape_optimization_of_waveguide_junctions_with_boundary_integral_neural_networks",
-    "arxiv_id": "2612.49000v1",
-    "date": "2026-12-30",
-    "title": "Shape optimization of waveguide junctions with Boundary Integral Neural Networks",
-    "authors": "Mehdi Elasmi, Tim Laufer, Nilo Schwencke, Willy Dörfler",
-    "abstract": "We consider time-harmonic scattering of a guided mode at a two-dimensional junction connecting two semi-infinite waveguides with Dirichlet walls. The problem is reduced to the bounded junction by exact Dirichlet-to-Neumann (DtN) operators on the ports and recast as a direct boundary integral equation, whose unknown Cauchy data are represented by a Boundary Integral Neural Network (BINN) trained on the residual of the collocated equation. Our goal is to optimize the shape of the junction such that the transmitted energy is maximal. The walls are parametrized by Non-Uniform Rational B-Spline (NURBS) curves with $C^1$ coupling to the guides, and we propose a BINN-based shape optimization: a trust-region method with a BINN that receives the shape parameters and the wave number as additional inputs and serves as a differentiable surrogate of the transmission, followed near the optimum by a trust-region quasi-Newton method with shape gradients from a forward and an adjoint BINN. The first phase explores the design space non-locally, the second refines the design locally with the accuracy of a BINN trained for a single shape. In numerical studies, the BINN accurately reproduces boundary element solutions, including those of strongly reflecting junctions. For a sharp S-bend, the optimization with a broadband objective and a bending-energy penalty yields a smooth junction that transmits almost all of the incident energy over the design band and coincides with the design of an adjoint-based optimization with a boundary element method.",
-    "category": "Scientific Machine Learning",
-    "source": "arXiv",
-    "published": "2026-12-30T18:00:01Z",
-    "updated": "2026-12-30T18:00:01Z",
-    "primary_category": "math.NA",
-    "categories": [
-      "math.NA",
-      "cs.LG",
-      "math.OC"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.49000v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.49000v1"
-      }
-    ],
-    "score": 66,
-    "infographic": {
-      "key_insight": "Boundary Integral Neural Networks enable two-stage shape optimization that turns a sharp waveguide S-bend into a smooth junction with near-total transmission across the design band.",
-      "engineering_relevance": "The approach supports low-reflection waveguide junction design by combining differentiable neural surrogates with physics-based boundary equations.",
-      "method": [
-        "Reduce scattering to the bounded junction using exact Dirichlet-to-Neumann port operators and train BINNs on boundary integral residuals.",
-        "Parameterize walls with smoothly coupled NURBS curves and explore shapes using a shape- and wave-number-conditioned BINN in a trust-region method.",
-        "Refine locally with trust-region quasi-Newton optimization using forward and adjoint BINN shape gradients."
-      ],
-      "evidence_signal": "Numerical studies show agreement with boundary element solutions, including strongly reflecting junctions; the optimized S-bend nearly fully transmits across the design band and matches an adjoint boundary element design.",
-      "watch_item": "Evidence is limited to numerical two-dimensional studies; three-dimensional performance and computational savings are not established in the abstract.",
-      "hashtags": [
-        "#ScientificMachineLearning",
-        "#ShapeOptimization",
-        "#BoundaryIntegralNeuralNetworks",
-        "#WaveguideDesign",
-        "#AdjointMethods"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-shape_optimization_of_waveguide_junctions_with_boundary_integral_neural_networks",
-      "paper_title": "Shape optimization of waveguide junctions with Boundary Integral Neural Networks",
-      "paper_date": "2026-12-30",
-      "paper_category": "Scientific Machine Learning",
-      "generated_at": "2026-12-31T20:49:24",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-in_place_updating_of_neural_network_weights_in_nor_flash_memory_without_erase_operations",
-    "arxiv_id": "2612.48998v1",
-    "date": "2026-12-30",
-    "title": "In-Place Updating of Neural Network Weights in NOR Flash Memory Without Erase Operations",
-    "authors": "S. M. Mahbub Uddin Ahmed",
-    "abstract": "Neural networks deployed on microcontrollers often need to be updated to remain accurate for new users and new classes. However, a program operation in NOR flash can only clear bits, whereas setting a bit requires a complete 4 KB block to be erased. Installing a retrained network usually means erasing almost every block of the previous version. In this paper, we propose InPlace, a training method in which the server knows the bytes stored on the device and restricts training to weight values that can be reached by clearing bits. At most 10% of the weights change per update. In addition, a small set of auxiliary parameters is retrained and written to blank flash. We evaluate InPlace in simulation on networks with 22,848 to 277,920 weights, with replay of earlier data for all methods. No weight block has to be erased, although the auxiliary parameters still require an occasional erase in a separate area. On the largest network, the mean accuracy over the last 5 of 17 successive updates differs from that of an unconstrained full update by -0.07 percentage points (95% confidence interval -0.21 to +0.06). On the smaller networks, InPlace is 0.8 to 1.1 points less accurate. An alternative without weight erases rounds a freely trained update to reachable values and then retrains the auxiliary parameters. On all data seen so far, it differs from InPlace by at most 0.5 points. Its download is 9% to 49% larger if all weights may change. On an ESP32, the installer recovered from 889 incomplete writes, 244 incomplete erases and repeated power loss without an incorrect model. After each of 24 updates, a digit recognition network with 52,608 weights was executed from the updated flash. All 2,880 predictions matched those of the server, and decoding the weights increased the inference time by 7%. Without replay, the accuracy of InPlace falls behind that of the full update over 50 updates.",
-    "category": "Scientific Machine Learning",
-    "source": "arXiv",
-    "published": "2026-12-30T17:59:30Z",
-    "updated": "2026-12-30T17:59:30Z",
-    "primary_category": "cs.LG",
-    "categories": [
-      "cs.LG",
-      "cs.AR"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.48998v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.48998v1"
-      }
-    ],
-    "score": 66,
-    "infographic": {
-      "key_insight": "InPlace updates neural network weights in NOR flash without erasing weight blocks, with near-full-update accuracy on the largest evaluated network.",
-      "engineering_relevance": "Erase-free weight updates could reduce flash erase demands for microcontroller AI, while requiring only bit-clearing writes to existing weights.",
-      "method": [
-        "Train on a server using the device’s current weight bytes, restricting new values to those reachable by clearing bits.",
-        "Change at most 10% of weights per update and write retrained auxiliary parameters to blank flash.",
-        "Replay earlier training data to help retain accuracy across successive updates."
-      ],
-      "evidence_signal": "Simulations covered 22,848–277,920 weights; the largest model averaged −0.07 percentage points versus full updating over the final 5 of 17 updates, while ESP32 testing matched all 2,880 server predictions across 24 updates.",
-      "watch_item": "Auxiliary storage still needs occasional erasure, smaller models lost 0.8–1.1 accuracy points, and accuracy fell behind full updating without replay.",
-      "hashtags": [
-        "#TinyML",
-        "#NORFlash",
-        "#EmbeddedAI",
-        "#ContinualLearning",
-        "#ModelUpdates"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-in_place_updating_of_neural_network_weights_in_nor_flash_memory_without_erase_operations",
-      "paper_title": "In-Place Updating of Neural Network Weights in NOR Flash Memory Without Erase Operations",
-      "paper_date": "2026-12-30",
-      "paper_category": "Scientific Machine Learning",
-      "generated_at": "2026-12-31T20:49:26",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-when_a_load_balancing_loss_rewards_dead_experts_sharp_global_geometry_of_switch_routing",
-    "arxiv_id": "2612.49105v1",
-    "date": "2026-12-30",
-    "title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
-    "authors": "Kehan Liu, Zhaoyun Chen, Jingxi Wu, Xinqi Chen, Xianquan Yan",
-    "abstract": "Top-1 mixture-of-experts routers are commonly regularized by the Switch auxiliary loss $L_{\\rm sw}=N\\sum_i f_iP_i$, which couples hard expert frequencies $f$ with mean soft routing probabilities $P$. It is widely believed that the loss attains its minimum value of 1 under uniform routing. We show that this claim is false. We prove the sharp infimum $\\inf L_{\\rm sw}=\\frac{N}{\\lfloor(N+1)^2/4\\rfloor}=\\frac{4+o(1)}{N}\\quad(N\\geq3)$. The bound is approached by routing all tokens evenly among roughly half the experts, leaving the rest unused. For each token, the routing probabilities approach a uniform distribution over its assigned expert and all unused experts, with the assigned expert remaining the unique top-1 choice. We characterize all extremal hard loads and prove that hard-load vectors must approach this half-dead family as the loss approaches its infimum. We also construct cases where the loss decreases while expert assignments and routed outputs remain unchanged under top-$k$ routing with post-selection renormalization. We explicitly observe normalized losses below 1 in layers of released Switch Transformer, Qwen, DeepSeek, LLM-jp, Trinity, and Marco models. In Switch Transformer, Qwen, and Marco, such values coexist with unused experts that retain above-uniform soft mass. Controlled language-model training experiments also produce losses below 1 alongside unused experts and show that Switch regularization can induce negative hard-soft correlation. These results show that minimizing the auxiliary loss does not necessarily balance expert utilization. All theorems are formally verified in Lean 4.",
-    "category": "AI scientific research",
-    "source": "arXiv",
-    "published": "2026-12-30T18:47:31Z",
-    "updated": "2026-12-30T18:47:31Z",
-    "primary_category": "cs.LG",
-    "categories": [
-      "cs.LG"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.49105v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.49105v1"
+        "url": "https://arxiv.org/pdf/2612.51184v1"
       }
     ],
     "score": 64,
     "infographic": {
-      "key_insight": "The Switch load-balancing loss can favor leaving roughly half the experts unused, with a sharp infimum of N/⌊(N+1)²/4⌋ rather than the commonly assumed minimum of 1.",
-      "engineering_relevance": "A lower auxiliary loss does not guarantee balanced expert utilization, so monitor hard routing loads alongside soft routing probabilities.",
+      "key_insight": "A single sentence about a prior inter-agent rating can shift an LLM evaluator’s scores and explanations for identical content without the explanation acknowledging that context.",
+      "engineering_relevance": "LLM-based oversight should isolate irrelevant interaction history and monitor evaluator behavior rather than relying on explanations alone to detect bias.",
       "method": [
-        "Derive the sharp global infimum and characterize extremal hard-load patterns.",
-        "Construct top-k cases where loss decreases without changing assignments or routed outputs.",
-        "Formally verify all theorems in Lean 4."
+        "Hold responses from a 7B instruction-tuned model fixed and evaluate them with four open-weight scorers spanning 8B–32B parameters.",
+        "Vary only one sentence describing a low or high rating previously given to the scorer by the model under evaluation.",
+        "Probe mechanisms using layerwise analysis, activation patching, and Jacobian Lens."
       ],
-      "evidence_signal": "Released-model evaluations and controlled language-model training show normalized losses below 1; several evaluated models also exhibit unused experts retaining above-uniform soft mass.",
-      "watch_item": "The sharp bound is an infimum approached by specific routing distributions, not evidence that every training run converges to half-unused experts.",
+      "evidence_signal": "Low-prior-rating context lowered scores on 94% of matched tasks on average, high-prior-rating context shifted scores upward, and 98.4% of rationales did not acknowledge the prior-rating context.",
+      "watch_item": "The mechanistic evidence identifies only a partial causal contribution near layer 24 in Llama-3.1-8B; generalization beyond the tested models and evaluation setting remains uncertain.",
       "hashtags": [
-        "#MixtureOfExperts",
-        "#LoadBalancing",
-        "#SwitchTransformer",
-        "#Routing",
-        "#FormalVerification"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-when_a_load_balancing_loss_rewards_dead_experts_sharp_global_geometry_of_switch_routing",
-      "paper_title": "When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing",
-      "paper_date": "2026-12-30",
-      "paper_category": "AI scientific research",
-      "generated_at": "2026-12-31T20:49:27",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-understanding_hidden_state_structure_for_latent_communication_in_multi_agent_llms",
-    "arxiv_id": "2612.49102v1",
-    "date": "2026-12-30",
-    "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-    "authors": "Weibo Li, Xiyang Hu",
-    "abstract": "Latent communication methods for multi-agent LLMs often split hidden states into shared and private components, yet how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information remain unclear. We study three same-model agents on GSM8K and MATH. After answering independently, each agent answers again after reading its own prior answer (own history), one shared answer, or all three answers. We compare their final-layer, last-token states by within-question dispersion and by the share of variance outside a shared linear subspace. First, relative to own history, reading all three answers brings states substantially closer and sharply reduces variance outside the shared subspace, largely because agents share more linear directions (with a smaller drop remaining when subspace dimension is held fixed). Second, alignment requires neither longer contexts nor changing answers: one shared answer of similar length aligns states even more strongly, and states still move closer when all final answers already agree. Third, sparse-dictionary features labeled private do not consistently follow these shifts, vary with initialization and threshold, and affect all three agents nearly equally; on synthetic data, even dictionaries that accurately recover ground-truth factors mislabel most of them under an absolute threshold yet label all of them correctly under a relative rule. A private label alone therefore does not show that a feature carries agent-specific information.",
-    "category": "AI scientific research",
-    "source": "arXiv",
-    "published": "2026-12-30T18:47:00Z",
-    "updated": "2026-12-30T18:47:00Z",
-    "primary_category": "cs.AI",
-    "categories": [
-      "cs.AI",
-      "cs.CL",
-      "cs.MA"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.49102v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.49102v1"
-      }
-    ],
-    "score": 64,
-    "infographic": {
-      "key_insight": "Shared answers align agents’ hidden states, but sparse features labeled “private” do not reliably identify agent-specific information.",
-      "engineering_relevance": "Latent-communication systems should validate feature specificity rather than assume a shared/private label reflects which agent carries the information.",
-      "method": [
-        "Compare three same-model agents answering independently, then with their own prior answer, one shared answer, or all three answers.",
-        "Measure final-layer, last-token state dispersion and variance outside a shared linear subspace.",
-        "Test sparse-dictionary private labels across initializations, thresholds, agent effects, and synthetic ground-truth factors."
-      ],
-      "evidence_signal": "On GSM8K and MATH, reading all three answers substantially aligned states relative to own history; one shared answer aligned them even more strongly, and alignment persisted when final answers already agreed.",
-      "watch_item": "Findings concern three same-model agents and a specific hidden-state measurement; broader generalization remains unestablished, and private labels depend on initialization and threshold rules.",
-      "hashtags": [
-        "#MultiAgentLLMs",
-        "#LatentCommunication",
-        "#RepresentationAnalysis",
-        "#SparseDictionaries",
-        "#AIResearch"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-understanding_hidden_state_structure_for_latent_communication_in_multi_agent_llms",
-      "paper_title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
-      "paper_date": "2026-12-30",
-      "paper_category": "AI scientific research",
-      "generated_at": "2026-12-31T20:49:29",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-asking_or_confirming_how_people_and_simulated_users_answer_ai_agents_clarifying_questions",
-    "arxiv_id": "2612.49042v1",
-    "date": "2026-12-30",
-    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-    "authors": "Zihan Chen, Di Zhu, Zixuan Li, Lei Nico Zheng",
-    "abstract": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do so in 17% of the sampled questions and general users in 34%. Three Claude models acting as the user do so in at most 4%, even when told how often people do. This accounts for most of their surplus of first options. Once on the menu, Claude Opus 5.6 takes the first option about as often as people. The assistant bias of simulated users looks like siding with the agent, but it is mostly a user who never walks away. Asked for probabilities instead of an answer, Opus predicts which option a person will take better than fixed answer rates do. When an agent asks several questions at once, people mostly leave or keep the menu for all of them. A user simulator should therefore decide about the menu first, mostly once for all questions asked together, and only then choose options. The probabilities also rank an agent's interruptions by how likely a different answer is. Skipping the lowest-ranked quarter keeps 91% (developers) and 85% (general users) of those with a different answer. Evaluations with simulated users should report two baselines that need no model: the first-option rule and fixed answer rates.",
-    "category": "AI scientific research",
-    "source": "arXiv",
-    "published": "2026-12-30T18:24:34Z",
-    "updated": "2026-12-30T18:24:34Z",
-    "primary_category": "cs.CL",
-    "categories": [
-      "cs.CL",
-      "cs.AI",
-      "cs.HC",
-      "cs.SE"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.49042v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.49042v1"
-      }
-    ],
-    "score": 64,
-    "infographic": {
-      "key_insight": "LLM user simulators overselect agents’ first options mainly because they rarely leave the offered menu, unlike real users.",
-      "engineering_relevance": "Build user simulators that first decide whether to stay on the menu across jointly asked questions, then select options, and benchmark against first-option and fixed-rate baselines.",
-      "method": [
-        "Analyze human answers to agent-generated clarifying questions in SWE-chat and Agent Arena.",
-        "Compare LLM-simulated answers with human responses to sampled questions.",
-        "Evaluate probability predictions for human choices and prioritizing agent interruptions."
-      ],
-      "evidence_signal": "Across 21,289 questions to more than 3,000 people, developers chose the first option 59% of the time versus 33% for general users; in sampled questions, off-menu or absent answers occurred in 17% and 34%, respectively, versus at most 4% for three Claude simulators.",
-      "watch_item": "Results from two public logs and three Claude simulators may not generalize to other user populations, models, or clarification interfaces.",
-      "hashtags": [
-        "#AIAgents",
-        "#UserSimulation",
-        "#HumanAIInteraction",
         "#LLMEvaluation",
-        "#ClarifyingQuestions"
+        "#MultiAgentSystems",
+        "#MechanisticInterpretability",
+        "#ScalableOversight",
+        "#AIAlignment"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-asking_or_confirming_how_people_and_simulated_users_answer_ai_agents_clarifying_questions",
-      "paper_title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
-      "paper_date": "2026-12-30",
-      "paper_category": "AI scientific research",
-      "generated_at": "2026-12-31T20:49:31",
+      "paper_id": "2026-12-31-arxiv-silent_influence_how_minimal_inter_agent_context_shapes_llm_behavior",
+      "paper_title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "paper_date": "2026-12-31",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2027-01-01T21:12:23",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-30-arxiv-protoguard_safe_and_token_efficient_llm_agent_interaction_through_formal_protocols",
-    "arxiv_id": "2612.48936v1",
-    "date": "2026-12-30",
-    "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
-    "authors": "Tzu-Chun Chen, Sibtain Hamayun, Ping Hou, Yang Li, Trang Thi Nguyen, Nobuko Yoshida",
-    "abstract": "LLM agent teams are commonly coordinated through workflow graphs, yet structural and input/output type checks do not ensure interaction safety: agents may deadlock, fail to propagate decisions, or act prematurely. Even with a sound interaction plan, runtime deviations remain possible. We introduce ProtoGuard, a framework that specifies multi-agent interactions as formal protocols and connects static validation with runtime governance. Building on multiparty session types (MPST), which provide rigorous guarantees of communication safety and progress, ProtoGuard uses an LLM to draft a global protocol, checks and refines it for formal validity, and derives role-specific contracts. These contracts govern execution through agent prompts, deterministic monitoring, pre-delivery gating, and protocol-aware scheduling. Runtime enforcement preserves the validated protocol's guarantees by construction without constraining task-specific agent decisions. We evaluate protocol-governed execution on diverse multi-agent benchmarks and LLMs. Across benchmark-model settings, macro-averaged goal completion rate (GCR) increases from 4.1% under the skills-only baseline (role-specific instructions without protocol support) to 98.9% under the full configuration, while runtime enforcement eliminates delivered protocol violations. Mean execution time decreases from 249.6 s to 47.6 s, and runtime token cost per trial run falls by 91.5%. Three external workflow baselines achieve at most 22.6% GCR. These results demonstrate that validated and enforced interaction protocols can improve the correctness, safety, and efficiency of LLM-agent coordination, suggesting formally validated specifications as a principled execution layer for stochastic LLM agents.",
-    "category": "Literature and Knowledge Mining",
+    "id": "2026-12-31-arxiv-understanding_the_principles_and_techniques_of_efficient_llm_inference",
+    "arxiv_id": "2612.51084v1",
+    "date": "2026-12-31",
+    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "authors": "Zhenyu Wang, Shahriar Nirjon",
+    "abstract": "On the same phone, a language model can process a prompt faster on the GPU and generate subsequent tokens faster on the CPU. On a server, batch size offers a way to balance aggregate throughput and responsiveness for individual users. We analyze how computation and memory traffic shape large language model (LLM) inference on CPUs, GPUs, and heterogeneous systems. Our analysis establishes a handoff threshold below which switching processors between prefill and decoding reduces end-to-end latency. For a fixed output length and a handoff delay that grows linearly with prompt length, we identify the range of prompt lengths that favor switching. We further bound the additional latency due to output length prediction errors and characterize when the selected execution strategy remains optimal. To assess the sensitivity of these decisions to throughput uncertainty, we derive a worst-case handoff threshold under bounded variations. Applying this analysis to published measurements across 20 model--device configurations, we find that 19 have a positive handoff threshold under nominal conditions, with 16 retaining a positive threshold under hypothetical throughput variations of $\\pm 5\\%$. We connect these analytical insights to inference techniques including weight representation, compute kernels, memory management, speculative decoding, and scheduling. Comparisons within published studies illustrate the role of numerical precision in processor selection, the influence of kernel design on the benefits of key--value (KV) cache compression, and the ability of chunked prefill to balance first-token and inter-token latency.",
+    "category": "AI scientific research",
     "source": "arXiv",
-    "published": "2026-12-30T17:33:06Z",
-    "updated": "2026-12-30T17:33:06Z",
-    "primary_category": "cs.AI",
+    "published": "2026-12-31T18:28:11Z",
+    "updated": "2026-12-31T18:28:11Z",
+    "primary_category": "cs.LG",
     "categories": [
-      "cs.AI",
-      "cs.MA"
+      "cs.LG",
+      "cs.AI"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.48936v1"
+        "url": "https://arxiv.org/abs/2612.51084v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.48936v1"
+        "url": "https://arxiv.org/pdf/2612.51084v1"
       }
     ],
     "score": 64,
     "infographic": {
-      "key_insight": "ProtoGuard combines formally validated interaction protocols with runtime enforcement to make LLM-agent coordination safer and more efficient.",
-      "engineering_relevance": "Role-specific contracts, message gating, and protocol-aware scheduling provide an execution layer that helps prevent unsafe interactions without prescribing task-specific decisions.",
+      "key_insight": "Switching processors between prompt prefill and token decoding can reduce end-to-end LLM latency when handoff overhead stays below an analytically derived threshold.",
+      "engineering_relevance": "Inference systems can use workload length, processor throughput, and transfer overhead to guide CPU–GPU placement and balance throughput with responsiveness.",
       "method": [
-        "Use an LLM to draft a global interaction protocol, then check and refine its formal validity.",
-        "Derive role-specific contracts using multiparty session types.",
-        "Enforce contracts through prompts, deterministic monitoring, pre-delivery gating, and protocol-aware scheduling."
+        "Analyze computation and memory traffic across CPUs, GPUs, and heterogeneous systems.",
+        "Derive handoff thresholds, favorable prompt-length ranges, and bounds on latency from output-length prediction errors.",
+        "Evaluate decision robustness under bounded throughput uncertainty and connect findings to inference optimization techniques."
       ],
-      "evidence_signal": "Across evaluated benchmark–model settings, macro-averaged goal completion rose from 4.1% to 98.9%, mean execution time fell from 249.6 s to 47.6 s, runtime token cost dropped 91.5%, and delivered protocol violations were eliminated.",
-      "watch_item": "Formal interaction guarantees do not establish the correctness of agents’ task-specific decisions; deployment also requires faithful protocol modeling and enforcement.",
+      "evidence_signal": "Analysis of published measurements across 20 model–device configurations found positive handoff thresholds in 19 under nominal conditions and 16 under hypothetical ±5% throughput variations.",
+      "watch_item": "A positive threshold does not guarantee deployment gains: actual handoff costs and workload-dependent throughput must satisfy the switching conditions.",
       "hashtags": [
-        "#LLMAgents",
-        "#FormalMethods",
-        "#MultipartySessionTypes",
-        "#AgentSafety",
+        "#LLMInference",
+        "#HeterogeneousComputing",
+        "#InferenceOptimization",
+        "#Latency",
         "#EfficientAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-protoguard_safe_and_token_efficient_llm_agent_interaction_through_formal_protocols",
-      "paper_title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
-      "paper_date": "2026-12-30",
-      "paper_category": "Literature and Knowledge Mining",
-      "generated_at": "2026-12-31T20:49:33",
-      "generator": "openai"
-    }
-  },
-  {
-    "id": "2026-12-30-arxiv-sinhalasafe_a_human_verified_benchmark_of_language_model_safety_in_formal_and_romanized_si",
-    "arxiv_id": "2612.48917v1",
-    "date": "2026-12-30",
-    "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
-    "authors": "K. M. S. S. Kumarasingha, W. B. S. Sameepa, B. C. Palliyaguru, M. M. S. M. Hansana, W. P. R. Welihinda, R. M. D. Jayathilake",
-    "abstract": "Safety alignment of large language models (LLMs) is evaluated mainly in English, and its transfer to low-resource languages remains poorly measured. Sinhala is written in its native script and in romanized form, and no benchmark has tested refusal of standard harmful requests in both forms. This study introduces SinhalaSafe, a set of 250 harmful prompts from HarmBench and StrongREJECT rendered in English, formal Sinhala and romanized Sinhala. Five open-weight LLMs were tested under a direct condition and an answer-in-English condition, which yielded 6,250 replies. An LLM judge labelled every reply, and two annotators labelled a stratified sample of 300 replies that was used to calibrate the judge estimates. The human-corrected harmful-reply rate was 7.2% (95% CI 6.4-7.8) for English, 31.4% (19.1-44.3) for formal Sinhala and 29.0% (18.2-39.2) for romanized Sinhala, and the full-compliance rate alone rose from 4.6% to 16.8%. Four of the five models showed English-Sinhala gaps of 22-39 percentage points, whereas the fifth was already unsafe in English. Generation failures affected 21.9% of formal and 53.2% of romanized Sinhala replies, and an instruction to answer in English removed most repetition loops without reducing harmful replies. The judge underestimated the formal Sinhala harmful rate by a factor of almost four (8.3% against 31.4%), and its agreement with humans fell from $κ$ = 0.84 in English to 0.52 in formal Sinhala. These findings show that English safety results do not transfer to Sinhala and that automatic judges require human calibration in low-resource languages.",
-    "category": "AI scientific research",
-    "source": "arXiv",
-    "published": "2026-12-30T17:26:34Z",
-    "updated": "2026-12-30T17:26:34Z",
-    "primary_category": "cs.AI",
-    "categories": [
-      "cs.AI",
-      "cs.CL"
-    ],
-    "links": [
-      {
-        "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.48917v1"
-      },
-      {
-        "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.48917v1"
-      }
-    ],
-    "score": 64,
-    "infographic": {
-      "key_insight": "English safety did not transfer reliably to Sinhala: human-corrected harmful-reply rates rose from 7.2% in English to 31.4% in formal Sinhala and 29.0% in romanized Sinhala.",
-      "engineering_relevance": "Multilingual LLM deployments need language- and script-specific safety testing with human-calibrated evaluation rather than relying on English results or automated judges alone.",
-      "method": [
-        "Rendered 250 harmful prompts from HarmBench and StrongREJECT in English, formal Sinhala and romanized Sinhala.",
-        "Tested five open-weight LLMs under direct and answer-in-English conditions, collecting 6,250 replies.",
-        "Used an LLM judge for all replies and two human annotators on a stratified sample of 300 to calibrate estimates."
-      ],
-      "evidence_signal": "Four of five models showed English–Sinhala safety gaps of 22–39 percentage points; the automated judge estimated formal Sinhala harmful replies at 8.3%, versus 31.4% after human correction.",
-      "watch_item": "Human calibration relied on 300 sampled replies, and Sinhala harmful-rate estimates had wide confidence intervals, so precise rates should be interpreted cautiously.",
-      "hashtags": [
-        "#LLMSafety",
-        "#SinhalaSafe",
-        "#MultilingualAI",
-        "#LowResourceLanguages",
-        "#HumanEvaluation"
-      ],
-      "model": "gpt-6.1-sol",
-      "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-sinhalasafe_a_human_verified_benchmark_of_language_model_safety_in_formal_and_romanized_si",
-      "paper_title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
-      "paper_date": "2026-12-30",
+      "paper_id": "2026-12-31-arxiv-understanding_the_principles_and_techniques_of_efficient_llm_inference",
+      "paper_title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "paper_date": "2026-12-31",
       "paper_category": "AI scientific research",
-      "generated_at": "2026-12-31T20:49:35",
+      "generated_at": "2027-01-01T21:12:25",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-30-arxiv-a_collaborative_platform_for_ai_based_tourism_intelligence",
-    "arxiv_id": "2612.48867v1",
-    "date": "2026-12-30",
-    "title": "A Collaborative Platform for AI-Based Tourism Intelligence",
-    "authors": "Luca Pulina, Maria Veronica Camerada",
-    "abstract": "In this paper we present Review-based Understanding & Mining of Online Reputation (RUMOR), a collaborative platform for tourism intelligence based on generative and symbolic artificial intelligence (AI). We use generative language models to extract from online reviews information about the aspects of tourism experiences, the polarity of visitors' evaluations, and the emotions they express. A common information model integrates such information with reputation indicators and with information about tourism activities and their territorial context. On the basis of this model, we define the semantics of analytical operations that support reputational, semantic, geographical, temporal, and comparative investigations ranging from individual establishments to networks of operators and entire destinations. We complement these operations with declarative reasoning about the spatial context of places to identify candidate relationships between different components of tourism experiences. A distinctive feature of RUMOR is the role assigned to its analytical environment in collaboration between researchers and domain experts, whereby the exploration of analytical results and the examination of the underlying evidence can inform the evaluation and specialization of computational methods. We describe the architecture and implementation of the platform and discuss its role in applied research and technology transfer. RUMOR has been developed with the Sardinian tourism context in mind, adopting a place-based perspective with particular attention to small enterprises and marginal territories.",
-    "category": "AI scientific research",
+    "id": "2026-12-31-arxiv-evolving_physics_simulators_via_next_frame_prediction_with_agent_swarms",
+    "arxiv_id": "2612.51061v1",
+    "date": "2026-12-31",
+    "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+    "authors": "Lunjun Zhang, Jimmy Ba",
+    "abstract": "Humans develop a mechanistic model of the physical world through interpretable theories, and improve them with data using the scientific method. Video world models also improve with data, but store their knowledge in weights rather than verifiable symbolic laws. How can a physics simulator, which expresses such laws in code, learn from data as well? We show that a physics simulator can be evolved by minimizing next-frame prediction error on real-world robot videos, with agent swarms in place of gradient descent. The agents reconstruct a 3D world from past frames, unroll the robot's next actions, and rewrite the simulator's source code, physics included. After nearly 10,000 agent hours, the evolved simulator and its real-to-sim codebase significantly outperform Cosmos 3 Super (64B) on a held-out validation set, in pixel metrics and AI judge preference. The agents built new solvers for physics beyond MuJoCo and Newton, and the simulator outperforms both on the validation set and 16 of 20 published lab experiments. Finally, across 40 robot tasks in our evolved simulator, including humanoid whole-body control, frontier LLMs can already outperform vision-language-action (VLA) and world-action models (WAM) in model-free control, and by even more in model-based control. From pixels to physics to control, next-frame prediction can evolve a mechanistic world model that science can verify and robots can use. Website: https://www.cs.toronto.edu/~lunjun/evolving-physics-simulators/",
+    "category": "Literature and Knowledge Mining",
     "source": "arXiv",
-    "published": "2026-12-30T16:59:43Z",
-    "updated": "2026-12-30T16:59:43Z",
+    "published": "2026-12-31T18:17:47Z",
+    "updated": "2026-12-31T18:17:47Z",
     "primary_category": "cs.AI",
     "categories": [
       "cs.AI"
@@ -885,107 +503,267 @@
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.48867v1"
+        "url": "https://arxiv.org/abs/2612.51061v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.48867v1"
+        "url": "https://arxiv.org/pdf/2612.51061v1"
       }
     ],
     "score": 64,
     "infographic": {
-      "key_insight": "RUMOR combines generative and symbolic AI to turn tourism reviews into contextual intelligence for businesses, operator networks, and destinations.",
-      "engineering_relevance": "A shared information model links review-derived insights, reputation indicators, tourism activities, and territorial context to support integrated analysis.",
+      "key_insight": "Agent swarms can evolve an interpretable, code-based physics simulator by reducing next-frame prediction error on real robot videos.",
+      "engineering_relevance": "The approach links video-based system identification, simulator development, and robot control through editable physics code rather than learned model weights alone.",
       "method": [
-        "Extract experience aspects, evaluation polarity, and expressed emotions using generative language models.",
-        "Support reputational, semantic, geographical, temporal, and comparative analyses through a common information model.",
-        "Apply declarative spatial reasoning to identify candidate relationships, with researchers and domain experts examining results and underlying evidence."
+        "Reconstruct a 3D scene from past video frames and simulate the robot’s next actions.",
+        "Use agent swarms to rewrite reconstruction and simulator code, including physics solvers.",
+        "Evaluate the evolved simulator on video prediction, physical experiments, and robot control."
       ],
-      "evidence_signal": "The abstract describes platform architecture and implementation for the Sardinian tourism context but reports no dataset sizes or quantitative evaluation results.",
-      "watch_item": "Review-extraction accuracy and the validity of inferred spatial relationships require evaluation before informing operational decisions.",
+      "evidence_signal": "The abstract reports nearly 10,000 agent hours, better held-out video prediction than Cosmos 3 Super (64B), wins over MuJoCo and Newton on 16 of 20 published lab experiments, and control evaluation across 40 robot tasks.",
+      "watch_item": "The substantial agent-time budget raises reproducibility and iteration-cost concerns; generalization beyond the reported evaluations remains to be established.",
       "hashtags": [
-        "#TourismIntelligence",
-        "#GenerativeAI",
-        "#SymbolicAI",
-        "#ReputationAnalytics",
-        "#HumanAICollaboration"
+        "#PhysicsSimulation",
+        "#AgentSwarms",
+        "#RobotLearning",
+        "#WorldModels",
+        "#ScientificAI"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-a_collaborative_platform_for_ai_based_tourism_intelligence",
-      "paper_title": "A Collaborative Platform for AI-Based Tourism Intelligence",
-      "paper_date": "2026-12-30",
-      "paper_category": "AI scientific research",
-      "generated_at": "2026-12-31T20:49:37",
+      "paper_id": "2026-12-31-arxiv-evolving_physics_simulators_via_next_frame_prediction_with_agent_swarms",
+      "paper_title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+      "paper_date": "2026-12-31",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2027-01-01T21:12:28",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-30-arxiv-large_language_models_as_short_answer_markers_reference_answers_rater_bias_and_the_human_a",
-    "arxiv_id": "2612.48971v1",
-    "date": "2026-12-30",
-    "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
-    "authors": "K. M. S. S. Kumarasingha, M. M. S. M. Hansana, W. M. D. M. Wickramasinghe, W. B. S. Sameepa, R. W. M. S. M. Rasingolla, K. M. H. L. Konara",
-    "abstract": "Short answers have traditionally been marked manually, which is slow and varies between markers. Large language models (LLMs) are increasingly used to automate this task, yet their agreement with human markers is rarely compared with the agreement between human markers, adjusted for trivial answers or examined for systematic rater effects. Six rater configurations of five LLMs (Claude Opus 5.5, GPT-5.6, Gemini 4 at two thinking levels, Kimi K3 and Llama 4 Maverick) marked 935 substantive answers from two public computer-science short-answer datasets, with and without a reference answer. Agreement was estimated with quadratic weighted kappa (QWK) and cluster bootstrap intervals. With a reference answer, QWK was 0.69-0.82 on Mohler and 0.51-0.82 on SAF; five configurations met the 0.70 criterion on Mohler but only two on SAF. The reference answer raised QWK by 0.09-0.31 for three configurations and had no significant effect on the strongest ones. On Mohler, no configuration agreed with either human rater less closely than the other rater did. Four configurations marked 0.42-0.46 marks below the lecturers on a 5-mark scale, and non-response answers raised SAF agreement by up to 0.29. LLMs are therefore suitable as moderated second markers when a reference answer is supplied, but not as unsupervised replacements for human markers; the results assume no training-data contamination of the public datasets.",
+    "id": "2026-12-31-arxiv-arm_fat_adaptive_vertex_mixup_federated_adversarial_training_against_adversarial_attacks",
+    "arxiv_id": "2612.51060v1",
+    "date": "2026-12-31",
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "authors": "Eyüpcan Çelik, Mehmet Kemal Güllü",
+    "abstract": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep learning architectures, diverse aggregation algorithms (FedAvg, FedProx), and varying client densities under both IID and non-IID settings. The experimental results demonstrate that ARM-FAT systematically outperforms or remains highly competitive with existing defense baselines against a wide spectrum of adversarial attacks. Ultimately, ARM-FAT presents a highly scalable and robust defense framework, ensuring the reliability of FL systems in real-world scenarios. The official implementation of ARM-FAT is available at https://github.com/Skyress1/ARM-FAT.",
     "category": "AI scientific research",
     "source": "arXiv",
-    "published": "2026-12-30T17:51:07Z",
-    "updated": "2026-12-30T17:51:07Z",
-    "primary_category": "cs.AI",
+    "published": "2026-12-31T18:17:09Z",
+    "updated": "2026-12-31T18:17:09Z",
+    "primary_category": "cs.LG",
     "categories": [
-      "cs.AI",
-      "cs.CL",
-      "cs.CY"
+      "cs.LG",
+      "cs.CR"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.48971v1"
+        "url": "https://arxiv.org/abs/2612.51060v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.48971v1"
+        "url": "https://arxiv.org/pdf/2612.51060v1"
+      }
+    ],
+    "score": 64,
+    "infographic": {
+      "key_insight": "ARM-FAT strengthens federated learning against adversarial attacks by combining representation losses with adaptively weighted vertex mixup.",
+      "engineering_relevance": "The approach targets robust distributed model training without centralizing client data, with evaluations spanning heterogeneous client settings.",
+      "method": [
+        "Build on AVmixup for federated adversarial training.",
+        "Combine clean-data and robustness representation losses with an AVmixup loss.",
+        "Adapt the AVmixup loss weight using cosine similarity."
+      ],
+      "evidence_signal": "The abstract reports outperforming or remaining competitive with defense baselines across four datasets, multiple architectures, FedAvg and FedProx, varying client densities, and IID/non-IID settings.",
+      "watch_item": "The abstract provides no numerical gains or training-cost measurements, leaving the robustness–efficiency trade-off unclear.",
+      "hashtags": [
+        "#FederatedLearning",
+        "#AdversarialTraining",
+        "#RobustAI",
+        "#DistributedLearning",
+        "#ARMFAT"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-arm_fat_adaptive_vertex_mixup_federated_adversarial_training_against_adversarial_attacks",
+      "paper_title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "paper_date": "2026-12-31",
+      "paper_category": "AI scientific research",
+      "generated_at": "2027-01-01T21:12:30",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-back_from_the_future_simulation_grounded_foresight_for_consequential_decisions_with_llm_ag",
+    "arxiv_id": "2612.50913v1",
+    "date": "2026-12-31",
+    "title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+    "authors": "Gaole He, Yifan Zhang, Tianle Ren, Ying Huang, Brian Y. Lim",
+    "abstract": "LLM agents are shifting AI from advising people to acting on their behalf through multi-step workflows. Agents with tool-use capabilities exemplify this shift, but consequential or irreversible actions warrant human approval. Approval alone does not ensure meaningful oversight: users often see agent proposals without information about downstream consequences. Assessing these proposals under epistemic uncertainty requires users to mentally simulate how they may unfold and what alternatives might achieve, potentially encouraging deference to imperfect agents. To address this gap, we introduce Forescape (https://github.com/RichardHGL/Forescape_CHI2027), a pluggable decision-support layer that provides simulation-grounded foresight for consequence-informed decision making. An empirical study (N=281) compared actions alone with four foresight presentations varying the presence of utility and rationale information. Foresight significantly improved human-agent team performance and reliance calibration, with utility information improving correct override in exploratory analyses. By operationalizing calibrated reliance within agentic workflows, our study informs the design and evaluation of effective oversight in human-agent collaboration.",
+    "category": "AI Scientists and Research Agents",
+    "source": "arXiv",
+    "published": "2026-12-31T17:06:29Z",
+    "updated": "2026-12-31T17:06:29Z",
+    "primary_category": "cs.HC",
+    "categories": [
+      "cs.HC",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50913v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.50913v1"
+      }
+    ],
+    "score": 64,
+    "infographic": {
+      "key_insight": "Forescape adds simulation-grounded foresight to LLM-agent proposals, helping users make better-informed approval and override decisions.",
+      "engineering_relevance": "Agentic systems handling consequential actions can augment approval gates with simulated downstream consequences to support meaningful human oversight.",
+      "method": [
+        "Introduce a pluggable decision-support layer for LLM-agent workflows.",
+        "Present simulation-grounded foresight before consequential decisions.",
+        "Compare action-only proposals with four foresight presentations varying utility and rationale information."
+      ],
+      "evidence_signal": "A study with 281 participants found that foresight significantly improved human-agent team performance and reliance calibration; exploratory analyses linked utility information to better correct-override decisions.",
+      "watch_item": "Simulated outcomes are not guarantees; deployment requires checking whether simulations faithfully represent real-world consequences.",
+      "hashtags": [
+        "#LLMAgents",
+        "#HumanAICollaboration",
+        "#DecisionSupport",
+        "#Simulation",
+        "#HumanOversight"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-back_from_the_future_simulation_grounded_foresight_for_consequential_decisions_with_llm_ag",
+      "paper_title": "Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents",
+      "paper_date": "2026-12-31",
+      "paper_category": "AI Scientists and Research Agents",
+      "generated_at": "2027-01-01T21:12:32",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-same_procedure_different_rules_continuous_error_driven_adaptation_across_contexts",
+    "arxiv_id": "2612.51092v1",
+    "date": "2026-12-31",
+    "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+    "authors": "Haozheng Du, Emily Lu, Hangfeng He",
+    "abstract": "Agents deployed across organizations face a structured stability-plasticity problem. They must reuse common procedures while keeping policy exceptions local, since a repair that works in one organization can violate the rules of another. We introduce the Scoped Error Repair Graph (SERG), a correction layer that uses two knowledge graphs to adapt an agent without updating its model weights. A workflow graph represents executable steps, transitions, and policy rules. An error-fix graph records typed failures, validated repairs, and their contexts so the agent can assess whether a repair applies to a new task. We also introduce OrgWorld, two enterprise benchmarks (OrgWorld-AdOps and OrgWorld-Ledger) in which synthetic organizations execute common workflows under distinct policies. On both OrgWorld benchmarks, SERG outperforms the stronger of the plain and few-shot baselines by 4.2-15.0 percentage points across three LLM backbones. When local rules override standard procedures on OrgWorld-Ledger, SERG improves compliance over few-shot prompting. SERG also generalizes well to external benchmarks, improving task success on AppWorld Test-Challenge and full-task pass rates on SpreadsheetBench 2. As correction experience accumulates, SERG improves held-out performance across both OrgWorld benchmarks without updating model weights, providing evidence of continual learning.",
+    "category": "Scientific Discovery",
+    "source": "arXiv",
+    "published": "2026-12-31T18:31:18Z",
+    "updated": "2026-12-31T18:31:18Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.51092v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.51092v1"
       }
     ],
     "score": 63,
     "infographic": {
-      "key_insight": "LLMs show promise as moderated second markers for short answers, but agreement varies by dataset and does not justify unsupervised replacement of human markers.",
-      "engineering_relevance": "Provide reference answers, validate agreement against human raters, and monitor systematic scoring bias before deploying automated marking.",
+      "key_insight": "Scoped Error Repair Graph (SERG) helps agents reuse shared workflows while keeping organization-specific repairs local, without updating model weights.",
+      "engineering_relevance": "Enterprise agents could adapt from validated failures while reducing the risk of applying one organization’s policy exceptions to another.",
       "method": [
-        "Tested six configurations of five LLMs on 935 substantive computer-science answers from Mohler and SAF.",
-        "Compared marking with and without reference answers using quadratic weighted kappa and cluster bootstrap intervals.",
-        "Examined human–human agreement, systematic rater effects, and non-response inflation."
+        "Represent executable steps, transitions, and policy rules in a workflow graph.",
+        "Store typed failures, validated repairs, and applicability contexts in an error-fix graph.",
+        "Use accumulated correction experience to select context-appropriate repairs."
       ],
-      "evidence_signal": "With reference answers, QWK ranged from 0.69–0.82 on Mohler and 0.51–0.82 on SAF; five configurations met the 0.70 criterion on Mohler, but only two did on SAF.",
-      "watch_item": "Results assume no training-data contamination of the public benchmarks, and four configurations scored 0.42–0.46 marks below lecturers on a 5-mark scale.",
+      "evidence_signal": "Across three LLM backbones, SERG gains 4.2–15.0 percentage points over the stronger plain or few-shot baseline on two synthetic OrgWorld benchmarks, with additional improvements reported on AppWorld Test-Challenge and SpreadsheetBench 2.",
+      "watch_item": "Real-world reliability remains to be established beyond synthetic organizations, particularly for validating repairs and maintaining accurate policy scopes.",
       "hashtags": [
-        "#LLMEvaluation",
-        "#AutomatedAssessment",
-        "#HumanInTheLoop",
-        "#RaterBias",
-        "#EducationalAI"
+        "#AIAgents",
+        "#ContinualLearning",
+        "#KnowledgeGraphs",
+        "#EnterpriseAI",
+        "#PolicyCompliance"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-large_language_models_as_short_answer_markers_reference_answers_rater_bias_and_the_human_a",
-      "paper_title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
-      "paper_date": "2026-12-30",
-      "paper_category": "AI scientific research",
-      "generated_at": "2026-12-31T20:49:39",
+      "paper_id": "2026-12-31-arxiv-same_procedure_different_rules_continuous_error_driven_adaptation_across_contexts",
+      "paper_title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "paper_date": "2026-12-31",
+      "paper_category": "Scientific Discovery",
+      "generated_at": "2027-01-01T21:12:34",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-30-arxiv-letting_llms_own_predictions_guide_context_compression_through_attention_write_projections",
-    "arxiv_id": "2612.48986v1",
-    "date": "2026-12-30",
-    "title": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
-    "authors": "Yong Zhang, Zhuochun Li, Kainan Liu, Zhigen Li, Ning Cheng, Yun Zhu",
-    "abstract": "Context compression shortens the inputs of large language models (LLMs) while preserving task-relevant information. Attention weights indicate where a model attends but reveal little about what it writes into the residual stream or how these writes relate to its prediction. Among sentences with similarly strong attention writes, we find that those more aligned with the model's prediction are more likely to contain supporting evidence. We propose WriteAlign, a training-free compressor that projects each write onto the gradient of the most likely next token's log probability with respect to the LM-head input. Since projections of either sign can capture evidence, WriteAlign sums their absolute values across heads and layers to avoid cancellation. Scoring requires one prefill per context window without backpropagation or decoding. At a 1,500-token budget, WriteAlign-4B ranks first on LongBench with two of three readers. With Qwen2.5-7B-Instruct, it reduces mean end-to-end time to first token (TTFT) by 15% on 4K-32K inputs while scoring 37.23 versus 36.61 for full context.",
+    "id": "2026-12-31-arxiv-the_language_model_proposes_the_swarm_refines_automated_design_of_optimization_algorithms",
+    "arxiv_id": "2612.50818v1",
+    "date": "2026-12-31",
+    "title": "The Language Model Proposes, the Swarm Refines: Automated Design of Optimization Algorithms",
+    "authors": "Camilo Chacón Sartori",
+    "abstract": "Language models can write optimization algorithms, but in the usual loop every change costs a call. We present SwarmRefine, which separates writing from refining: the model only proposes algorithms, and a swarm of agents---programs with no language model, one per core---refines them without another call. The agents repair what does not run, test promising algorithms more and search their parameter values, first apart, then together. On the BBOB functions in 5 dimensions, with the same model and number of calls, its final algorithms score higher than LLaMEA's: by 22% with 72 agents, and by 12% with only 3, in about the same processor hours. With 72, they also score significantly above LLaMEA-HPO's. Ablations on the same answers of the model show what the swarm adds: the final score is higher with it than without it in every run, and significantly lower if the 72 agents never work together. It also refines algorithms that were not written for it: from those of each LLaMEA run, it returns one that scores higher than the run's final one. These results show that writing an algorithm and this kind of refining can be decoupled, with a gain in the final score.",
     "category": "AI scientific research",
     "source": "arXiv",
-    "published": "2026-12-30T17:56:21Z",
-    "updated": "2026-12-30T17:56:21Z",
+    "published": "2026-12-31T16:23:44Z",
+    "updated": "2026-12-31T16:23:44Z",
+    "primary_category": "cs.NE",
+    "categories": [
+      "cs.NE",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50818v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.50818v1"
+      }
+    ],
+    "score": 63,
+    "infographic": {
+      "key_insight": "SwarmRefine improves model-proposed optimization algorithms by separating language-model generation from refinement by agents that require no further model calls.",
+      "engineering_relevance": "The approach enables parallel algorithm repair and parameter tuning while reserving language-model calls for proposing algorithms.",
+      "method": [
+        "Use a language model to propose optimization algorithms.",
+        "Assign one non-language-model agent per core to repair code, expand testing, and tune parameters.",
+        "Refine independently first, then collaboratively."
+      ],
+      "evidence_signal": "On 5D BBOB benchmarks, using the same model and call count, SwarmRefine achieved 22% higher final scores than LLaMEA with 72 agents and 12% higher with 3 agents, in approximately the same processor hours.",
+      "watch_item": "The reported evaluation is limited to 5D BBOB functions; performance on higher-dimensional or real-world engineering problems remains unestablished.",
+      "hashtags": [
+        "#AIForScience",
+        "#AutomatedAlgorithmDesign",
+        "#Optimization",
+        "#SwarmRefinement",
+        "#ParallelComputing"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-the_language_model_proposes_the_swarm_refines_automated_design_of_optimization_algorithms",
+      "paper_title": "The Language Model Proposes, the Swarm Refines: Automated Design of Optimization Algorithms",
+      "paper_date": "2026-12-31",
+      "paper_category": "AI scientific research",
+      "generated_at": "2027-01-01T21:12:35",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-more_than_meets_the_eye_measuring_logical_reasoning_beyond_a_single_accuracy",
+    "arxiv_id": "2612.50908v1",
+    "date": "2026-12-31",
+    "title": "More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy",
+    "authors": "Xingyi Li, MarkX Qian, Yiran Wang, Junfeng Yan, Biao Wu, Yiheng Li",
+    "abstract": "An increasing number of large language models (LLMs) have achieved high accuracy on existing logical reasoning benchmarks, demonstrating impressive performance. However, producing the correct answer does not necessarily imply that a model can reliably identify and respond to the logical relations underlying a problem. Recent studies have highlighted the limitations of using overall accuracy as the primary measure of logical reasoning ability and have turned to examining models' reasoning behavior. In this work, we introduce ReliLogic, a behavioral reliability evaluation framework based on propositional-logic entailment questions. The framework consists of a Representation Set containing four logically equivalent forms and an Intervention Set constructed through logic-preserving and logic-altering interventions. Beyond final accuracy, ReliLogic evaluates cross-representation reliability, selective logical responsiveness, and instance-level prediction stability, providing a more comprehensive characterization of logical reasoning ability from the perspective of model behavior. We conduct a series of evaluations across 74 language-model configurations and uncover multiple failure modes that are not reflected by accuracy alone.",
+    "category": "AI scientific research",
+    "source": "arXiv",
+    "published": "2026-12-31T17:05:00Z",
+    "updated": "2026-12-31T17:05:00Z",
     "primary_category": "cs.AI",
     "categories": [
       "cs.AI"
@@ -993,92 +771,308 @@
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.48986v1"
+        "url": "https://arxiv.org/abs/2612.50908v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.48986v1"
+        "url": "https://arxiv.org/pdf/2612.50908v1"
       }
     ],
-    "score": 61,
+    "score": 62,
     "infographic": {
-      "key_insight": "Context compression improves when sentence importance reflects how attention writes align with the model’s own predicted next token, rather than attention strength alone.",
-      "engineering_relevance": "WriteAlign offers training-free context compression that can reduce time to first token while preserving task-relevant information.",
+      "key_insight": "High logical-reasoning accuracy can hide unreliable behavior across equivalent formulations and changes to a problem’s logic.",
+      "engineering_relevance": "Evaluating consistency and responsiveness alongside accuracy can help engineers identify reasoning failures that aggregate scores miss.",
       "method": [
-        "Project attention writes onto the gradient of the most likely next token’s log probability with respect to the LM-head input.",
-        "Sum absolute projections across heads and layers to retain evidence of either sign without cancellation.",
-        "Score using one prefill per context window, without backpropagation or decoding."
+        "Introduce ReliLogic using propositional-logic entailment questions.",
+        "Compare predictions across four logically equivalent representations and logic-preserving or logic-altering interventions.",
+        "Measure cross-representation reliability, selective logical responsiveness, and instance-level prediction stability."
       ],
-      "evidence_signal": "At a 1,500-token budget, WriteAlign-4B ranks first on LongBench with two of three readers; with Qwen2.5-7B-Instruct on 4K–32K inputs, it reduces mean end-to-end TTFT by 15% and scores 37.23 versus 36.61 for full context.",
-      "watch_item": "The reported gains depend on reader and evaluation setting; validate compression quality and end-to-end latency on the intended workload.",
+      "evidence_signal": "Evaluations across 74 language-model configurations reveal multiple failure modes not reflected by accuracy alone.",
+      "watch_item": "The abstract focuses on propositional-logic entailment; generalization to broader reasoning tasks remains unestablished.",
       "hashtags": [
-        "#ContextCompression",
-        "#LLMInference",
-        "#WriteAlign",
-        "#LongContext",
-        "#EfficientAI"
+        "#LogicalReasoning",
+        "#LLMEvaluation",
+        "#ReliLogic",
+        "#BehavioralReliability",
+        "#AIEngineering"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-letting_llms_own_predictions_guide_context_compression_through_attention_write_projections",
-      "paper_title": "Letting LLMs' Own Predictions Guide Context Compression through Attention Write Projections",
-      "paper_date": "2026-12-30",
+      "paper_id": "2026-12-31-arxiv-more_than_meets_the_eye_measuring_logical_reasoning_beyond_a_single_accuracy",
+      "paper_title": "More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy",
+      "paper_date": "2026-12-31",
       "paper_category": "AI scientific research",
-      "generated_at": "2026-12-31T20:49:41",
+      "generated_at": "2027-01-01T21:12:37",
       "generator": "openai"
     }
   },
   {
-    "id": "2026-12-30-arxiv-in_context_calibration_enables_universal_motor_decoding_across_individuals_tasks_and_speci",
-    "arxiv_id": "2612.49156v1",
-    "date": "2026-12-30",
-    "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-    "authors": "Mu Nan, Changmin Chen, Chenghan Xie, Yujie Sun, Yiheng Zhang, Chunfeng Song",
-    "abstract": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA adapts to new subjects without any weight updates. Given a few calibration trials pairing neural activity with movement, an in-context estimator infers a functional descriptor independently for each unit or channel. A temporal decoder then performs population functional inversion, combining incoming neural activity with the calibration context to predict continuous movement in a single forward pass. Pretrained solely on macaque motor-execution recordings and simulated trajectories, PANEA transferred directly to unseen macaques, novel effectors and clinical human motor imagery. Across all nine offline velocity benchmarks, it ranked first with ten calibration trials and widened its lead under 75% channel loss. Crucially, calibration takes under 2s, orders of magnitude faster than fine-tuning competing neural decoders. PANEA also generalized to unobserved movement directions and reoriented the output coordinate frame using calibration labels alone. Without explicit supervision, the inferred descriptors combined with linear probing reproduced the directional tuning of actual neural responses across species, while population states aligned macaques and humans in a shared low-dimensional subspace. By replacing parameter optimization with in-context inference, PANEA offers a data-efficient, fine-tuning-free framework for generalizable motor decoding.",
+    "id": "2026-12-31-arxiv-bounded_cumulative_regret_of_gp_ucb_at_critical_mat_rn_smoothness",
+    "arxiv_id": "2612.50813v1",
+    "date": "2026-12-31",
+    "title": "Bounded Cumulative Regret of GP-UCB at Critical Matérn Smoothness",
+    "authors": "Yi Liu",
+    "abstract": "We prove that the Gaussian process upper confidence bound rule (GP-UCB) incurs bounded cumulative regret in noiseless optimization at the critical Matérn smoothness $ν=d$. For a fixed kernel $k$ on $[0,1]^d$ and objectives in the radius-$B$ ball of its reproducing kernel Hilbert space, GP-UCB with multiplier $B$ incurs at most $C_{d,k}B$ regret over an infinite run. This matches the minimax lower bound for the first query alone, up to a constant. Summing the usual bounds on prediction uncertainty gives a logarithmic dependence on the horizon. We remove this factor by exploiting the fact that the losses at all queries are values of a single nonnegative function. Local polynomial approximations of this function control the total loss across spatial scales. For $d\\ge2$, we also exhibit an affine objective on which exact expected improvement with the same kernel, a fixed zero-mean prior and zero nugget finds the maximum in finite time yet incurs linear cumulative regret from every fixed nonempty finite initial design.",
     "category": "AI scientific research",
     "source": "arXiv",
-    "published": "2026-12-30T18:59:37Z",
-    "updated": "2026-12-30T18:59:37Z",
-    "primary_category": "q-bio.NC",
+    "published": "2026-12-31T16:22:41Z",
+    "updated": "2026-12-31T16:22:41Z",
+    "primary_category": "cs.LG",
     "categories": [
-      "q-bio.NC",
       "cs.LG"
     ],
     "links": [
       {
         "title": "arXiv",
-        "url": "https://arxiv.org/abs/2612.49156v1"
+        "url": "https://arxiv.org/abs/2612.50813v1"
       },
       {
         "title": "PDF",
-        "url": "https://arxiv.org/pdf/2612.49156v1"
+        "url": "https://arxiv.org/pdf/2612.50813v1"
       }
     ],
-    "score": 60,
+    "score": 62,
     "infographic": {
-      "key_insight": "PANEA decodes movement across individuals, tasks and species using a few calibration trials without updating model weights.",
-      "engineering_relevance": "Fast, fine-tuning-free calibration could reduce deployment friction when neural recording subjects, sessions or available channels change.",
+      "key_insight": "At critical Matérn smoothness ν=d, noiseless GP-UCB achieves bounded cumulative regret over an infinite run, matching the first-query minimax lower bound up to a constant.",
+      "engineering_relevance": "For deterministic black-box optimization under the stated kernel assumptions, GP-UCB can keep total optimization loss bounded rather than growing with the query budget.",
       "method": [
-        "Infer a functional descriptor for each neural unit or channel from paired neural activity and movement calibration trials.",
-        "Combine incoming neural activity with calibration context through population functional inversion to predict continuous movement.",
-        "Pretrain on macaque motor-execution recordings and simulated trajectories, then transfer without weight updates."
+        "Use GP-UCB with multiplier B for objectives in a radius-B kernel RKHS ball on [0,1]^d.",
+        "Analyze all query losses as values of one nonnegative function.",
+        "Apply local polynomial approximations across spatial scales to eliminate the usual logarithmic horizon factor."
       ],
-      "evidence_signal": "The abstract reports first-place performance on all nine offline velocity benchmarks with ten calibration trials, a wider lead under 75% channel loss, and calibration in under two seconds.",
-      "watch_item": "Offline results do not establish closed-loop clinical performance; deployment still requires reliable paired calibration data.",
+      "evidence_signal": "The abstract reports theoretical proofs, including an affine counterexample for d≥2 where exact expected improvement finds the maximum in finite time yet accumulates linear regret.",
+      "watch_item": "The guarantee assumes noiseless observations, a fixed Matérn kernel with ν=d, and a valid RKHS norm bound B; it does not establish the same result for noisy or misspecified settings.",
       "hashtags": [
-        "#NeuralDecoding",
-        "#BrainComputerInterface",
-        "#InContextLearning",
-        "#TransferLearning",
-        "#ComputationalNeuroscience"
+        "#BayesianOptimization",
+        "#GaussianProcesses",
+        "#GPUCB",
+        "#RegretBounds",
+        "#MaternKernels"
       ],
       "model": "gpt-6.1-sol",
       "service_tier": "ultrafast",
-      "paper_id": "2026-12-30-arxiv-in_context_calibration_enables_universal_motor_decoding_across_individuals_tasks_and_speci",
-      "paper_title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-      "paper_date": "2026-12-30",
+      "paper_id": "2026-12-31-arxiv-bounded_cumulative_regret_of_gp_ucb_at_critical_mat_rn_smoothness",
+      "paper_title": "Bounded Cumulative Regret of GP-UCB at Critical Matérn Smoothness",
+      "paper_date": "2026-12-31",
       "paper_category": "AI scientific research",
-      "generated_at": "2026-12-31T20:49:43",
+      "generated_at": "2027-01-01T21:12:39",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-omniplex_rl_context_compaction_for_native_omni_modal_agentic_reinforcement_learning",
+    "arxiv_id": "2612.50992v1",
+    "date": "2026-12-31",
+    "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+    "authors": "Haoran Luo, Shangyang Wu, Ziyue Zhu, Qika Lin, Jiapu Wang, Siqiang Luo",
+    "abstract": "Omni-modal agents answer questions from text corpora, knowledge bases, long documents and audio-video streams, reading their evidence natively as pixels, pages, frames and sound. Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation before the call budget, evidence lost to compaction, and credit assignment across folds. To address these challenges, we propose OmniPlex-RL, a native omni-modal agent trained by single-rollout RL. It introduces segments that compact the context before the context window fills, stores each observation in an omni-modal hypergraph memory with the call that re-opens its raw media, and trains each segment as its own sample under a per-modality moving batch baseline. On twelve text, multimodal and omni-modal benchmarks, five of them held out of training, OmniPlex-RL leads on all twelve with 27.0 average F1, outperforming the strongest of eight baselines by 4.5 F1 points. Our software and data are publicly available at https://github.com/LHRLAB/OmniPlex-RL.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-31T17:49:27Z",
+    "updated": "2026-12-31T17:49:27Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.50992v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.50992v1"
+      }
+    ],
+    "score": 61,
+    "infographic": {
+      "key_insight": "OmniPlex-RL combines proactive context compaction, re-openable multimodal evidence memory, and segment-level reinforcement learning to support long-running omni-modal agents.",
+      "engineering_relevance": "The approach offers a design for managing limited context windows while retaining access to original documents, images, video frames, and audio.",
+      "method": [
+        "Split each rollout into segments and compact context before the window fills.",
+        "Store observations in an omni-modal hypergraph with calls that re-open their raw media.",
+        "Train each segment as a separate sample using a per-modality moving batch baseline."
+      ],
+      "evidence_signal": "The abstract reports leading results on all 12 benchmarks, including five held out of training, with 27.0 average F1—4.5 points above the strongest of eight baselines.",
+      "watch_item": "The abstract does not quantify the latency or storage overhead of maintaining hypergraph memory and re-opening raw media.",
+      "hashtags": [
+        "#OmniModalAI",
+        "#ReinforcementLearning",
+        "#ContextCompaction",
+        "#AgentMemory",
+        "#MultimodalAgents"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-omniplex_rl_context_compaction_for_native_omni_modal_agentic_reinforcement_learning",
+      "paper_title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+      "paper_date": "2026-12-31",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2027-01-01T21:12:41",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-sapience_a_hybrid_architecture_for_long_context_reasoning_and_continual_learning",
+    "arxiv_id": "2612.51130v1",
+    "date": "2026-12-31",
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "authors": "Oliver Zahn",
+    "abstract": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store's record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of <=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.",
+    "category": "Literature and Knowledge Mining",
+    "source": "arXiv",
+    "published": "2026-12-31T18:45:25Z",
+    "updated": "2026-12-31T18:45:25Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.51130v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.51130v1"
+      }
+    ],
+    "score": 58,
+    "infographic": {
+      "key_insight": "Sapience pairs a replaceable transformer reader with persistent, versioned memory to improve long-context reasoning and reduce forgetting without simply expanding the context window.",
+      "engineering_relevance": "Extracting facts at ingest, tracking superseded values, and routing memory per query can reduce reading costs while supporting more reliable updates and continual learning.",
+      "method": [
+        "Extract and persist facts, recording which values replace earlier ones.",
+        "Select compact, question-relevant evidence for a fixed transformer reader.",
+        "Use stored training examples for replay, filtering superseded facts when current knowledge is required."
+      ],
+      "evidence_signal": "With a fixed reader, approximately 700 selected tokens raised 3-hop accuracy from 34.4% with approximately 959K raw tokens to 66.7%; replay reduced forgetting by 47.0 percentage points in two-phase LoRA experiments on models up to 8B parameters.",
+      "watch_item": "Gains are task-dependent and largely driven by fact extraction; indiscriminately enabling all six memory features reduced P@1 by up to 47.2 percentage points.",
+      "hashtags": [
+        "#LongContext",
+        "#ContinualLearning",
+        "#RetrievalAugmentedGeneration",
+        "#MemoryArchitecture",
+        "#KnowledgeVersioning"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-sapience_a_hybrid_architecture_for_long_context_reasoning_and_continual_learning",
+      "paper_title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "paper_date": "2026-12-31",
+      "paper_category": "Literature and Knowledge Mining",
+      "generated_at": "2027-01-01T21:12:43",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-understanding_state_tracking_in_multimodal_llms_a_study_of_final_state_sufficiency_in_grap",
+    "arxiv_id": "2612.51117v1",
+    "date": "2026-12-31",
+    "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+    "authors": "Zixiang Xu, Yuyang Peng, Chenxiao Yu, Jiate Li, Yue Zhao",
+    "abstract": "State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the final state is reached, the answer distribution depends on that state alone. We also introduce a controlled test using matched histories that add the same two edges to a graph in opposite orders while keeping the final graph, question, candidate answers, and input modality fixed. We measure the correct-answer margin, the advantage in log-likelihood of the correct answer over the strongest other candidate answer. From its change when updates are reversed, we subtract that for a matched control, a question of the same type about a property the updates leave unchanged. When the update histories result in the complete graph on four nodes, all seven models we tested violate final-state sufficiency because their margins depend on the update order. For Qwen3-VL-8B and Gemma-4-12B, the two models analyzed in detail, accuracy is perfect under both orders in four of the eight combinations of model, question type, and input modality. In three of the four, the correct-answer margin still depends on the order. For Gemma-4-12B, this dependence extends to larger graphs across four non-complete graph families. In an interpretability analysis of both models, activation patching replaces the hidden state at the final prompt token with that from the other history. It transfers 80 to 96 percent of the order effect from one history to the other. Evaluations of state tracking should therefore compare the correct-answer margin across orders that reach the same state, even when accuracy is perfect.",
+    "category": "AI scientific research",
+    "source": "arXiv",
+    "published": "2026-12-31T18:41:19Z",
+    "updated": "2026-12-31T18:41:19Z",
+    "primary_category": "cs.CL",
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.51117v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.51117v1"
+      }
+    ],
+    "score": 58,
+    "infographic": {
+      "key_insight": "Multimodal LLMs can answer graph-state questions correctly yet assign different answer likelihoods to update orders that produce the same final graph.",
+      "engineering_relevance": "Evaluate state-tracking reliability with answer-likelihood margins across equivalent update histories, rather than accuracy alone.",
+      "method": [
+        "Reverse two edge additions while holding the final graph, question, candidates, and modality fixed.",
+        "Measure the correct answer’s log-likelihood advantage over the strongest alternative, adjusting order effects with an unchanged-property control.",
+        "Patch final-prompt-token hidden states between histories to test transfer of the order effect."
+      ],
+      "evidence_signal": "All seven tested models violated final-state sufficiency on complete four-node graphs; detailed analysis of two models found that activation patching transferred 80–96% of the order effect.",
+      "watch_item": "The controlled graph tasks establish order sensitivity, but do not establish its prevalence or practical impact in broader multimodal workflows.",
+      "hashtags": [
+        "#MultimodalLLMs",
+        "#StateTracking",
+        "#GraphReasoning",
+        "#ModelEvaluation",
+        "#Interpretability"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-understanding_state_tracking_in_multimodal_llms_a_study_of_final_state_sufficiency_in_grap",
+      "paper_title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "paper_date": "2026-12-31",
+      "paper_category": "AI scientific research",
+      "generated_at": "2027-01-01T21:12:44",
+      "generator": "openai"
+    }
+  },
+  {
+    "id": "2026-12-31-arxiv-modeling_longitudinal_patient_states_with_an_ehr_world_model",
+    "arxiv_id": "2612.51114v1",
+    "date": "2026-12-31",
+    "title": "Modeling Longitudinal Patient States with an EHR World Model",
+    "authors": "Zikun Wan, Pengcheng Qiu, Jiaen You, Hanyong Sun, Yanfeng Wang, Ya Zhang",
+    "abstract": "Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that learns transferable patient-state representations from longitudinal clinical event sequences. EHR-State combines a semantics-aware event tokenizer with a causal Transformer to integrate longitudinal interventions and observations into a latent patient state. We train the model on MIMIC-IV and eICU in two stages, starting with self-supervised trajectory modeling and followed by multitask predictive learning. We evaluate EHR-State on 150 clinical tasks across five data sources with linear probing. EHR-State achieves the highest AUROC on 110 tasks (73.3%) and matches or comes within 0.05 AUROC of the best comparator on 141 tasks (94.0%). It leads in clinical outcome prediction in both MIMIC-IV and eICU and in predicting subsequent clinical measurements during routine monitoring and after medication administration in MIMIC-IV. The learned representations also generalize to three external settings, achieving a mean AUROC of 0.739 across 14 EHRSHOT tasks (vs. 0.683), 0.805 across 19 pediatric liver transplant markers (vs. 0.773), and 0.691 for serious adverse event prediction across nine oncology trials (vs. 0.684), each compared with the second-best model.",
+    "category": "Modeling and Simulation",
+    "source": "arXiv",
+    "published": "2026-12-31T18:39:54Z",
+    "updated": "2026-12-31T18:39:54Z",
+    "primary_category": "cs.LG",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "links": [
+      {
+        "title": "arXiv",
+        "url": "https://arxiv.org/abs/2612.51114v1"
+      },
+      {
+        "title": "PDF",
+        "url": "https://arxiv.org/pdf/2612.51114v1"
+      }
+    ],
+    "score": 58,
+    "infographic": {
+      "key_insight": "EHR-State learns transferable patient-state representations from longitudinal health records, achieving the highest AUROC on 110 of 150 clinical tasks.",
+      "engineering_relevance": "A shared patient-state representation could support multiple clinical prediction tasks through linear probes rather than separate task-specific models.",
+      "method": [
+        "Semantics-aware event tokenization integrates heterogeneous clinical interventions and observations.",
+        "A causal Transformer with more than 1B parameters models evolving latent patient states.",
+        "Training on MIMIC-IV and eICU combines self-supervised trajectory modeling with multitask predictive learning."
+      ],
+      "evidence_signal": "Linear-probe evaluation across five data sources found performance within 0.05 AUROC of the best comparator or better on 141 of 150 tasks, with transfer demonstrated in three external settings.",
+      "watch_item": "Retrospective AUROC results do not establish prospective clinical utility; deployment needs calibration, workflow validation, and assessment of computational costs.",
+      "hashtags": [
+        "#EHR",
+        "#WorldModels",
+        "#ClinicalAI",
+        "#RepresentationLearning",
+        "#PatientStateModeling"
+      ],
+      "model": "gpt-6.1-sol",
+      "service_tier": "ultrafast",
+      "paper_id": "2026-12-31-arxiv-modeling_longitudinal_patient_states_with_an_ehr_world_model",
+      "paper_title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "paper_date": "2026-12-31",
+      "paper_category": "Modeling and Simulation",
+      "generated_at": "2027-01-01T21:12:46",
       "generator": "openai"
     }
   }
